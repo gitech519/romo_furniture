@@ -323,7 +323,7 @@ export default function Hero() {
           >
             <div
               className="
-                w-5 h-5 sm:w-8 sm:h-8 md:w-10 md:h-10
+                w-[18px] h-[18px] sm:w-8 sm:h-8 md:w-10 md:h-10
                 shrink-0 rounded-full
                 flex items-center justify-center
               "
@@ -346,7 +346,7 @@ export default function Hero() {
               <p
                 className="
                   font-serif
-                  text-[10px] min-[390px]:text-[11px] sm:text-[15px] md:text-[22px]
+                  text-[11px] min-[380px]:text-[12px] sm:text-[15px] md:text-[22px]
                   leading-none whitespace-nowrap
                 "
                 style={{
@@ -360,7 +360,7 @@ export default function Hero() {
               <p
                 className="
                   mt-0.5
-                  text-[6.5px] min-[390px]:text-[7px] sm:text-[9.5px] md:text-[13px]
+                  text-[7px] min-[380px]:text-[8px] sm:text-[9.5px] md:text-[13px]
                   uppercase tracking-[0.04em] sm:tracking-[0.06em]
                   whitespace-nowrap
                 "
