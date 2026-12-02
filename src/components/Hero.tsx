@@ -30,7 +30,7 @@ function FeatureIcon({ type }: { type: string }) {
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
-      className="w-4 h-4 sm:w-5 sm:h-5 md:w-[22px] md:h-[22px]"
+      className="w-3 h-3 sm:w-5 sm:h-5 md:w-[22px] md:h-[22px]"
     >
       {type === "stock" && (
         <>
@@ -254,17 +254,17 @@ export default function Hero() {
           </div>
         </div>
 
-       {/* Subtitle (bigger on desktop only) */}
-<p
-  className="
-    text-[1px] sm:text-sm md:text-lg lg:text-xl xl:text-1xl
-    mt-2 md:mt-3
-    font-normal drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]
-  "
-  style={{ color: COLORS.ivory }}
->
-  {SUBTEXT}
-</p>
+        {/* Subtitle (small on mobile, bigger on desktop) */}
+        <p
+          className="
+            text-[12px] sm:text-sm md:text-lg lg:text-xl xl:text-xl
+            mt-2 md:mt-3
+            font-normal drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]
+          "
+          style={{ color: COLORS.ivory }}
+        >
+          {SUBTEXT}
+        </p>
 
         {/* Explore button */}
         <div className="mt-3.5 md:mt-5 flex justify-start">
@@ -296,7 +296,7 @@ export default function Hero() {
       <div
         className={`
           absolute z-30
-          bottom-3.5 left-0 w-full px-3 grid grid-cols-3 gap-2
+          bottom-3.5 left-0 w-full px-3 grid grid-cols-3 gap-1.5 sm:gap-2
           md:bottom-auto md:top-[8%] md:right-[2.5%] md:left-auto md:w-[220px] md:px-0 md:flex md:flex-col md:items-end md:gap-5 lg:gap-7
           transition-opacity duration-1000
           ${showIcons ? "opacity-100" : "opacity-0"}
@@ -315,14 +315,15 @@ export default function Hero() {
                 "0 4px 15px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255,255,255,0.42)",
             }}
             className="
-              flex items-center justify-center rounded-full
-              w-full px-2 py-1.5 min-h-[44px] gap-1.5
-              md:justify-start md:min-h-[64px] md:px-3 md:gap-2.5
+              flex items-center justify-center rounded-full overflow-hidden
+              w-full min-w-0 px-1.5 py-1.5 min-h-[44px] gap-1
+              sm:px-2 sm:gap-1.5
+              md:justify-start md:min-h-[64px] md:px-3 md:gap-2.5 md:overflow-visible
             "
           >
             <div
               className="
-                w-7 h-7 sm:w-8 sm:h-8 md:w-10 md:h-10
+                w-5 h-5 sm:w-8 sm:h-8 md:w-10 md:h-10
                 shrink-0 rounded-full
                 flex items-center justify-center
               "
@@ -341,11 +342,11 @@ export default function Hero() {
               style={{ backgroundColor: "rgba(255, 250, 238, 0.82)" }}
             />
 
-            <div className="min-w-0 pl-0.5 text-left md:flex-1">
+            <div className="min-w-0 pl-0 sm:pl-0.5 text-left md:flex-1">
               <p
                 className="
                   font-serif
-                  text-[13.5px] sm:text-[15px] md:text-[22px]
+                  text-[10px] min-[390px]:text-[11px] sm:text-[15px] md:text-[22px]
                   leading-none whitespace-nowrap
                 "
                 style={{
@@ -359,8 +360,8 @@ export default function Hero() {
               <p
                 className="
                   mt-0.5
-                  text-[8px] sm:text-[9.5px] md:text-[13px]
-                  uppercase tracking-[0.06em]
+                  text-[6.5px] min-[390px]:text-[7px] sm:text-[9.5px] md:text-[13px]
+                  uppercase tracking-[0.04em] sm:tracking-[0.06em]
                   whitespace-nowrap
                 "
                 style={{
