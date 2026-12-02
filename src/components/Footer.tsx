@@ -14,17 +14,19 @@ export default function Footer() {
           
           <div className="space-y-1 text-center md:text-left">
             <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block">
-              MILL-DIRECT WHOLESALE
+              YOUR WHOLESALE FABRIC PARTNER
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl text-[#F5F2EB] tracking-tight">
-              Partner with Pakistan’s premier textile house.
+              Quality Fabrics. Reliable Supply. Lasting Partnerships.
+
             </h3>
             <p className="text-xs text-[#F5F2EB]/70 font-sans">
-              Supplying wholesale rolls of Curtains and Sofa fabrics directly to your showroom.
+             Discover versatile furnishing fabrics with repeat stock availability and nationwide supply.
+
             </p>
           </div>
 
-          {/* ✨ DONO BUTTONS SIDE-BY-SIDE ON MOBILE & DESKTOP */}
+          {/*  DONO BUTTONS SIDE-BY-SIDE ON MOBILE & DESKTOP */}
           <div className="flex flex-row items-center justify-center gap-2.5 sm:gap-4 w-full sm:w-auto">
             {/* Button 1: WhatsApp */}
             <a
@@ -68,8 +70,7 @@ export default function Footer() {
           </Link>
 
           <p className="text-xs text-[#F5F2EB]/75 font-sans leading-relaxed max-w-sm">
-            Direct mill wholesale supply of Mosha velvet, fleece-backed textures, heavy bouclé, and burnout drapery for furnishing showrooms and commercial projects.
-          </p>
+           ROMO offers premium upholstery and furnishing fabrics for businesses, with versatile collections and dependable wholesale supply.</p>
 
           <div className="pt-1 flex items-center gap-4 text-xs font-mono text-[#F5F2EB]/70">
             <span className="flex items-center gap-1.5">
@@ -88,39 +89,43 @@ export default function Footer() {
           </h4>
           <ul className="space-y-2 text-xs text-[#F5F2EB]/80 font-sans">
             <li>
-              <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
                 Double Mosha Velvet (280 GSM)
-              </Link>
+              
             </li>
             <li>
-              <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
+
                 Heavy Mosha Velvet (300 GSM)
-              </Link>
+             
             </li>
             <li>
-              <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
+
                 Bouclé White with Pongee (340+50 GSM)
-              </Link>
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
+             
             </li>
             <li>
-              <Link href="/products#cushions" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#sofa" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
+
                 Mosha Velvet Printed Knitted (250 GSM)
-              </Link>
+              
             </li>
             <li>
-              <Link href="/products#cushions" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#cushions" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
                 Nebby Design Velvet with Fleece (240+120 GSM)
-              </Link>
+              
             </li>
             <li>
-              <Link href="/products#curtains" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+             {/*LINK WILL BE ADDED IN FUTUTRE <Link href="/products#curtains" className="hover:text-white hover:translate-x-1 inline-block transition-all">*/}
                 Milky Velvet Burnout with Pongee (260+50 GSM)
-              </Link>
+            
             </li>
             <li>
-              <Link href="/products#curtains" className="hover:text-white hover:translate-x-1 inline-block transition-all">
+
                 Polyester Dyed Sheers & Lining (80–110 GSM)
-              </Link>
+             
             </li>
           </ul>
         </div>
@@ -166,9 +171,9 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#F5F2EB]/60 font-sans">
           <p>© 2025 ROMO Furnishers. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-[11px]">
-            <span>Wholesale Mill Supply</span>
+            <span>Wholesale Supply</span>
             <span>•</span>
-            <span>Contract Velvet & Bouclé</span>
+            <span>Sofa Fabrics</span>
             <span>•</span>
             <span>Curtain Drapery</span>
           </div>

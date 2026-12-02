@@ -12,15 +12,15 @@ export default function RoomInspirations() {
             ======================================================== */}
         <div className="space-y-2 max-w-3xl text-left">
           <span className="text-[#C75A28] text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.25em] block">
-            B2B WHOLESALE ARCHIVE
+            YOUR B2B FABRIC PARTNER 
           </span>
 
           <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#2B2C2A] leading-[1.15] tracking-tight">
-            Curated collections for every living space.
+            Your Wholesale Partner for Sofa, Curtain and Cushion Fabrics.
           </h2>
 
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-            Explore Pakistan’s premier contract-grade textile running lines for sofas, luxury drapery, and accent cushions. Direct central warehouse dispatch for showrooms, developers, and studios.
+           Explore premium sofa upholstery, curtain and cushion fabrics for your business needs.
           </p>
         </div>
 

@@ -24,14 +24,13 @@ export default function ColorVibrancy() {
         {/* LEFT: text */}
         <div className="lg:col-span-6 text-center lg:text-left">
           <span className="inline-block text-[11px] font-bold tracking-[0.22em] uppercase text-[#DDB978] mb-1.5 lg:mb-3">
-            OUR CLIENTS & PARTNERS
+            TRUSTED BUSINESS RELATIONSHIPS
           </span>
           <h2 className="font-serif text-2xl sm:text-4xl xl:text-5xl font-medium leading-[1.12] text-[#F5F2EB] mb-2.5 lg:mb-4">
-            Chosen by leading interior & furniture brands
+            A Trusted Fabric Supplier for the Furnishing Industry.
           </h2>
           <p className="text-xs sm:text-base leading-relaxed text-[#F5F2EB]/75 max-w-xl mx-auto lg:mx-0 mb-3 lg:mb-6">
-            Top furniture makers and interior designers choose Romo fabrics for
-            their luxury sofas, curtains, and living projects.
+            We supply furnishing fabrics to showrooms, interior designers and businesses across the furnishing industry.
           </p>
         </div>
 

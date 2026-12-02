@@ -2,10 +2,10 @@
 
 import React, { useState, useEffect, useRef } from "react";
 
-const HEADLINE_PART_1 = "Premium Fabrics at";
-const HEADLINE_PART_2 = "Our Best Prices.";
+const HEADLINE_PART_1 = "Premium Furnishing Fabrics for ";
+const HEADLINE_PART_2 = "Every Business Need.";
 
-const SUBTEXT = "Wholesale supply of Sofa, Curtain & Cushion fabrics.";
+const SUBTEXT = "Premium sofa upholstery, curtain and cushion fabrics for businesses across Pakistan.";
 
 const COLORS = {
   ivory: "#F2E5CE",
@@ -15,9 +15,9 @@ const COLORS = {
 };
 
 const features = [
-  { title: "Repeat", subtitle: "Stock", icon: "stock" },
-  { title: "Direct", subtitle: "Mill Pricing", icon: "price" },
-  { title: "Verified", subtitle: "B2B Supply", icon: "verified" },
+  { title: "Repeat Stock", subtitle: "Availability", icon: "stock" },
+  { title: "Furnishing", subtitle: "Fabrics", icon: "price" },
+  { title: "Nationwide", subtitle: "B2B Supply", icon: "verified" },
 ];
 
 function FeatureIcon({ type }: { type: string }) {
@@ -29,6 +29,7 @@ function FeatureIcon({ type }: { type: string }) {
       strokeWidth="1.8"
       strokeLinecap="round"
       strokeLinejoin="round"
+      aria-hidden="true"
       className="w-4 h-4 sm:w-5 sm:h-5 md:w-[22px] md:h-[22px]"
     >
       {type === "stock" && (
@@ -140,6 +141,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
+      aria-labelledby="hero-heading"
       className="
         relative w-full
         h-[72svh] min-h-[540px] max-h-[680px]
@@ -154,6 +156,7 @@ export default function Hero() {
         muted
         playsInline
         preload="auto"
+        aria-hidden="true"
         className="
           absolute inset-0 z-0
           w-full h-full
@@ -164,9 +167,9 @@ export default function Hero() {
         <source src="/animation1.webm" type="video/webm" />
       </video>
 
-      {/* 2. Soft warm tint, mobile only, fades in with the text */}
+      {/* 2. Soft warm tint, all screens, fades in with the text */}
       <div
-        className={`md:hidden absolute inset-0 z-10 pointer-events-none transition-opacity duration-1000 ${
+        className={`absolute inset-0 z-10 pointer-events-none transition-opacity duration-1000 ${
           startTyping ? "opacity-100" : "opacity-0"
         }`}
         style={{
@@ -199,12 +202,13 @@ export default function Hero() {
             "
             style={{ color: COLORS.ivory }}
           >
-            WHOLESALE FABRIC SOLUTIONS
+            WHOLESALE FURNISHING FABRICS
           </span>
         </div>
 
-        {/* Main heading */}
+        {/* Visible heading is the real H1 (same look as before) */}
         <h1
+          id="hero-heading"
           className="
             font-serif
             text-[38px] sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl
@@ -213,11 +217,17 @@ export default function Hero() {
           "
           style={{ color: COLORS.ivory }}
         >
-          {HEADLINE_PART_1.substring(0, h1Index)}
+          {/* Full headline always in HTML for Google + screen readers */}
+          <span className="sr-only">
+            {HEADLINE_PART_1}
+            {HEADLINE_PART_2}
+          </span>
+          {/* Typewriter text, visual only */}
+          <span aria-hidden="true">{HEADLINE_PART_1.substring(0, h1Index)}</span>
         </h1>
 
-        {/* Highlighted heading */}
-        <div className="mt-2 md:mt-3 flex justify-start">
+        {/* Highlighted heading (original, unchanged) */}
+        <div aria-hidden="true" className="mt-2 md:mt-3 flex justify-start">
           <div
             className="
               inline-block
@@ -244,17 +254,17 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Subtitle */}
-        <p
-          className="
-            text-[15px] sm:text-sm md:text-sm lg:text-base xl:text-lg
-            mt-3 md:mt-4
-            font-normal drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]
-          "
-          style={{ color: COLORS.ivory }}
-        >
-          {SUBTEXT}
-        </p>
+       {/* Subtitle (bigger on desktop only) */}
+<p
+  className="
+    text-[1px] sm:text-sm md:text-lg lg:text-xl xl:text-1xl
+    mt-2 md:mt-3
+    font-normal drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]
+  "
+  style={{ color: COLORS.ivory }}
+>
+  {SUBTEXT}
+</p>
 
         {/* Explore button */}
         <div className="mt-3.5 md:mt-5 flex justify-start">
@@ -276,8 +286,8 @@ export default function Hero() {
               shadow-md hover:shadow-xl
             "
           >
-            Explore Catalogs
-            <span className="text-base">→</span>
+            Explore <span className="sr-only">Fabric</span> Catalogs
+            <span className="text-base" aria-hidden="true">→</span>
           </a>
         </div>
       </div>
@@ -332,7 +342,7 @@ export default function Hero() {
             />
 
             <div className="min-w-0 pl-0.5 text-left md:flex-1">
-              <h3
+              <p
                 className="
                   font-serif
                   text-[13.5px] sm:text-[15px] md:text-[22px]
@@ -344,7 +354,7 @@ export default function Hero() {
                 }}
               >
                 {item.title}
-              </h3>
+              </p>
 
               <p
                 className="

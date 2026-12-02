@@ -18,14 +18,14 @@ const VOLUMES = [
 ];
 
 const BOTTOM_TICKER_ITEMS = [
-  "BATCH CONSISTENCY",
-  "BOUCLÉ & RAW LINENS",
-  "CONTRACT GRADE WEAVES",
-  "CURTAINS DRAPERY",
-  "CUSHION UPHOLSTERY",
-  "50,000M READY STOCK",
-  "MILL-DIRECT PRICING",
-  "ROMO FURNISHERS",
+  "Curtains Drapery",
+  "Cushion Upholstery",
+  "Repeat Stock Availability",
+  "B2B Support",
+  "All Over Pakistan",
+  "Premium Fabrics",
+  "Sofa Fabrics",
+  "Wholesale Fabrics",
 ];
 
 // =========================================================================
@@ -71,15 +71,15 @@ export default function AboutPage() {
 
           <div className="relative z-10 max-w-lg p-6 sm:p-8 lg:-mt-16 xl:-mt-30 lg:ml-[34%] xl:ml-[45%] bg-white/50 sm:bg-white/40 backdrop-blur-[4px] rounded-2xl shadow-md text-center lg:text-left">
             <span className="text-[10px] sm:text-[11px] tracking-[3px] text-[#C75A28] mb-2 uppercase font-bold block drop-shadow-sm">
-              WHO WE ARE
+              ABOUT ROMO
             </span>
             
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-light leading-[1.12] mb-3 text-[#2B2C2A] drop-shadow-sm">
-              The Fabric Behind <span className="italic text-[#C75A28]">Beautiful Interiors.</span>
+              The Fabric Behind<span className="italic text-[#C75A28]">Beautiful Interiors.</span>
             </h1>
             
             <p className="text-xs sm:text-sm text-[#3d4331] font-medium leading-relaxed mb-6 max-w-sm mx-auto lg:mx-0 drop-shadow-sm">
-              Partnering with furniture brands and businesses to provide premium fabric collections, quality materials and dependable wholesale supply.
+              Premium upholstery and furnishing fabrics for businesses, designers and interior professionals.
             </p>
             
             <div>
@@ -108,7 +108,7 @@ export default function AboutPage() {
                   <span className="text-xs tracking-[4px] text-[#C75A28] font-bold block mb-2">01 / PURPOSE</span>
                   <h2 className="font-serif text-3xl sm:text-4xl font-light text-[#2B2C2A] mb-3">Our Mission</h2>
                   <p className="text-sm sm:text-base text-[#2B2C2A]/90 leading-relaxed font-light">
-                    To fulfill the evolving needs of Pakistan&apos;s furnishing industry through quality products, efficient sourcing, and lasting business relationships. We bridge the gap between global mills and local craftsmanship.
+                    To meet evolving market needs through quality fabrics, dependable supply and lasting business relationships.
                   </p>
                 </div>
               </div>
@@ -123,7 +123,7 @@ export default function AboutPage() {
                   <span className="text-xs tracking-[4px] text-[#C75A28] font-bold block mb-2">02 / VISION</span>
                   <h2 className="font-serif text-3xl sm:text-4xl font-light text-[#2B2C2A] mb-3">Our Vision</h2>
                   <p className="text-sm sm:text-base text-[#2B2C2A]/90 leading-relaxed font-light">
-                    To become a leading furnishing solutions brand, expanding our product range and capabilities to serve the industry&apos;s growing needs with uncompromised design, dependable inventory, and future-ready collections.
+                    To grow as a trusted fabric brand, expanding our range and reaching new markets through quality and consistency.
                   </p>
                 </div>
               </div>
@@ -186,13 +186,13 @@ export default function AboutPage() {
 
           <div className="max-w-7xl mx-auto px-6 mb-8 text-center relative z-10">
             <span className="text-[10px] uppercase tracking-[0.3em] text-[#C7B89A] font-bold block mb-1">
-              CATALOGUE VOLUMES
+              FEATURED COLLECTIONS
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#F5F2EB] font-light">
-              Interactive Swatch Volumes
+             Discover Fabrics. Explore Textures.
             </h2>
             <p className="text-xs sm:text-sm text-[#F5F2EB]/70 mt-1">
-              <span className="hidden sm:inline">Hover across our core fabric volumes to inspect texture profiles.</span>
+              <span className="hidden sm:inline">Take a closer look at our fabric collections, featuring distinctive textures and versatile designs.</span>
               <span className="sm:hidden">Tap across our core fabric volumes to inspect texture profiles.</span>
             </p>
           </div>

@@ -33,7 +33,7 @@ export default function BrandPromise() {
             />
           </div>
           <span className="text-[10px] uppercase tracking-widest text-[#2B2C2A]/50 mt-2.5 block text-center lg:text-left">
-            Central Warehouse Inspection & QC Desk
+           THE ROMO B2B PROMISE
           </span>
         </div>
 
@@ -47,15 +47,15 @@ export default function BrandPromise() {
             </span>
 
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#2B2C2A] leading-[1.12] tracking-tight">
-              200,000+ Meters Ready. <br />
-              Hundreds of Retailers. <br />
+              Premium Furnishing Fabrics.<br />
+              
               <span className="italic font-normal text-[#484F39]">
-                One Direct Mill Source.
+                 Reliable Supply Across Pakistan. 
               </span>
             </h2>
 
             <p className="text-xs sm:text-[13px] font-medium text-[#2B2C2A]/85 leading-relaxed pt-0.5">
-              Pakistan’s premier mill-direct textile partner—supplying furnishing showrooms, commercial developers, and interior designers across Lahore, Karachi, Islamabad, and nationwide.
+             Reliable furnishing fabric supply with repeat stock and a nationwide network of warehouses.
             </p>
           </div>
 
@@ -65,14 +65,14 @@ export default function BrandPromise() {
             {/* Point 1 */}
             <div className="space-y-0.5">
               <h3 className="font-serif text-base sm:text-lg text-[#2B2C2A] font-semibold">
-                1. Pre-dispatch roll inspection
+                1. Premium Furnishing Fabrics
               </h3>
             </div>
 
             {/* Point 2 */}
             <div className="pt-2.5 border-t border-[#C7B89A]/30 space-y-0.5">
               <h3 className="font-serif text-base sm:text-lg text-[#2B2C2A] font-semibold">
-                2. Guaranteed dye-lot continuity
+                2. Repeat Stock Availability
               </h3>
              
             </div>
@@ -80,7 +80,7 @@ export default function BrandPromise() {
             {/* Point 3 */}
             <div className="pt-2.5 border-t border-[#C7B89A]/30 space-y-0.5">
               <h3 className="font-serif text-base sm:text-lg text-[#2B2C2A] font-semibold">
-                3. Direct mill wholesale rates
+                3. Nationwide Warehouse Network
               </h3>
              
             </div>
@@ -88,7 +88,7 @@ export default function BrandPromise() {
             {/* Point 4 */}
             <div className="pt-2.5 border-t border-[#C7B89A]/30 space-y-0.5">
               <h3 className="font-serif text-base sm:text-lg text-[#2B2C2A] font-semibold">
-                4. 24-Hour nationwide dispatch
+                4. Nationwide B2B Supply
               </h3>
               
             </div>
@@ -101,7 +101,7 @@ export default function BrandPromise() {
               href="/contact"
               className="inline-block text-[11px] sm:text-xs uppercase tracking-[0.2em] font-bold text-[#484F39] hover:text-[#C75A28] pb-1 border-b-2 border-[#484F39] hover:border-[#C75A28] transition-all"
             >
-              REQUEST BULK SWATCHES & CATALOG →
+              Request a Quote →
             </Link>
           </div>
 

@@ -4,12 +4,12 @@
 const TICKER_ITEMS = [
   "Curtains Drapery",
   "Cushion Upholstery",
-  "50,000m Ready Stock",
-  "Mill-Direct Rates",
-  "24H Fast Dispatch",
-  "Batch Consistency",
-  "Bouclé & Raw Linens",
-  "Contract Grade Weaves",
+  "Repeat Stock Availability",
+  "B2B Support",
+  "All Over Pakistan",
+  "Premium Fabrics",
+  "Sofa Fabrics",
+  "Wholesale Fabrics",
 ];
 
 export default function Ticker() {

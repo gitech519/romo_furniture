@@ -144,7 +144,7 @@ export default function FeatureShowcase() {
 
           <div className="mt-3 sm:mt-4 shrink-0 flex flex-col items-center justify-center gap-2 sm:gap-3 z-20">
             <span className="text-[8px] sm:text-xs font-serif italic tracking-[0.3em] sm:tracking-[0.35em] uppercase drop-shadow-md">
-              furnishers • wholesale living
+              FEATURED FABRIC COLLECTIONS
             </span>
             <Link
               href={CATALOG_LINK}

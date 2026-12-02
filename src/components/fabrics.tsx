@@ -2,14 +2,15 @@
 import React, { useState } from "react";
 
 const FABRICS_LIST = [
+  { id: "velvet", name: "Velvet", image: "/fabrics/velvet.webp" },
+  { id: "sheer", name: "Sheer", image: "/fabrics/sheer.webp" },
   { id: "chenille", name: "Chenille", image: "/fabrics/Chenille.webp" },
   { id: "georgette", name: "Georgette", image: "/fabrics/Georgette.webp" },
   { id: "jute", name: "Jute", image: "/fabrics/Jute.webp" },
   { id: "organza", name: "Organza", image: "/fabrics/Organza.webp" },
   { id: "self-textured-velvet", name: "Self Textured Velvet", image: "/fabrics/Self%20textured%20Velvet.webp" },
-  { id: "sheer", name: "Sheer", image: "/fabrics/sheer.webp" },
   { id: "suede", name: "Suede", image: "/fabrics/Suede.webp" },
-  { id: "velvet", name: "Velvet", image: "/fabrics/velvet.webp" },
+  
 ];
 
 export default function ShadeFilter() {
@@ -47,12 +48,12 @@ export default function ShadeFilter() {
       <div className="max-w-6xl mx-auto">
         <div className="mb-6 sm:mb-8">
           <span className="text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-1.5">
-            THE TEXTILE ARCHIVE
+            FABRIC COLLECTION
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#2B2C2A] tracking-tight leading-[1.1]">
-            Your colours. <br />
+            Explore Our Wholesale Furnishing<br />
             <span className="italic font-normal text-[#484F39]">
-              Your kind of calm.
+              Fabric Collections.
             </span>
           </h2>
         </div>
