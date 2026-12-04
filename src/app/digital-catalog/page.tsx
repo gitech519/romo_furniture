@@ -41,22 +41,17 @@ function BookCardContent({ book }: { book: CatalogBook }) {
 
   return (
     <>
-      {/* Clean Book Cover Box */}
-      <div className="relative w-full aspect-[4/4.7] bg-[#EFECE6] rounded-xl sm:rounded-2xl overflow-hidden mb-2.5 sm:mb-3 shadow-sm group-hover:shadow-md transition-all duration-300 border border-[#C7B89A]/30">
-        {/* Badge: mobile pe chhota, desktop pe original size */}
-        <span className="absolute top-1.5 left-1.5 sm:top-3 sm:left-3 z-10 bg-white/90 backdrop-blur-sm text-[#2B2C2A] text-[7px] min-[380px]:text-[8px] sm:text-[10px] font-bold uppercase tracking-[0.04em] sm:tracking-wider leading-none whitespace-nowrap px-1.5 py-[3px] sm:px-2.5 sm:py-1 rounded sm:rounded-md shadow-xs">
-          {isReady ? book.gsm : "Coming Soon"}
-        </span>
-
+      {/* Book Cover Box */}
+      <div className="relative w-full aspect-square bg-[#EFECE6] rounded-xl sm:rounded-2xl overflow-hidden mb-2.5 sm:mb-3 shadow-sm group-hover:shadow-md transition-shadow duration-300 border border-[#C7B89A]/30">
         {book.coverImage ? (
           <img
             src={book.coverImage}
             alt={book.name ? `${book.catNo} ${book.name}` : book.catNo}
             loading="lazy"
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            className="absolute inset-0 w-full h-full object-contain"
           />
         ) : (
-          <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#EFECE6] via-[#E6E0D2] to-[#D8C3A5]/60 group-hover:scale-105 transition-transform duration-500">
+          <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#EFECE6] via-[#E6E0D2] to-[#D8C3A5]/60">
             <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.25em] text-[#484F39] font-bold mb-1">
               CAT No.
             </span>
@@ -65,12 +60,17 @@ function BookCardContent({ book }: { book: CatalogBook }) {
             </span>
           </div>
         )}
+
+        {/* Label: sirf tablet aur desktop pe */}
+        <span className="hidden sm:block absolute top-1.5 left-1.5 xl:top-2 xl:left-2 z-10 bg-white text-[#1A1A1A] text-[8px] xl:text-[10px] font-bold uppercase leading-none whitespace-nowrap px-1.5 py-[3px] xl:px-2 xl:py-1 rounded xl:rounded-md shadow-md">
+          {isReady ? book.gsm : "Coming Soon"}
+        </span>
       </div>
 
       {/* Details underneath */}
       <div className="flex flex-col gap-0.5 sm:gap-1 px-1 text-left">
         {isReady && (
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-bold text-[#484F39]">
+          <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-0.5 text-[9px] sm:text-[10px] uppercase tracking-[0.15em] font-bold text-[#484F39]">
             <span>{book.application}</span>
             <span className="text-[#C75A28] font-semibold tracking-normal normal-case text-[11px] sm:text-xs">
               {book.shadesCount}
@@ -78,13 +78,12 @@ function BookCardContent({ book }: { book: CatalogBook }) {
           </div>
         )}
 
-        {/* Mobile pe hidden (cover pe already likha hai), desktop pe visible */}
-        <h2 className="sr-only sm:not-sr-only font-serif sm:text-2xl text-[#2B2C2A] group-hover:text-[#C75A28] transition-colors leading-tight">
+        <h2 className="sr-only sm:not-sr-only font-serif sm:text-xl lg:text-2xl text-[#2B2C2A] group-hover:text-[#C75A28] transition-colors leading-tight">
           {book.name ? `${book.catNo} — ${book.name}` : book.catNo}
         </h2>
 
         {!isReady && (
-          <span className="hidden sm:block text-xs text-[#C75A28] font-semibold">
+          <span className="text-[11px] sm:text-xs text-[#C75A28] font-semibold">
             Coming Soon
           </span>
         )}
@@ -114,7 +113,7 @@ export default function DigitalCatalogHub() {
   }, [comingSoonBook]);
 
   const cardClass =
-    "group flex flex-col bg-transparent cursor-pointer w-full max-w-[340px] text-left";
+    "group flex flex-col justify-start bg-transparent cursor-pointer w-full min-w-0 max-w-[420px] text-left";
 
   return (
     <main className="min-h-screen bg-[#F5F2EB] text-[#2B2C2A] font-sans selection:bg-[#484F39] selection:text-[#F5F2EB] flex flex-col justify-between">
@@ -122,7 +121,7 @@ export default function DigitalCatalogHub() {
         <Navbar />
 
         {/* Header */}
-        <section className="w-full px-5 sm:px-10 lg:px-16 pt-10 sm:pt-14 pb-4">
+        <section className="w-full px-4 sm:px-10 lg:px-16 pt-10 sm:pt-14 pb-4">
           <div className="max-w-7xl mx-auto">
             <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-1.5">
               THE TEXTILE ARCHIVE
@@ -137,9 +136,9 @@ export default function DigitalCatalogHub() {
         </section>
 
         {/* Books Grid */}
-        <section className="w-full px-5 sm:px-10 lg:px-16 pt-4 pb-20 sm:pb-28">
+        <section className="w-full px-4 sm:px-10 lg:px-16 pt-4 pb-20 sm:pb-28">
           <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-8 justify-items-start">
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-8 justify-items-center items-start">
               {CATALOG_BOOKS.map((book) =>
                 book.link ? (
                   <Link key={book.id} href={book.link} className={cardClass}>
