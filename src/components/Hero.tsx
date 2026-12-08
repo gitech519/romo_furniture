@@ -156,6 +156,7 @@ export default function Hero() {
         muted
         playsInline
         preload="auto"
+        poster="/hero-poster.webp"
         aria-hidden="true"
         className="
           absolute inset-0 z-0
