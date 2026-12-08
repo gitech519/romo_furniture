@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 
@@ -12,8 +13,25 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="h-full" data-scroll-behavior="smooth" suppressHydrationWarning>
-      <body className="min-h-full bg-[#F5F2EB] text-[#2B2C2A]" suppressHydrationWarning>
+    <html
+      lang="en"
+      className="h-full"
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
+      <head>
+        <link
+          rel="preload"
+          as="image"
+          href="/hero-poster.webp"
+          fetchPriority="high"
+        />
+      </head>
+
+      <body
+        className="min-h-full bg-[#F5F2EB] text-[#2B2C2A]"
+        suppressHydrationWarning
+      >
         {children}
       </body>
     </html>

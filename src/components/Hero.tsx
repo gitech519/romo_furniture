@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
@@ -223,6 +224,7 @@ export default function Hero() {
             {HEADLINE_PART_1}
             {HEADLINE_PART_2}
           </span>
+
           {/* Typewriter text, visual only */}
           <span aria-hidden="true">{HEADLINE_PART_1.substring(0, h1Index)}</span>
         </h1>
