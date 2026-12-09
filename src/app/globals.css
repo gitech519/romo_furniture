@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 /* Fonts are self hosted through npm packages, so no external request at load time */
@@ -67,6 +68,7 @@ h3 {
       transform 0.6s ease-out;
     transition-delay: var(--reveal-delay, 0ms);
   }
+
   .reveal.is-in {
     opacity: 1;
     transform: none;
@@ -75,6 +77,7 @@ h3 {
   .ticker-track {
     animation: ticker 40s linear infinite;
   }
+
   .ticker:hover .ticker-track {
     animation-play-state: paused;
   }
@@ -90,23 +93,16 @@ h3 {
   outline: 2px solid var(--color-terracotta);
   outline-offset: 3px;
 }
-@keyframes marquee {
-  0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
-}
 
-.animate-marquee {
-  display: flex;
-  width: max-content;
-  animation: marquee 35s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused; /* Hover karne par ruk jayega taake shopkeeper aasaani se padh sake */
-}
+/* Marquee animation */
 @keyframes marquee {
-  0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .animate-marquee {
@@ -116,5 +112,5 @@ h3 {
 }
 
 .animate-marquee:hover {
-  animation-play-state: paused; /* Mouse lane par aahista se ruk jayegi */
+  animation-play-state: paused;
 }
