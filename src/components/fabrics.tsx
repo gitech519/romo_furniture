@@ -1,5 +1,7 @@
+
 "use client";
 import React, { useState } from "react";
+import Image from "next/image";
 
 const FABRICS_LIST = [
   { id: "velvet", name: "Velvet", image: "/fabrics/velvet.webp" },
@@ -8,9 +10,12 @@ const FABRICS_LIST = [
   { id: "georgette", name: "Georgette", image: "/fabrics/Georgette.webp" },
   { id: "jute", name: "Jute", image: "/fabrics/Jute.webp" },
   { id: "organza", name: "Organza", image: "/fabrics/Organza.webp" },
-  { id: "self-textured-velvet", name: "Self Textured Velvet", image: "/fabrics/Self%20textured%20Velvet.webp" },
+  {
+    id: "self-textured-velvet",
+    name: "Self Textured Velvet",
+    image: "/fabrics/Self%20textured%20Velvet.webp",
+  },
   { id: "suede", name: "Suede", image: "/fabrics/Suede.webp" },
-  
 ];
 
 export default function ShadeFilter() {
@@ -39,19 +44,30 @@ export default function ShadeFilter() {
 
   const handleWhatsAppOrder = (fabricName: string) => {
     const phoneNumber = "03135288233";
-    const message = encodeURIComponent(`Hi, I want to order/inquire about the fabric: ${fabricName}`);
-    window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
+    const message = encodeURIComponent(
+      `Hi, I want to order/inquire about the fabric: ${fabricName}`
+    );
+
+    window.open(
+      `https://wa.me/${phoneNumber}?text=${message}`,
+      "_blank"
+    );
   };
 
   return (
-    <section id="shades" className="py-10 lg:py-14 bg-[#F5F2EB] px-4 sm:px-8 lg:px-12 border-b border-[#C7B89A]/40 font-sans">
+    <section
+      id="shades"
+      className="py-10 lg:py-14 bg-[#F5F2EB] px-4 sm:px-8 lg:px-12 border-b border-[#C7B89A]/40 font-sans"
+    >
       <div className="max-w-6xl mx-auto">
         <div className="mb-6 sm:mb-8">
           <span className="text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-1.5">
             FABRIC COLLECTION
           </span>
+
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#2B2C2A] tracking-tight leading-[1.1]">
-            Explore Our Wholesale Furnishing<br />
+            Explore Our Wholesale Furnishing
+            <br />
             <span className="italic font-normal text-[#484F39]">
               Fabric Collections.
             </span>
@@ -60,7 +76,10 @@ export default function ShadeFilter() {
 
         <div className="flex items-center gap-2.5 pb-6 border-b border-[#C7B89A]/30 overflow-x-auto scrollbar-none">
           <button
-            onClick={() => { setSelectedCategory("all"); setCurrentIndex(0); }}
+            onClick={() => {
+              setSelectedCategory("all");
+              setCurrentIndex(0);
+            }}
             className={`px-5 sm:px-6 h-11 inline-flex items-center justify-center rounded-full border text-sm sm:text-base font-serif font-semibold tracking-wide transition-all shrink-0 cursor-pointer ${
               selectedCategory === "all"
                 ? "bg-[#484F39] border-[#484F39] text-[#F5F2EB] shadow-md font-semibold"
@@ -69,11 +88,14 @@ export default function ShadeFilter() {
           >
             All Fabrics
           </button>
-          
+
           {FABRICS_LIST.map((fabric) => (
             <button
               key={fabric.id}
-              onClick={() => { setSelectedCategory(fabric.name); setCurrentIndex(0); }}
+              onClick={() => {
+                setSelectedCategory(fabric.name);
+                setCurrentIndex(0);
+              }}
               className={`px-4 sm:px-5 py-2 rounded-full text-base sm:text-lg font-serif font-bold tracking-wide transition-all shrink-0 cursor-pointer ${
                 selectedCategory === fabric.name
                   ? "bg-[#484F39] text-[#F5F2EB] shadow-md font-semibold"
@@ -88,15 +110,20 @@ export default function ShadeFilter() {
         <div className="mt-6 sm:mt-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
             {currentItems.map((fabric) => (
-              <div key={fabric.id} className="group flex flex-col bg-transparent rounded-xl transition-all duration-300">
-                <div 
+              <div
+                key={fabric.id}
+                className="group flex flex-col bg-transparent rounded-xl transition-all duration-300"
+              >
+                <div
                   onClick={() => setActiveModalImage(fabric.image)}
                   className="relative w-full aspect-[4/3] bg-[#EFECE6] rounded-lg sm:rounded-xl overflow-hidden mb-2 sm:mb-3 shadow-xs cursor-pointer group-hover:shadow-md transition-all flex items-center justify-center"
                 >
-                  <img
+                  <Image
                     src={fabric.image}
                     alt={fabric.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    fill
+                    sizes="(max-width: 639px) calc((100vw - 44px) / 2), (max-width: 1023px) calc((100vw - 88px) / 2), (max-width: 1279px) calc((100vw - 168px) / 4), 270px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
 
@@ -104,6 +131,7 @@ export default function ShadeFilter() {
                   <h3 className="font-serif text-sm sm:text-xl text-[#2B2C2A] group-hover:text-[#C75A28] transition-colors leading-tight truncate">
                     {fabric.name}
                   </h3>
+
                   <button
                     onClick={() => handleWhatsAppOrder(fabric.name)}
                     className="w-full bg-[#484F39] hover:bg-[#2B2C2A] text-[#F5F2EB] py-1.5 sm:py-2.5 px-2 rounded-md sm:rounded-lg text-[10px] sm:text-xs uppercase tracking-wider font-bold transition-all text-center cursor-pointer shadow-xs"
@@ -117,23 +145,31 @@ export default function ShadeFilter() {
 
           {filteredProducts.length > 4 && (
             <div className="flex items-center justify-center gap-4 mt-8">
-              <button 
+              <button
                 onClick={handlePrev}
                 disabled={currentIndex === 0}
                 className={`w-10 h-10 rounded-full flex items-center justify-center shadow-md transition-all cursor-pointer ${
-                  currentIndex === 0 ? "bg-[#D6CFC7] text-[#999] cursor-not-allowed opacity-50" : "bg-[#484F39] text-[#F5F2EB] hover:bg-[#2B2C2A]"
+                  currentIndex === 0
+                    ? "bg-[#D6CFC7] text-[#999] cursor-not-allowed opacity-50"
+                    : "bg-[#484F39] text-[#F5F2EB] hover:bg-[#2B2C2A]"
                 }`}
               >
                 ←
               </button>
+
               <span className="text-xs font-serif text-[#484F39]">
-                Showing {currentIndex + 1} - {Math.min(currentIndex + 4, filteredProducts.length)} of {filteredProducts.length}
+                Showing {currentIndex + 1} -{" "}
+                {Math.min(currentIndex + 4, filteredProducts.length)} of{" "}
+                {filteredProducts.length}
               </span>
-              <button 
+
+              <button
                 onClick={handleNext}
                 disabled={currentIndex + 4 >= filteredProducts.length}
                 className={`w-10 h-10 rounded-full flex items-center justify-center shadow-md transition-all cursor-pointer ${
-                  currentIndex + 4 >= filteredProducts.length ? "bg-[#D6CFC7] text-[#999] cursor-not-allowed opacity-50" : "bg-[#484F39] text-[#F5F2EB] hover:bg-[#2B2C2A]"
+                  currentIndex + 4 >= filteredProducts.length
+                    ? "bg-[#D6CFC7] text-[#999] cursor-not-allowed opacity-50"
+                    : "bg-[#484F39] text-[#F5F2EB] hover:bg-[#2B2C2A]"
                 }`}
               >
                 →
@@ -144,11 +180,29 @@ export default function ShadeFilter() {
       </div>
 
       {activeModalImage && (
-        <div onClick={() => setActiveModalImage(null)} className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 cursor-pointer">
-          <div className="relative max-w-3xl w-full bg-[#F5F2EB] p-3 rounded-2xl shadow-2xl" onClick={(e) => e.stopPropagation()}>
-            <button onClick={() => setActiveModalImage(null)} className="absolute -top-4 -right-4 bg-[#2B2C2A] text-white w-9 h-9 rounded-full font-bold flex items-center justify-center shadow-md hover:bg-[#C75A28] transition-colors cursor-pointer z-10">✕</button>
-            <div className="relative w-full h-[70vh] flex items-center justify-center">
-              <img src={activeModalImage} alt="Fabric Zoom" className="max-w-full max-h-full object-contain rounded-xl" />
+        <div
+          onClick={() => setActiveModalImage(null)}
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 cursor-pointer"
+        >
+          <div
+            className="relative max-w-3xl w-full bg-[#F5F2EB] p-3 rounded-2xl shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setActiveModalImage(null)}
+              className="absolute -top-4 -right-4 bg-[#2B2C2A] text-white w-9 h-9 rounded-full font-bold flex items-center justify-center shadow-md hover:bg-[#C75A28] transition-colors cursor-pointer z-10"
+            >
+              ✕
+            </button>
+
+            <div className="relative w-full h-[70vh]">
+              <Image
+                src={activeModalImage}
+                alt="Fabric Zoom"
+                fill
+                sizes="(max-width: 768px) 100vw, 768px"
+                className="object-contain rounded-xl"
+              />
             </div>
           </div>
         </div>

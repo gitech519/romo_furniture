@@ -1,7 +1,7 @@
-
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
+import { preload } from "react-dom";
 
 const HEADLINE_PART_1 = "Premium Furnishing Fabrics for ";
 const HEADLINE_PART_2 = "Every Business Need.";
@@ -58,6 +58,9 @@ function FeatureIcon({ type }: { type: string }) {
 }
 
 export default function Hero() {
+  // Poster ko pehle se preload karo taake pehla frame jaldi dikhe
+  preload("/hero-poster.webp", { as: "image", fetchPriority: "high" });
+
   const [startTyping, setStartTyping] = useState(false);
   const [h1Index, setH1Index] = useState(0);
   const [h2Index, setH2Index] = useState(0);

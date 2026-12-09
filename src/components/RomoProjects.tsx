@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 /* ============================================================
    SETTINGS
@@ -20,7 +21,7 @@ export default function ColorVibrancy() {
   return (
     <section className="w-full bg-[#2E3525] border-y border-white/10 select-none">
       <div className="w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-center gap-4 lg:gap-12 px-6 sm:px-10 py-6 lg:py-14">
-        
+
         {/* LEFT: text */}
         <div className="lg:col-span-6 text-center lg:text-left">
           <span className="inline-block text-[11px] font-bold tracking-[0.22em] uppercase text-[#DDB978] mb-1.5 lg:mb-3">
@@ -41,16 +42,17 @@ export default function ColorVibrancy() {
               <div
                 key={project.id}
                 title={project.name}
-                /* Yahan max-w chota kiya hai mobile ke liye aur lg:max-w-none desktop ke liye */
                 className={`mx-auto w-full max-w-[100px] sm:max-w-[130px] lg:max-w-none aspect-square rounded-xl sm:rounded-2xl bg-[#F2E5CE] p-[2px] sm:p-1 shadow-lg shadow-black/30 ${
                   idx % 3 === 1 ? "translate-y-2 lg:translate-y-8" : "-translate-y-1 lg:translate-y-0"
                 }`}
               >
-                <div className="w-full h-full rounded-[10px] sm:rounded-[13px] overflow-hidden bg-white">
-                  <img
+                <div className="relative w-full h-full rounded-[10px] sm:rounded-[13px] overflow-hidden bg-white">
+                  <Image
                     src={project.image}
                     alt={project.name}
-                    className="w-full h-full object-contain"
+                    fill
+                    sizes="(max-width: 640px) 100px, (max-width: 1024px) 130px, 170px"
+                    className="object-contain"
                   />
                 </div>
               </div>
