@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "ROMO Furnishers",
-    title: "Wholesale Upholstery & Curtain Fabrics | ROMO Furnishers",
+    title: "Wholesale Upholstery & Curtain Fabrics",
     description:
       "Explore premium wholesale sofa upholstery, curtain and cushion fabrics. ROMO Furnishers supplies furnishing businesses across Pakistan.",
     locale: "en_PK",
