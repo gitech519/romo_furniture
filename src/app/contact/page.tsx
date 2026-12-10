@@ -131,10 +131,10 @@ export default function ContactPage() {
                     </h2>
 
                     <a
-                      href="mailto:info@romofurnitures.com"
+                      href="mailto:info@romofurnishers.com"
                       className="font-sans text-xs sm:text-sm text-[#2B2C2A] hover:text-[#C75A28] transition-colors font-medium underline underline-offset-4 break-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
-                      info@romofurnitures.com
+                      info@romofurnishers.com
                     </a>
                   </div>
 

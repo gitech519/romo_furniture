@@ -154,7 +154,7 @@ export default function AboutPage() {
 
             <div>
               <Link
-                href="/products"
+                href="/products/sofa"
                 className="inline-block bg-[#C75A28] hover:bg-[#3d4331] text-[#F5F2EB] text-xs uppercase tracking-widest font-bold px-6 py-3 rounded-xl transition-all shadow-lg"
               >
                 Explore Collections →

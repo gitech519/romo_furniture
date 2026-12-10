@@ -42,7 +42,7 @@ export default function SofaHubPage() {
           Sofa Upholstery Fabrics
         </h1>
         <p className="text-xs sm:text-sm text-[#2B2C2A]/70 max-w-xl leading-relaxed">
-          Explore our exclusive range of premium sofa fabrics. Select a collection below to view all available shade swatches and options.
+          Explore our premium range of sofa upholstery fabrics, available in a variety of Texture and colours.
         </p>
 
         {/* Clean Filter Tabs (Sirf All aur Velvet) */}
@@ -95,7 +95,7 @@ export default function SofaHubPage() {
                     {product.name}
                   </h3>
                   <div className="flex items-center justify-between mt-1 pt-2 border-t border-[#C7B89A]/30 text-xs font-bold text-[#484F39]">
-                    <span>View Shades & Swatches</span>
+                    <span>Explore Available Colors</span>
                     <span className="group-hover:translate-x-1 transition-transform">→</span>
                   </div>
                 </div>

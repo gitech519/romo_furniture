@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState } from "react";
@@ -289,7 +288,7 @@ export default function ShowroomPage() {
                 ))}
               </div>
 
-              <div className="relative mx-auto aspect-[503/896] max-h-[500px] w-full max-w-sm -translate-y-10 overflow-hidden rounded-3xl border border-white/15 bg-neutral-900 shadow-2xl">
+              <div className="relative col-span-6 mx-auto aspect-[503/896] max-h-[640px] w-full max-w-sm overflow-hidden rounded-3xl border border-white/15 bg-neutral-900 shadow-2xl">
                 {activeSlide === null ? (
                   <>
                     <video

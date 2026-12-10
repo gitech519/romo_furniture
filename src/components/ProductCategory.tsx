@@ -157,6 +157,18 @@ export default function RoomInspirations() {
 
         </div>
 
+        {/* ========================================================
+            3. VISIT SHOWROOM BUTTON
+            ======================================================== */}
+                <div className="flex justify-center pt-2 sm:pt-1">
+  <Link
+    href="/showroom"
+    className="inline-flex items-center gap-2 border-b-2 border-[#484F39] px-1 pb-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.15em] sm:tracking-[0.25em] text-[#484F39] transition-colors duration-300 hover:border-[#C75A28] hover:text-[#C75A28]"
+  >
+    <span>Visit Our Showroom</span>
+    <span aria-hidden="true">→</span>
+  </Link>
+</div>
       </div>
     </section>
   );
