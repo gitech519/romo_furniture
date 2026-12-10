@@ -15,7 +15,7 @@ const SCROLL_SPEED = "30s";
 const BANNER = "/Romo%20books/Romo.webp";
 
 type Item = {
-  tag: string;
+  /*tag: string;*/
   image: string;
   fallback: string;
 };
@@ -26,19 +26,19 @@ type Item = {
 
 const LEFT_ITEMS: Item[] = [
   {
-    tag: "340 GSM",
+    /*tag: "340 GSM",*/
     image: "/Romo%20books/ROMO1.webp",
     fallback:
       "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=400&q=80",
   },
   {
-    tag: "280 GSM",
+    /*tag: "280 GSM",*/
     image: "/Romo%20books/ROMO2.webp",
     fallback:
       "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=400&q=80",
   },
   {
-    tag: "300 GSM",
+    /*tag: "300 GSM",*/
     image: "/Romo%20books/ROMO3.webp",
     fallback:
       "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=400&q=80",
@@ -47,19 +47,19 @@ const LEFT_ITEMS: Item[] = [
 
 const RIGHT_ITEMS: Item[] = [
   {
-    tag: "110 GSM",
+    /*tag: "110 GSM",*/
     image: "/Romo%20books/ROMO4.webp",
     fallback:
       "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=400&q=80",
   },
   {
-    tag: "280 GSM",
+    /*tag: "280 GSM",*/
     image: "/Romo%20books/ROMO5.webp",
     fallback:
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=400&q=80",
   },
   {
-    tag: "220 GSM",
+    /*tag: "220 GSM",*/
     image: "/Romo%20books/ROMO6.webp",
     fallback:
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=400&q=80",
@@ -114,9 +114,6 @@ function ScrollColumn({
               }}
             />
 
-            <span className="absolute bottom-2 right-2 bg-white/90 backdrop-blur-md text-[#3d4331] text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded-full z-10 border border-white/30 shadow-md">
-              {item.tag}
-            </span>
           </Link>
         ))}
       </div>

@@ -8,7 +8,7 @@ type CatalogBook = {
   id: string;
   catNo: string;
   name?: string;
-  gsm?: string;
+  /*gsm?: string;*/
   application?: string;
   shadesCount?: string;
   coverImage?: string;
@@ -23,7 +23,7 @@ const CATALOG_BOOKS: CatalogBook[] = [
     id: "105",
     catNo: "CAT No. 105",
     name: "Mosha Velvet",
-    gsm: "220 GSM",
+    /*gsm: "220 GSM",*/
     application: "Sofa and Curtains Fabrics",
     shadesCount: "36 Colors Available",
     coverImage: "/catalog105/105book.webp",
@@ -61,10 +61,8 @@ function BookCardContent({ book }: { book: CatalogBook }) {
           </div>
         )}
 
-        {/* Label: sirf tablet aur desktop pe */}
-        <span className="hidden sm:block absolute top-1.5 left-1.5 xl:top-2 xl:left-2 z-10 bg-white text-[#1A1A1A] text-[8px] xl:text-[10px] font-bold uppercase leading-none whitespace-nowrap px-1.5 py-[3px] xl:px-2 xl:py-1 rounded xl:rounded-md shadow-md">
-          {isReady ? book.gsm : "Coming Soon"}
-        </span>
+        
+        
       </div>
 
       {/* Details underneath */}
