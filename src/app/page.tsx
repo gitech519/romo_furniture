@@ -14,6 +14,10 @@ import BrandPromise from "@/components/BrandPromise";
 
 const siteUrl = "https://www.romofurnishers.com";
 
+// ==========================================
+// HOMEPAGE SEO METADATA
+// ==========================================
+
 export const metadata: Metadata = {
   title: "ROMO Furnishers | Wholesale Fabric Supplier in Pakistan",
 
@@ -62,7 +66,6 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       name: "ROMO Furnishers",
-      
       url: `${siteUrl}/`,
       publisher: {
         "@id": `${siteUrl}/#organization`,
@@ -73,8 +76,15 @@ const jsonLd = {
       "@id": `${siteUrl}/#organization`,
       name: "ROMO Furnishers",
       url: `${siteUrl}/`,
+
+      sameAs: [
+        "https://www.facebook.com/romofurnishers/",
+        "https://www.instagram.com/romofurnishers/",
+      ],
+
       description:
         "ROMO Furnishers is an independent B2B wholesale furnishing fabric supplier based in Pakistan, serving furniture manufacturers, furnishing stores, fabric dealers and interior businesses with sofa upholstery, curtain and cushion fabrics.",
+
       areaServed: {
         "@type": "Country",
         name: "Pakistan",

@@ -226,8 +226,8 @@ function SofaDetailContent() {
   };
 
   const whatsappMessage = encodeURIComponent(
-  `Hello ROMO Furnishers, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Curtain Fabrics.`
-);
+    `Hello ROMO Furnishings, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Sofa Upholstery.`
+  );
   const whatsappUrl = `https://wa.me/923125298233?text=${whatsappMessage}`;
 
   return (
