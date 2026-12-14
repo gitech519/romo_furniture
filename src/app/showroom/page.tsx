@@ -615,10 +615,10 @@ export default function ShowroomPage() {
                   </span>
 
                   <a
-                    href="mailto:info@romofurnitures.com"
+                    href="mailto:info@romofurnishers.com"
                     className="block font-sans text-sm font-medium text-[#F5F2EB] transition-colors hover:text-[#D8C3A5] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8C3A5] sm:text-base"
                   >
-                    info@romofurnitures.com
+                    info@romofurnishers.com
                   </a>
                 </div>
 

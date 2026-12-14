@@ -126,7 +126,7 @@ export default function RoomInspirations() {
             {/* 👇 CURTAINS BUTTON POSITION: 'top-[42%]' ko aap upar/neeche kar sakti hain */}
             <div className="absolute top-[42%] left-[6%] z-20 whitespace-nowrap">
               <Link
-                href="/products/curtain"
+                href="/products/curtains"
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[9px] uppercase tracking-[0.12em] font-medium text-[#3d4331] border border-[#3d4331] bg-transparent hover:bg-[#80451C] hover:text-white hover:border-[#80451C] backdrop-blur-sm transition-all duration-300 shadow-sm"
               >
                 <span>EXPLORE COLLECTION</span>

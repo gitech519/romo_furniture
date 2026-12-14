@@ -8,7 +8,6 @@ import Link from "next/link";
 /* ============================================================
    SETTINGS
    ============================================================ */
-const CATALOG_LINK = "/digital-catalog";
 
 const CLIENT_PROJECTS = [
   { id: 1, name: "Silaj", image: "/projects/project1.webp" },
