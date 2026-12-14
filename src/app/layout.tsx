@@ -7,13 +7,13 @@ const siteUrl = "https://www.romofurnishers.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "Premium Wholesale Furnishing Fabrics Supplier in Pakistan",
+  title: "ROMO Furnishers Wholesale Fabric Supplier in Pakistan",
 
   description:
     "ROMO Furnishers supplies premium wholesale sofa upholstery, curtain and cushion fabrics to furnishing stores, dealers and interior businesses across Pakistan.",
 
   alternates: {
-    canonical: "/",
+    canonical: `${siteUrl}/`,
   },
 
   robots: {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "ROMO Furnishers",
-    title: "Wholesale Upholstery & Curtain Fabrics",
+    title: "ROMO Furnishers Wholesale Fabric Supplier in Pakistan",
     description:
       "Explore premium wholesale sofa upholstery, curtain and cushion fabrics. ROMO Furnishers supplies furnishing businesses across Pakistan.",
     locale: "en_PK",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Wholesale Upholstery & Curtain Fabrics | ROMO Furnishers",
+    title: "ROMO Furnishers Wholesale Fabric Supplier in Pakistan",
     description:
       "Premium wholesale sofa upholstery, curtain and cushion fabrics for furnishing businesses across Pakistan.",
     images: ["/Gallery/Romo%20Sofa.webp"],
