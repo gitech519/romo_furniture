@@ -12,10 +12,6 @@ export const metadata: Metadata = {
   description:
     "ROMO Furnishers supplies premium wholesale sofa upholstery, curtain and cushion fabrics to furnishing stores, dealers and interior businesses across Pakistan.",
 
-  alternates: {
-    canonical: `${siteUrl}/`,
-  },
-
   robots: {
     index: true,
     follow: true,
@@ -23,7 +19,6 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    url: siteUrl,
     siteName: "ROMO Furnishers",
     title: "ROMO Furnishers Wholesale Fabric Supplier in Pakistan",
     description:

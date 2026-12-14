@@ -226,8 +226,8 @@ function SofaDetailContent() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello ROMO Furnishings, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Sofa Upholstery.`
-  );
+  `Hello ROMO Furnishers, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Curtain Fabrics.`
+);
   const whatsappUrl = `https://wa.me/923125298233?text=${whatsappMessage}`;
 
   return (
@@ -239,10 +239,10 @@ function SofaDetailContent() {
         <section className="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-10 w-full">
           <div className="mb-3">
             <Link
-              href="/products/sofa"
+              href="/products/curtains"
               className="text-[10px] uppercase tracking-[0.2em] font-bold text-[#C75A28] hover:text-[#484F39] transition-colors inline-block mb-1"
             >
-              ← Back to Sofa Fabrics
+              ← Back to Curtain Fabrics
             </Link>
             <div className="flex items-baseline justify-between gap-3">
               <h1 className="font-serif text-lg sm:text-xl tracking-tight">
@@ -296,7 +296,7 @@ function SofaDetailContent() {
                 </div>
                 <div className="flex justify-between py-1.5 border-b border-[#C7B89A]/20">
                   <span className="text-gray-500">Application:</span>
-                  <span className="font-bold text-[#2B2C2A]">Sofa & Curtains Both</span>
+                  <span className="font-bold text-[#2B2C2A]">Curtains</span>
                 </div>
                 <div className="flex justify-between py-1.5 border-b border-[#C7B89A]/20">
                   <span className="text-gray-500">Total Shades:</span>
