@@ -226,7 +226,7 @@ function SofaDetailContent() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello ROMO Furnishings, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Sofa Upholstery.`
+    `Hello ROMO Furnishings, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Curtain Fabric.`
   );
   const whatsappUrl = `https://wa.me/923125298233?text=${whatsappMessage}`;
 
@@ -246,10 +246,10 @@ function SofaDetailContent() {
             </Link>
             <div className="flex items-baseline justify-between gap-3">
               <h1 className="font-serif text-lg sm:text-xl tracking-tight">
-                {product.catNo} — {product.name}
+                {product.name} Curtain and Drapery Fabric in Pakistan
               </h1>
               <span className="text-[10px] uppercase tracking-wider text-[#484F39] font-bold shrink-0">
-                {product.category}
+                {product.catNo}
               </span>
             </div>
           </div>
@@ -431,6 +431,46 @@ function SofaDetailContent() {
           </div>
         </div>
       )}
+
+      {/* SEO CONTENT: CURTAIN FABRIC DETAILS */}
+      <section className="bg-[#F5F2EB] px-4 sm:px-6 lg:px-10 py-12 sm:py-16 font-sans border-t border-[#C7B89A]/40">
+        <div className="max-w-5xl mx-auto">
+          <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
+            WHOLESALE CURTAIN FABRIC GUIDE
+          </span>
+          <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
+            {product.name} Curtain Fabric and Drapery Fabric Details
+          </h2>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
+            {product.name} is a premium curtain fabric from ROMO Furnishers, supplied wholesale in {product.catNo} with {product.gsm} weight and {product.shadesCount.toLowerCase()}. Its soft velvet texture gives drapery a rich fall and is suitable for living room curtains, bedroom curtains, cushions and matching sofa upholstery.
+          </p>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
+            Curtain makers, furnishing stores and interior businesses across Pakistan buy this drapery fabric in ready rolls. Available shades range from Pearl Cream, Ivory Cream and Warm Camel to Burgundy, Deep Teal, Midnight Navy and Jet Black.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Fabric Specifications</h3>
+              <ul className="text-xs sm:text-sm text-[#2B2C2A]/75 space-y-2">
+                <li>Catalog: {product.catNo}</li>
+                <li>Fabric: {product.name} Velvet</li>
+                <li>Weight: {product.gsm}</li>
+                <li>Shades: {product.shadesCount.replace(" Colors Available", " shades")}</li>
+                <li>Application: Curtains, drapery and sofa upholstery</li>
+                <li>Supply: Wholesale rolls across Pakistan</li>
+              </ul>
+            </div>
+            <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Wholesale Curtain Fabric Price in Pakistan</h3>
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
+                Wholesale curtain fabric rates depend on shade, GSM and order quantity. Share the shade number and required meters on WhatsApp at 0313 5288233 to get the current price and stock update.
+              </p>
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                Delivery is available in Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Multan and other cities across Punjab and Sindh.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Added proper top margin/spacing before Footer */}
       <div className="mt-12">

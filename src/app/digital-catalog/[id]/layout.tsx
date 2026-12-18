@@ -43,7 +43,7 @@ export async function generateMetadata({
 
   const title = `${catalog.name} CAT ${id} Digital Fabric Catalog by ROMO Furnishers`;
 
-  const description = `Browse the ${catalog.name} CAT ${id} digital fabric catalog from ROMO Furnishers. ${catalog.gsm} fabric in ${catalog.shades} for ${catalog.application}, wholesale across Pakistan.`;
+  const description = `Browse the ${catalog.name} CAT ${id} digital fabric catalog. ${catalog.gsm} fabric in ${catalog.shades} for ${catalog.application}, wholesale across Pakistan.`;
 
   return {
     title,

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Wholesale Fabric Digital Catalogs by ROMO Furnishers",
 
   description:
-    "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa upholstery and curtain fabrics, with available shades for furnishing businesses across Pakistan.",
+    "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa, curtain and velvet fabrics, with shades for furnishing businesses across Pakistan.",
 
   alternates: {
     canonical: `${siteUrl}/digital-catalog`,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     siteName: "ROMO Furnishers",
     title: "Wholesale Fabric Digital Catalogs by ROMO Furnishers",
     description:
-      "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa upholstery and curtain fabrics, with available shades for furnishing businesses across Pakistan.",
+      "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa, curtain and velvet upholstery fabrics, with available shades for furnishing businesses across Pakistan.",
   },
 };
 

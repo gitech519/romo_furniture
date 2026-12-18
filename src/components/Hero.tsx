@@ -3,10 +3,10 @@
 import React, { useState, useEffect, useRef } from "react";
 import { preload } from "react-dom";
 
-const HEADLINE_PART_1 = "Premium Furnishing Fabrics for ";
+const HEADLINE_PART_1 = "Wholesale Sofa Fabric and Curtain Fabric for ";
 const HEADLINE_PART_2 = "Every Business Need.";
 
-const SUBTEXT = "Premium sofa upholstery, curtain and cushion fabrics for businesses across Pakistan.";
+const SUBTEXT = "Wholesale sofa upholstery fabric, curtain and drapery fabric, and cushion fabrics for businesses across Pakistan.";
 
 const COLORS = {
   ivory: "#F2E5CE",

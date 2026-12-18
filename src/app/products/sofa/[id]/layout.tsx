@@ -22,7 +22,7 @@ export async function generateMetadata({
 
   const title = `${productName} Sofa Upholstery Fabric Wholesale in Pakistan by ROMO Furnishers`;
 
-  const description = `Buy ${productName} sofa upholstery fabric wholesale from ROMO Furnishers. View available shades, GSM and stock details for your furnishing business in Pakistan.`;
+  const description = `Buy ${productName} sofa upholstery fabric wholesale from ROMO Furnishers. View shades, GSM and stock details for furnishing businesses in Pakistan.`;
 
   return {
     title,

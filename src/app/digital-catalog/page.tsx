@@ -125,7 +125,7 @@ export default function DigitalCatalogHub() {
               THE TEXTILE ARCHIVE
             </span>
             <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#2B2C2A] tracking-tight leading-[1.1]">
-              Digital Catalogs. <br />
+              Wholesale Fabric Digital Catalog <br />
               <span className="italic font-normal text-[#484F39]">
                 Select a catalog book to explore shades.
               </span>
@@ -208,6 +208,24 @@ export default function DigitalCatalogHub() {
           </div>
         </div>
       )}
+
+      {/* SEO CONTENT: DIGITAL CATALOG GUIDE */}
+      <section className="bg-[#F5F2EB] px-4 sm:px-6 lg:px-10 py-12 sm:py-16 font-sans border-t border-[#C7B89A]/40">
+        <div className="max-w-7xl mx-auto">
+          <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
+            WHOLESALE FABRIC CATALOG GUIDE
+          </span>
+          <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
+            Digital Fabric Catalog for Wholesale Sofa and Curtain Fabric
+          </h2>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4 max-w-3xl">
+            ROMO Furnishers digital fabric catalogs let furniture makers, sofa dealers, curtain makers, upholstery workshops and furnishing stores browse available shades before ordering wholesale fabric. Open a catalog book to view each article number, shade name and fabric preview.
+          </p>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed max-w-3xl">
+            For wholesale fabric price in Pakistan, share the catalog number and required shades on WhatsApp at 0313 5288233. Ready stock is dispatched from Lahore and Karachi to cities across Pakistan.
+          </p>
+        </div>
+      </section>
 
       {/* Footer with proper gap */}
       <div className="mt-auto">

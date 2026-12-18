@@ -32,7 +32,7 @@ export async function generateMetadata({
 
   const title = `${productName} Curtain Fabric Wholesale in Pakistan by ROMO Furnishers`;
 
-  const description = `Buy ${productName} curtain fabric wholesale from ROMO Furnishers. Check available shades and stock for furnishing stores, dealers and interior businesses in Pakistan.`;
+  const description = `Buy ${productName} curtain fabric and drapery fabric wholesale from ROMO Furnishers. Check shades, GSM and stock for furnishing businesses in Pakistan.`;
 
   return {
     title,

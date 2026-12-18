@@ -223,7 +223,7 @@ function CatalogDetailContent() {
         </Link>
 
         <h1 className="font-serif text-[27px] sm:text-4xl text-[#2B2C2A] tracking-tight leading-tight">
-          {catalog.catNo} — {catalog.name}
+          {catalog.name} Wholesale Fabric Catalog {catalog.catNo}
         </h1>
 
         <p className="text-[11px] sm:text-xs text-[#2B2C2A]/70 mt-2 leading-relaxed">
@@ -456,6 +456,27 @@ function CatalogDetailContent() {
           </div>
         </div>
       )}
+
+      {/* SEO CONTENT: CATALOG DETAILS */}
+      <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 pb-16 sm:pb-20 font-sans">
+        <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5 sm:p-8">
+          <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
+            WHOLESALE FABRIC CATALOG
+          </span>
+          <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
+            {catalog.name} {catalog.catNo} Wholesale Sofa and Curtain Fabric
+          </h2>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
+            {catalog.name} is a {catalog.gsm} velvet fabric supplied wholesale by ROMO Furnishers for {catalog.application.toLowerCase()}. This digital fabric catalog shows the full shade range so you can select colors for sofa upholstery, sofa covers, cushions, curtains and drapery before ordering.
+          </p>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
+            Wholesale fabric price in Pakistan depends on shade and order quantity. Share the article number and required meters on WhatsApp at 0313 5288233 for current rates, stock availability and delivery to Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad and Multan.
+          </p>
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+            Browse the full catalog above or open the {catalog.name} product page to view available shades.
+          </p>
+        </div>
+      </section>
 
       <Footer />
     </main>
