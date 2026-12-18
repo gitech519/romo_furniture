@@ -19,10 +19,11 @@ const siteUrl = "https://www.romofurnishers.com";
 // ==========================================
 
 export const metadata: Metadata = {
-  title: "ROMO Furnishers | Wholesale Fabric Supplier in Pakistan",
+  title:
+    "Wholesale Sofa, Curtain and Upholstery Fabrics in Pakistan by ROMO Furnishers",
 
   description:
-    "ROMO Furnishers is a Pakistan-based B2B wholesale supplier of premium sofa upholstery, curtain and cushion fabrics for furniture manufacturers, furnishing stores, dealers and interior businesses.",
+    "ROMO Furnishers supplies wholesale sofa, curtain and upholstery fabrics in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock and nationwide supply.",
 
   alternates: {
     canonical: `${siteUrl}/`,
@@ -32,9 +33,10 @@ export const metadata: Metadata = {
     type: "website",
     url: `${siteUrl}/`,
     siteName: "ROMO Furnishers",
-    title: "ROMO Furnishers | Wholesale Fabric Supplier in Pakistan",
+    title:
+      "Wholesale Sofa, Curtain and Upholstery Fabrics in Pakistan by ROMO Furnishers",
     description:
-      "Explore premium wholesale sofa upholstery, curtain and cushion fabrics for furnishing businesses across Pakistan.",
+      "ROMO Furnishers supplies wholesale sofa, curtain and upholstery fabrics in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock and nationwide supply.",
     locale: "en_PK",
     images: [
       {
@@ -48,9 +50,10 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "ROMO Furnishers | Wholesale Fabric Supplier in Pakistan",
+    title:
+      "Wholesale Sofa, Curtain and Upholstery Fabrics in Pakistan by ROMO Furnishers",
     description:
-      "Premium wholesale sofa upholstery, curtain and cushion fabrics for businesses across Pakistan.",
+      "ROMO Furnishers supplies wholesale sofa, curtain and upholstery fabrics in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock and nationwide supply.",
     images: ["/Gallery/Romo%20Sofa.webp"],
   },
 };

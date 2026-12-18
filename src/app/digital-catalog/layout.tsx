@@ -4,10 +4,10 @@ import type { Metadata } from "next";
 const siteUrl = "https://www.romofurnishers.com";
 
 export const metadata: Metadata = {
-  title: "Wholesale Fabric Digital Catalogs | ROMO Furnishers",
+  title: "Wholesale Fabric Digital Catalogs by ROMO Furnishers",
 
   description:
-    "Browse ROMO Furnishers' digital fabric catalogs, including wholesale sofa upholstery and curtain fabrics with available shades for furnishing businesses across Pakistan.",
+    "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa upholstery and curtain fabrics, with available shades for furnishing businesses across Pakistan.",
 
   alternates: {
     canonical: `${siteUrl}/digital-catalog`,
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     type: "website",
     url: `${siteUrl}/digital-catalog`,
     siteName: "ROMO Furnishers",
-    title: "Wholesale Fabric Digital Catalogs | ROMO Furnishers",
+    title: "Wholesale Fabric Digital Catalogs by ROMO Furnishers",
     description:
-      "Explore ROMO Furnishers' digital fabric catalogs and available fabric shades for furnishing businesses across Pakistan.",
+      "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa upholstery and curtain fabrics, with available shades for furnishing businesses across Pakistan.",
   },
 };
 

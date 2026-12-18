@@ -20,9 +20,9 @@ export async function generateMetadata({
 
   const canonical = `${siteUrl}/products/sofa/${id}`;
 
-  const title = `${productName} Sofa Upholstery Fabric | ROMO Furnishers`;
+  const title = `${productName} Sofa Upholstery Fabric Wholesale in Pakistan by ROMO Furnishers`;
 
-  const description = `Explore ${productName} sofa upholstery fabric from ROMO Furnishers. View available colors and inquire about wholesale fabric supply for furnishing businesses across Pakistan.`;
+  const description = `Buy ${productName} sofa upholstery fabric wholesale from ROMO Furnishers. View available shades, GSM and stock details for your furnishing business in Pakistan.`;
 
   return {
     title,

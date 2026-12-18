@@ -30,9 +30,9 @@ export async function generateMetadata({
   const canonicalPath = PRIMARY_PRODUCT_PATHS[id] ?? `/products/curtains/${id}`;
   const canonical = `${siteUrl}${canonicalPath}`;
 
-  const title = `${productName} Curtain Fabric | ROMO Furnishers`;
+  const title = `${productName} Curtain Fabric Wholesale in Pakistan by ROMO Furnishers`;
 
-  const description = `Explore ${productName} curtain fabric from ROMO Furnishers. Discover wholesale curtain fabrics for furnishing stores, dealers and interior businesses across Pakistan.`;
+  const description = `Buy ${productName} curtain fabric wholesale from ROMO Furnishers. Check available shades and stock for furnishing stores, dealers and interior businesses in Pakistan.`;
 
   return {
     title,

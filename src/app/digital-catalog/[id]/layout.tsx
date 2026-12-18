@@ -5,12 +5,13 @@ const siteUrl = "https://www.romofurnishers.com";
 
 const CATALOG_DATA: Record<
   string,
-  { name: string; application: string; gsm: string }
+  { name: string; application: string; gsm: string; shades: string }
 > = {
   "105": {
     name: "Mosha Velvet",
-    application: "Sofa Upholstery & Drapery",
+    application: "sofa upholstery and drapery",
     gsm: "220 GSM",
+    shades: "36 shades",
   },
 };
 
@@ -29,7 +30,7 @@ export async function generateMetadata({
   // Unknown or unpublished catalog IDs should not be indexed.
   if (!catalog) {
     return {
-      title: `Catalog ${id} | ROMO Furnishers`,
+      title: `Catalog ${id} by ROMO Furnishers`,
       alternates: {
         canonical,
       },
@@ -40,9 +41,9 @@ export async function generateMetadata({
     };
   }
 
-  const title = `${catalog.name} Digital Fabric Catalog | ROMO Furnishers`;
+  const title = `${catalog.name} CAT ${id} Digital Fabric Catalog by ROMO Furnishers`;
 
-  const description = `Explore ROMO Furnishers Catalog No. ${id}, featuring ${catalog.name}, ${catalog.gsm} fabric for ${catalog.application}. Browse available shades for wholesale furnishing requirements across Pakistan.`;
+  const description = `Browse the ${catalog.name} CAT ${id} digital fabric catalog from ROMO Furnishers. ${catalog.gsm} fabric in ${catalog.shades} for ${catalog.application}, wholesale across Pakistan.`;
 
   return {
     title,
