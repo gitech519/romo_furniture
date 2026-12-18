@@ -11,10 +11,10 @@ export default function Loading() {
           B2B Wholesale & Showroom
         </span>
 
-        {/* Brand Name */}
-        <h1 className="font-serif text-3xl sm:text-5xl tracking-tight text-[#2B2C2A]">
+        {/* Brand Name (not a heading — the page keeps a single real H1) */}
+        <p className="font-serif text-3xl sm:text-5xl tracking-tight text-[#2B2C2A]">
           ROMO <span className="italic font-normal">Furnishers</span>
-        </h1>
+        </p>
 
         {/* Smooth Loader Line */}
         <div className="w-56 h-[2px] bg-[#C7B89A]/30 relative overflow-hidden mt-6 rounded-full">
