@@ -234,12 +234,14 @@ export default function Footer() {
               <strong className="text-white block font-medium">
                 Lahore Central Showroom:
               </strong>
+              Lahore, Pakistan
             </p>
 
             <p>
               <strong className="text-white block font-medium">
                 Karachi Hub:
               </strong>
+              Karachi, Pakistan
             </p>
           </div>
         </div>
@@ -249,7 +251,7 @@ export default function Footer() {
       <div className="border-t border-white/10 px-6 lg:px-12 py-5 bg-black/15">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#F5F2EB]/60 font-sans">
 
-          <p>© 2025 ROMO Furnishers. All rights reserved.</p>
+          <p>© 2026 ROMO Furnishers. All rights reserved.</p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-[11px]">
             <span>Wholesale Supply</span>

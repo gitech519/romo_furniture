@@ -85,10 +85,32 @@ const jsonLd = {
       description:
         "ROMO Furnishers is an independent B2B wholesale furnishing fabric supplier based in Pakistan, serving furniture manufacturers, furnishing stores, fabric dealers and interior businesses with sofa upholstery, curtain and cushion fabrics.",
 
-      areaServed: {
-        "@type": "Country",
-        name: "Pakistan",
+      telephone: "+92 313 5288233",
+      email: "info@romofurnishers.com",
+
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        telephone: "+92 313 5288233",
+        email: "info@romofurnishers.com",
+        areaServed: "PK",
+        availableLanguage: ["en", "ur"],
       },
+
+      areaServed: [
+        {
+          "@type": "Country",
+          name: "Pakistan",
+        },
+        {
+          "@type": "City",
+          name: "Lahore",
+        },
+        {
+          "@type": "City",
+          name: "Karachi",
+        },
+      ],
     },
   ],
 };
