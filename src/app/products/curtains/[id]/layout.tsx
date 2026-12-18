@@ -3,6 +3,15 @@ import type { Metadata } from "next";
 
 const siteUrl = "https://www.romofurnishers.com";
 
+/**
+ * Curtain product slugs whose primary page lives under another category.
+ * They stay accessible (linked from /products/curtains) but point their
+ * canonical + og:url at the primary page so Google sees only one URL.
+ */
+const PRIMARY_PRODUCT_PATHS: Record<string, string> = {
+  "mosha-velvet": "/products/sofa/mosha-velvet",
+};
+
 type Props = {
   params: Promise<{ id: string }>;
 };
@@ -18,7 +27,8 @@ export async function generateMetadata({
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
 
-  const canonical = `${siteUrl}/products/curtains/${id}`;
+  const canonicalPath = PRIMARY_PRODUCT_PATHS[id] ?? `/products/curtains/${id}`;
+  const canonical = `${siteUrl}${canonicalPath}`;
 
   const title = `${productName} Curtain Fabric | ROMO Furnishers`;
 

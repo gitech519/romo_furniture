@@ -1,5 +1,5 @@
-
 import type { MetadataRoute } from "next";
+import { CATALOG_IDS, SOFA_PRODUCT_IDS } from "@/data/publishedProducts";
 
 const BASE_URL = "https://www.romofurnishers.com";
 
@@ -14,35 +14,14 @@ const STATIC_ROUTES = [
   "/products/curtains",
 ];
 
-/* Published product IDs only */
-const PUBLISHED_PRODUCT_IDS = {
-  sofa: ["mosha-velvet"],
-  curtains: ["mosha-velvet"],
-  catalogs: ["105"],
-};
-
 export default function sitemap(): MetadataRoute.Sitemap {
-  /* Generate sofa product URLs */
-  const sofaRoutes = PUBLISHED_PRODUCT_IDS.sofa.map(
-    (id) => `/products/sofa/${id}`
-  );
+  /* Primary product URLs only — curtain /mosha-velvet canonicalizes to the sofa page */
+  const sofaRoutes = SOFA_PRODUCT_IDS.map((id) => `/products/sofa/${id}`);
 
-  /* Generate curtain product URLs */
-  const curtainRoutes = PUBLISHED_PRODUCT_IDS.curtains.map(
-    (id) => `/products/curtains/${id}`
-  );
+  /* Published catalog detail URLs */
+  const catalogRoutes = CATALOG_IDS.map((id) => `/digital-catalog/${id}`);
 
-  /* Generate catalog detail URLs */
-  const catalogRoutes = PUBLISHED_PRODUCT_IDS.catalogs.map(
-    (id) => `/digital-catalog/${id}`
-  );
-
-  const allRoutes = [
-    ...STATIC_ROUTES,
-    ...sofaRoutes,
-    ...curtainRoutes,
-    ...catalogRoutes,
-  ];
+  const allRoutes = [...STATIC_ROUTES, ...sofaRoutes, ...catalogRoutes];
 
   return allRoutes.map((route) => ({
     url: route === "/" ? `${BASE_URL}/` : `${BASE_URL}${route}`,
