@@ -228,7 +228,7 @@ function SofaDetailContent() {
   const whatsappMessage = encodeURIComponent(
     `Hello ROMO Furnishings, I want to inquire about ${product.catNo} (${product.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) for Curtain Fabric.`
   );
-  const whatsappUrl = `https://wa.me/923125298233?text=${whatsappMessage}`;
+  const whatsappUrl = `https://wa.me/923135288233?text=${whatsappMessage}`;
 
   return (
     <main className="min-h-screen bg-[#F5F2EB] text-[#2B2C2A] font-sans selection:bg-[#484F39] selection:text-[#F5F2EB] flex flex-col justify-between">

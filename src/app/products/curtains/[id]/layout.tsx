@@ -1,7 +1,8 @@
-
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import { MOSHA_VELVET_PRODUCT, SITE_URL } from "@/lib/seo";
 
-const siteUrl = "https://www.romofurnishers.com";
+const siteUrl = SITE_URL;
 
 /**
  * Curtain product slugs whose primary page lives under another category.
@@ -30,7 +31,7 @@ export async function generateMetadata({
   const canonicalPath = PRIMARY_PRODUCT_PATHS[id] ?? `/products/curtains/${id}`;
   const canonical = `${siteUrl}${canonicalPath}`;
 
-  const title = `${productName} Curtain Fabric Wholesale in Pakistan by ROMO Furnishers`;
+  const title = `${productName} Curtain Fabric Wholesale in Pakistan by ROMO`;
 
   const description = `Buy ${productName} curtain fabric and drapery fabric wholesale from ROMO Furnishers. Check shades, GSM and stock for furnishing businesses in Pakistan.`;
 
@@ -52,10 +53,26 @@ export async function generateMetadata({
   };
 }
 
-export default function CurtainProductLayout({
+export default async function CurtainProductLayout({
   children,
+  params,
 }: {
   children: React.ReactNode;
+  params: Props["params"];
 }) {
-  return children;
+  const { id } = await params;
+
+  return (
+    <>
+      {id === "mosha-velvet" && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@graph": [MOSHA_VELVET_PRODUCT],
+          }}
+        />
+      )}
+      {children}
+    </>
+  );
 }

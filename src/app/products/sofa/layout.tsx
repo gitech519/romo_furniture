@@ -1,14 +1,23 @@
-
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import {
+  MOSHA_VELVET_PRODUCT,
+  SITE_URL,
+  breadcrumbList,
+} from "@/lib/seo";
 
-const siteUrl = "https://www.romofurnishers.com";
+const siteUrl = SITE_URL;
+
+const pageTitle =
+  "Wholesale Sofa Fabric and Upholstery in Pakistan by ROMO";
+
+const pageDescription =
+  "Buy wholesale sofa fabric and sofa upholstery from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.";
 
 export const metadata: Metadata = {
-  title:
-    "Wholesale Sofa Fabric and Sofa Upholstery in Pakistan by ROMO Furnishers",
+  title: pageTitle,
 
-  description:
-    "Buy wholesale sofa fabric and sofa upholstery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for furniture makers and dealers.",
+  description: pageDescription,
 
   alternates: {
     canonical: `${siteUrl}/products/sofa`,
@@ -18,10 +27,8 @@ export const metadata: Metadata = {
     type: "website",
     url: `${siteUrl}/products/sofa`,
     siteName: "ROMO Furnishers",
-    title:
-      "Wholesale Sofa Fabric and Sofa Upholstery in Pakistan by ROMO Furnishers",
-    description:
-      "Buy wholesale sofa fabric and sofa upholstery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for furniture makers and dealers.",
+    title: pageTitle,
+    description: pageDescription,
   },
 };
 
@@ -48,6 +55,45 @@ const FAQ_JSON_LD = {
   ],
 };
 
+const PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${siteUrl}/products/sofa#webpage`,
+      url: `${siteUrl}/products/sofa`,
+      name: pageTitle,
+      description: pageDescription,
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: `${siteUrl}/`,
+      },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: 1,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            item: MOSHA_VELVET_PRODUCT,
+          },
+        ],
+      },
+      breadcrumb: {
+        "@id": `${siteUrl}/products/sofa#breadcrumb`,
+      },
+    },
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Sofa Fabric", path: "/products/sofa" },
+      ]),
+      "@id": `${siteUrl}/products/sofa#breadcrumb`,
+    },
+  ],
+};
+
 export default function SofaLayout({
   children,
 }: {
@@ -55,10 +101,8 @@ export default function SofaLayout({
 }) {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }}
-      />
+      <JsonLd data={PAGE_JSON_LD} />
+      <JsonLd data={FAQ_JSON_LD} />
       {children}
     </>
   );

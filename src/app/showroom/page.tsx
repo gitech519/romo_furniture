@@ -237,8 +237,7 @@ export default function ShowroomPage() {
                   >
                     <img
                       src={slide.image}
-                      alt=""
-                      aria-hidden="true"
+                      alt={`${slide.tag}: ${slide.title}`}
                       className="h-full w-full object-cover"
                     />
                   </button>
@@ -280,8 +279,7 @@ export default function ShowroomPage() {
                   >
                     <img
                       src={slide.image}
-                      alt=""
-                      aria-hidden="true"
+                      alt={`${slide.tag}: ${slide.title}`}
                       className="h-full w-full object-cover"
                     />
                   </button>
@@ -643,7 +641,7 @@ export default function ShowroomPage() {
                   </a>
 
                   <a
-                    href="https://www.instagram.com/romofurnishers?rpxt=MWlpaWJwejI4NHB0ag=="
+                    href="https://www.instagram.com/romofurnishers/"
                     aria-label="ROMO on Instagram"
                     className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D8C3A5]/40 text-[#D8C3A5] shadow-md transition-all duration-300 hover:border-[#D8C3A5] hover:bg-[#484F39] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8C3A5]"
                   >
@@ -659,7 +657,7 @@ export default function ShowroomPage() {
                   </a>
 
                   <a
-                    href="https://www.tiktok.com/@romo.furnishers?_r=1&_t=ZS-9BAqF8yVZ8E"
+                    href="https://www.tiktok.com/@romo.furnishers"
                     aria-label="ROMO on TikTok"
                     className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D8C3A5]/40 text-[#D8C3A5] shadow-md transition-all duration-300 hover:border-[#D8C3A5] hover:bg-[#484F39] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8C3A5]"
                   >
@@ -809,7 +807,7 @@ export default function ShowroomPage() {
 
             <div className="flex items-center justify-center gap-4 pt-8">
               <a
-                href="https://www.facebook.com/share/1Ei4gigcF4/"
+                href="https://www.facebook.com/romofurnishers"
                 aria-label="ROMO on Facebook"
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-[#2B2C2A]/30 text-[#2B2C2A] shadow-sm transition-all duration-300 hover:border-[#484F39] hover:bg-[#484F39] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#484F39]"
               >
@@ -825,7 +823,7 @@ export default function ShowroomPage() {
               </a>
 
               <a
-                href="https://www.instagram.com/romofurnishers?rpxt=MWlpaWJwejI4NHB0ag=="
+                href="https://www.instagram.com/romofurnishers/"
                 aria-label="ROMO on Instagram"
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-[#2B2C2A]/30 text-[#2B2C2A] shadow-sm transition-all duration-300 hover:border-[#484F39] hover:bg-[#484F39] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#484F39]"
               >
@@ -841,7 +839,7 @@ export default function ShowroomPage() {
               </a>
 
               <a
-                href="https://www.tiktok.com/@romo.furnishers?_r=1&_t=ZS-9BAqF8yVZ8E"
+                href="https://www.tiktok.com/@romo.furnishers"
                 aria-label="ROMO on TikTok"
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-[#2B2C2A]/30 text-[#2B2C2A] shadow-sm transition-all duration-300 hover:border-[#484F39] hover:bg-[#484F39] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#484F39]"
               >

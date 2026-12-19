@@ -1,20 +1,61 @@
-
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import { ORG_ID, SITE_URL, breadcrumbList } from "@/lib/seo";
+
+const siteUrl = SITE_URL;
+
+const pageTitle =
+  "Contact ROMO Furnishers for Wholesale Fabrics in Pakistan";
+
+const pageDescription =
+  "Contact ROMO Furnishers for wholesale furnishing fabric inquiries, mill pricing and bulk orders. Get in touch with our team in Lahore and Karachi.";
 
 export const metadata: Metadata = {
-  title: "Contact ROMO Furnishers for Wholesale Fabrics in Pakistan",
-  description:
-    "Contact ROMO Furnishers for wholesale furnishing fabric inquiries, mill pricing and bulk orders. Get in touch with our team in Lahore and Karachi.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: {
-    canonical: "https://www.romofurnishers.com/contact",
+    canonical: `${siteUrl}/contact`,
   },
   openGraph: {
-    title: "Contact ROMO Furnishers for Wholesale Fabrics in Pakistan",
-    description:
-      "Contact ROMO Furnishers for wholesale furnishing fabric inquiries, mill pricing and bulk orders. Get in touch with our team in Lahore and Karachi.",
-    url: "https://www.romofurnishers.com/contact",
+    title: pageTitle,
+    description: pageDescription,
+    url: `${siteUrl}/contact`,
     type: "website",
   },
+};
+
+const PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": `${siteUrl}/contact#webpage`,
+      url: `${siteUrl}/contact`,
+      name: pageTitle,
+      description: pageDescription,
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: `${siteUrl}/`,
+      },
+      about: {
+        "@id": ORG_ID,
+      },
+      mainEntity: {
+        "@id": ORG_ID,
+      },
+      breadcrumb: {
+        "@id": `${siteUrl}/contact#breadcrumb`,
+      },
+    },
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Contact", path: "/contact" },
+      ]),
+      "@id": `${siteUrl}/contact#breadcrumb`,
+    },
+  ],
 };
 
 export default function ContactLayout({
@@ -22,5 +63,10 @@ export default function ContactLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return children;
+  return (
+    <>
+      <JsonLd data={PAGE_JSON_LD} />
+      {children}
+    </>
+  );
 }

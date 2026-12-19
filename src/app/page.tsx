@@ -11,16 +11,57 @@ import RoomInspirations from "@/components/ProductCategory";
 // import FabricEdit from "@/components/FabricEdit";
 import ColorVibrancy from "@/components/RomoProjects";
 import BrandPromise from "@/components/BrandPromise";
+import JsonLd from "@/components/JsonLd";
 
 const siteUrl = "https://www.romofurnishers.com";
+
+const homeTitle = "Wholesale Sofa and Curtain Fabric in Pakistan by ROMO";
+
+const FAQ_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "What does ROMO Furnishers sell?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "ROMO Furnishers sells wholesale furnishing fabric, including sofa upholstery fabric, curtain and drapery fabric and cushion fabric, to trade buyers across Pakistan.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Where can I buy wholesale sofa fabric in Pakistan?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "You can order wholesale sofa fabric directly from ROMO Furnishers on WhatsApp at 0313 5288233. Orders are dispatched from Lahore and Karachi with delivery across Pakistan.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What is the price of Mosha Velvet sofa fabric?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Mosha Velvet is a 220 GSM velvet fabric available in 36 shades. Wholesale pricing depends on shade and order quantity, so message us for a current quote.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Can I order matching sofa fabric and curtain fabric?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Mosha Velvet is suitable for both sofa upholstery and curtains, so you can order matching fabric for sofas, cushions and drapery from the same shade.",
+      },
+    },
+  ],
+};
 
 // ==========================================
 // HOMEPAGE SEO METADATA
 // ==========================================
 
 export const metadata: Metadata = {
-  title:
-    "Wholesale Sofa Fabric and Curtain Fabric in Pakistan by ROMO Furnishers",
+  title: homeTitle,
 
   description:
     "Wholesale sofa fabric, curtain fabric and velvet upholstery fabric in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
@@ -33,8 +74,7 @@ export const metadata: Metadata = {
     type: "website",
     url: `${siteUrl}/`,
     siteName: "ROMO Furnishers",
-    title:
-      "Wholesale Sofa Fabric and Curtain Fabric in Pakistan by ROMO Furnishers",
+    title: homeTitle,
     description:
       "Wholesale sofa fabric, curtain fabric and velvet upholstery fabric in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
     locale: "en_PK",
@@ -50,8 +90,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title:
-      "Wholesale Sofa Fabric and Curtain Fabric in Pakistan by ROMO Furnishers",
+    title: homeTitle,
     description:
       "Wholesale sofa fabric, curtain fabric and velvet upholstery fabric in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
     images: ["/Gallery/Romo%20Sofa.webp"],
@@ -65,6 +104,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      <JsonLd data={FAQ_JSON_LD} />
       <Navbar />
 
       <main>

@@ -1,20 +1,57 @@
-
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import { ORG_ID, SITE_URL, breadcrumbList } from "@/lib/seo";
+
+const siteUrl = SITE_URL;
+
+const pageTitle = "ROMO Furnishers Fabric Showroom in Lahore and Karachi";
+
+const pageDescription =
+  "Visit ROMO Furnishers showroom in Lahore and Karachi to inspect wholesale sofa, curtain and velvet fabrics, sample books and bulk stock.";
 
 export const metadata: Metadata = {
-  title: "ROMO Furnishers Fabric Showroom in Lahore and Karachi",
-  description:
-    "Visit ROMO Furnishers to explore wholesale furnishing fabrics, inspect fabric rolls and sample books, and discuss bulk requirements with our team in Lahore and Karachi.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: {
-    canonical: "https://www.romofurnishers.com/showroom",
+    canonical: `${siteUrl}/showroom`,
   },
   openGraph: {
-    title: "ROMO Furnishers Fabric Showroom in Lahore and Karachi",
-    description:
-      "Visit ROMO Furnishers to explore wholesale furnishing fabrics, inspect fabric rolls and sample books, and discuss bulk requirements with our team in Lahore and Karachi.",
-    url: "https://www.romofurnishers.com/showroom",
+    title: pageTitle,
+    description: pageDescription,
+    url: `${siteUrl}/showroom`,
     type: "website",
   },
+};
+
+const PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${siteUrl}/showroom#webpage`,
+      url: `${siteUrl}/showroom`,
+      name: pageTitle,
+      description: pageDescription,
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: `${siteUrl}/`,
+      },
+      about: {
+        "@id": ORG_ID,
+      },
+      breadcrumb: {
+        "@id": `${siteUrl}/showroom#breadcrumb`,
+      },
+    },
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Showroom", path: "/showroom" },
+      ]),
+      "@id": `${siteUrl}/showroom#breadcrumb`,
+    },
+  ],
 };
 
 export default function ShowroomLayout({
@@ -22,5 +59,10 @@ export default function ShowroomLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return children;
+  return (
+    <>
+      <JsonLd data={PAGE_JSON_LD} />
+      {children}
+    </>
+  );
 }

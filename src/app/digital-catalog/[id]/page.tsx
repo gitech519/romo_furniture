@@ -166,7 +166,7 @@ function CatalogDetailContent() {
     `Hello ROMO Furnishings, I want to inquire about ${catalog.catNo} (${catalog.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) - ${catalog.gsm}.`
   );
 
-  const whatsappUrl = `https://wa.me/923125298233?text=${whatsappMessage}`;
+  const whatsappUrl = `https://wa.me/923135288233?text=${whatsappMessage}`;
 
   // ==========================================
   // REUSABLE FABRIC TEXTURE (Exact Color Fix)

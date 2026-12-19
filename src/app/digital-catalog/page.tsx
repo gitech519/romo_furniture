@@ -125,11 +125,11 @@ export default function DigitalCatalogHub() {
               THE TEXTILE ARCHIVE
             </span>
             <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#2B2C2A] tracking-tight leading-[1.1]">
-              Wholesale Fabric Digital Catalog <br />
-              <span className="italic font-normal text-[#484F39]">
-                Select a catalog book to explore shades.
-              </span>
+              Wholesale Fabric Digital Catalog
             </h1>
+            <p className="font-serif text-2xl sm:text-4xl lg:text-5xl tracking-tight leading-[1.1] italic font-normal text-[#484F39]">
+              Select a catalog book to explore shades.
+            </p>
           </div>
         </section>
 

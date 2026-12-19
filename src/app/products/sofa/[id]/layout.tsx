@@ -1,7 +1,12 @@
-
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import {
+  MOSHA_VELVET_PRODUCT,
+  SITE_URL,
+  breadcrumbList,
+} from "@/lib/seo";
 
-const siteUrl = "https://www.romofurnishers.com";
+const siteUrl = SITE_URL;
 
 type Props = {
   params: Promise<{ id: string }>;
@@ -20,7 +25,7 @@ export async function generateMetadata({
 
   const canonical = `${siteUrl}/products/sofa/${id}`;
 
-  const title = `${productName} Sofa Upholstery Fabric Wholesale in Pakistan by ROMO Furnishers`;
+  const title = `${productName} Sofa Upholstery Fabric Wholesale by ROMO`;
 
   const description = `Buy ${productName} sofa upholstery fabric wholesale from ROMO Furnishers. View shades, GSM and stock details for furnishing businesses in Pakistan.`;
 
@@ -42,10 +47,34 @@ export async function generateMetadata({
   };
 }
 
-export default function SofaProductLayout({
+const MOSHA_PRODUCT_PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    MOSHA_VELVET_PRODUCT,
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Sofa Fabric", path: "/products/sofa" },
+        { name: "Mosha Velvet", path: "/products/sofa/mosha-velvet" },
+      ]),
+      "@id": `${siteUrl}/products/sofa/mosha-velvet#breadcrumb`,
+    },
+  ],
+};
+
+export default async function SofaProductLayout({
   children,
+  params,
 }: {
   children: React.ReactNode;
+  params: Props["params"];
 }) {
-  return children;
+  const { id } = await params;
+
+  return (
+    <>
+      {id === "mosha-velvet" && <JsonLd data={MOSHA_PRODUCT_PAGE_JSON_LD} />}
+      {children}
+    </>
+  );
 }

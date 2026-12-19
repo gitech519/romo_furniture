@@ -235,9 +235,9 @@ export default function AboutPage() {
                 <span className="text-[9px] tracking-[2px] text-[#C75A28] font-bold block mb-1">
                   01 / PURPOSE
                 </span>
-                <h2 className="font-serif text-base font-light text-[#2B2C2A] mb-1">
+                <p className="font-serif text-base font-light text-[#2B2C2A] mb-1">
                   Our Mission
-                </h2>
+                </p>
                 <p className="text-[11px] text-[#2B2C2A]/90 leading-relaxed font-light">
                   To fulfill the evolving needs of Pakistan&apos;s furnishing
                   industry through quality products and efficient sourcing.
@@ -250,9 +250,9 @@ export default function AboutPage() {
                 <span className="text-[9px] tracking-[2px] text-[#C75A28] font-bold block mb-1">
                   02 / VISION
                 </span>
-                <h2 className="font-serif text-base font-light text-[#2B2C2A] mb-1">
+                <p className="font-serif text-base font-light text-[#2B2C2A] mb-1">
                   Our Vision
-                </h2>
+                </p>
                 <p className="text-[11px] text-[#2B2C2A]/90 leading-relaxed font-light">
                   To become a leading furnishing solutions brand with
                   uncompromised design and dependable inventory.
@@ -264,9 +264,9 @@ export default function AboutPage() {
               <span className="text-[9px] tracking-[2px] text-[#C75A28] font-bold block mb-1">
                 03 / APPROACH
               </span>
-              <h2 className="font-serif text-lg font-light text-[#2B2C2A] mb-1">
+              <p className="font-serif text-lg font-light text-[#2B2C2A] mb-1">
                 Our Approach
-              </h2>
+              </p>
               <p className="text-xs text-[#2B2C2A]/90 leading-relaxed font-light max-w-xs mx-auto">
                 We believe successful commercial partnerships begin with total
                 transparency and verified specifications.

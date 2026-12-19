@@ -1,14 +1,23 @@
-
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import {
+  MOSHA_VELVET_PRODUCT,
+  SITE_URL,
+  breadcrumbList,
+} from "@/lib/seo";
 
-const siteUrl = "https://www.romofurnishers.com";
+const siteUrl = SITE_URL;
+
+const pageTitle =
+  "Wholesale Curtain Fabric and Drapery in Pakistan by ROMO";
+
+const pageDescription =
+  "Buy wholesale curtain fabric and drapery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for curtain makers and stores.";
 
 export const metadata: Metadata = {
-  title:
-    "Wholesale Curtain Fabric and Drapery Fabric in Pakistan by ROMO Furnishers",
+  title: pageTitle,
 
-  description:
-    "Buy wholesale curtain fabric and drapery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for curtain makers and stores.",
+  description: pageDescription,
 
   alternates: {
     canonical: `${siteUrl}/products/curtains`,
@@ -18,10 +27,8 @@ export const metadata: Metadata = {
     type: "website",
     url: `${siteUrl}/products/curtains`,
     siteName: "ROMO Furnishers",
-    title:
-      "Wholesale Curtain Fabric and Drapery Fabric in Pakistan by ROMO Furnishers",
-    description:
-      "Buy wholesale curtain fabric and drapery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for curtain makers and furnishing stores.",
+    title: pageTitle,
+    description: pageDescription,
   },
 };
 
@@ -48,6 +55,45 @@ const FAQ_JSON_LD = {
   ],
 };
 
+const PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${siteUrl}/products/curtains#webpage`,
+      url: `${siteUrl}/products/curtains`,
+      name: pageTitle,
+      description: pageDescription,
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: `${siteUrl}/`,
+      },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: 1,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            item: MOSHA_VELVET_PRODUCT,
+          },
+        ],
+      },
+      breadcrumb: {
+        "@id": `${siteUrl}/products/curtains#breadcrumb`,
+      },
+    },
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Curtain Fabric", path: "/products/curtains" },
+      ]),
+      "@id": `${siteUrl}/products/curtains#breadcrumb`,
+    },
+  ],
+};
+
 export default function CurtainsLayout({
   children,
 }: {
@@ -55,10 +101,8 @@ export default function CurtainsLayout({
 }) {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }}
-      />
+      <JsonLd data={PAGE_JSON_LD} />
+      <JsonLd data={FAQ_JSON_LD} />
       {children}
     </>
   );
