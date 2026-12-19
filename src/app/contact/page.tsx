@@ -5,7 +5,6 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import PrivacyPolicyContent from "@/components/PrivacyPolicyContent";
 
 const FABRIC_OPTIONS = [
   "Mosha Velvet (CAT No. 105, 220 GSM)",
@@ -583,34 +582,6 @@ export default function ContactPage() {
                 </Link>{" "}
                 page.
               </p>
-            </div>
-          </section>
-
-          {/* PRIVACY POLICY */}
-          <section
-            id="privacy-policy"
-            aria-labelledby="contact-privacy-heading"
-            className="py-12 sm:py-16 bg-white px-4 sm:px-6 lg:px-12 border-t border-[#C7B89A]/30 font-sans"
-          >
-            <div className="max-w-3xl mx-auto">
-              <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
-                LEGAL AND PRIVACY
-              </span>
-
-              <h2
-                id="contact-privacy-heading"
-                className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-2"
-              >
-                Privacy Policy
-              </h2>
-
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/60 font-sans mb-6">
-                Last updated: 20 December 2026
-              </p>
-
-              <div className="space-y-6 text-xs sm:text-sm text-[#2B2C2A]/80 font-sans leading-relaxed">
-                <PrivacyPolicyContent headingLevel="h3" />
-              </div>
             </div>
           </section>
         </main>

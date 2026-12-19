@@ -191,6 +191,15 @@ export default function Footer() {
                 </ul>
               )}
             </li>
+
+            <li>
+              <Link
+                href="/privacy-policy"
+                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
+              >
+                Privacy Policy
+              </Link>
+            </li>
           </ul>
         </div>
 
