@@ -25,8 +25,9 @@ const brandJsonLd = {
       telephone: "+92 313 5288233",
       email: "info@romofurnishers.com",
       sameAs: [
-        "https://www.facebook.com/romofurnishers/",
+        "https://www.facebook.com/romofurnishers",
         "https://www.instagram.com/romofurnishers/",
+        "https://www.tiktok.com/@romo.furnishers",
       ],
       contactPoint: {
         "@type": "ContactPoint",
