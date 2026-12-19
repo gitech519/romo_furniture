@@ -4,6 +4,74 @@ import "./globals.css";
 
 const siteUrl = "https://www.romofurnishers.com";
 
+const brandJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteUrl}/#organization`,
+      name: "ROMO Furnishers",
+      url: `${siteUrl}/`,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${siteUrl}/#logo`,
+        url: `${siteUrl}/logo.webp`,
+        contentUrl: `${siteUrl}/logo.webp`,
+        caption: "ROMO Furnishers",
+      },
+      image: `${siteUrl}/Gallery/Romo%20Sofa.webp`,
+      description:
+        "ROMO Furnishers is an independent B2B wholesale furnishing fabric supplier based in Pakistan, serving furniture manufacturers, furnishing stores, fabric dealers and interior businesses with sofa upholstery, curtain and cushion fabrics.",
+      telephone: "+92 313 5288233",
+      email: "info@romofurnishers.com",
+      sameAs: [
+        "https://www.facebook.com/romofurnishers/",
+        "https://www.instagram.com/romofurnishers/",
+      ],
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        telephone: "+92 313 5288233",
+        email: "info@romofurnishers.com",
+        areaServed: "PK",
+        availableLanguage: ["en", "ur"],
+      },
+      areaServed: [
+        {
+          "@type": "Country",
+          name: "Pakistan",
+        },
+        {
+          "@type": "City",
+          name: "Lahore",
+        },
+        {
+          "@type": "City",
+          name: "Karachi",
+        },
+      ],
+      knowsAbout: [
+        "Wholesale sofa fabric",
+        "Sofa upholstery fabric",
+        "Curtain and drapery fabric",
+        "Cushion fabric",
+        "Velvet upholstery fabric",
+        "Mosha Velvet wholesale fabric",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      name: "ROMO Furnishers",
+      url: `${siteUrl}/`,
+      inLanguage: "en-PK",
+      publisher: {
+        "@id": `${siteUrl}/#organization`,
+      },
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
@@ -61,6 +129,12 @@ export default function RootLayout({
           as="image"
           href="/hero-poster.webp"
           fetchPriority="high"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(brandJsonLd).replace(/</g, "\\u003c"),
+          }}
         />
       </head>
 

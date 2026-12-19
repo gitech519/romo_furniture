@@ -59,80 +59,12 @@ export const metadata: Metadata = {
 };
 
 // ==========================================
-// ROMO FURNISHERS - BRAND STRUCTURED DATA
-// ==========================================
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": `${siteUrl}/#website`,
-      name: "ROMO Furnishers",
-      url: `${siteUrl}/`,
-      publisher: {
-        "@id": `${siteUrl}/#organization`,
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": `${siteUrl}/#organization`,
-      name: "ROMO Furnishers",
-      url: `${siteUrl}/`,
-
-      sameAs: [
-        "https://www.facebook.com/romofurnishers/",
-        "https://www.instagram.com/romofurnishers/",
-      ],
-
-      description:
-        "ROMO Furnishers is an independent B2B wholesale furnishing fabric supplier based in Pakistan, serving furniture manufacturers, furnishing stores, fabric dealers and interior businesses with sofa upholstery, curtain and cushion fabrics.",
-
-      telephone: "+92 313 5288233",
-      email: "info@romofurnishers.com",
-
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "sales",
-        telephone: "+92 313 5288233",
-        email: "info@romofurnishers.com",
-        areaServed: "PK",
-        availableLanguage: ["en", "ur"],
-      },
-
-      areaServed: [
-        {
-          "@type": "Country",
-          name: "Pakistan",
-        },
-        {
-          "@type": "City",
-          name: "Lahore",
-        },
-        {
-          "@type": "City",
-          name: "Karachi",
-        },
-      ],
-    },
-  ],
-};
-
-// ==========================================
 // HOMEPAGE
 // ==========================================
 
 export default function Home() {
   return (
     <>
-      {/* Google Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
-
       <Navbar />
 
       <main>
