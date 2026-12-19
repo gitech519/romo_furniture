@@ -26,8 +26,18 @@ export default function PrivacyPolicyContent() {
           use the details you share (such as your name, phone or WhatsApp
           number, city and fabric requirement) only to respond to your inquiry,
           share wholesale rates, stock and delivery details, and follow up on
-          your order. We do not sell or rent your details, and we do not use
-          advertising cookies or tracking pixels on this website.
+          your order.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="font-serif text-xl sm:text-2xl text-[#2B2C2A] mb-2">
+          Your data stays private
+        </h2>
+        <p>
+          We do not sell or share your personal details with any third party.
+          This website does not use any third-party tools, advertising cookies
+          or tracking pixels.
         </p>
       </section>
 
@@ -39,33 +49,6 @@ export default function PrivacyPolicyContent() {
           Tapping a WhatsApp button on this website opens WhatsApp with a ready
           message. It is not sent until you press Send. WhatsApp and our social
           media pages follow their own privacy policies.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="font-serif text-xl sm:text-2xl text-[#2B2C2A] mb-2">
-          Your choices
-        </h2>
-        <p>
-          You can ask us anytime to correct or delete the details you shared by
-          emailing{" "}
-          <a
-            href="mailto:info@romofurnishers.com"
-            className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-          >
-            info@romofurnishers.com
-          </a>{" "}
-          or messaging us on WhatsApp at{" "}
-          <a
-            href="https://wa.me/923135288233"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-          >
-            0313 5288233
-          </a>
-          . We may update this policy from time to time; the latest version will
-          always be on this page.
         </p>
       </section>
 

@@ -63,7 +63,7 @@ export default function Navbar() {
         </div>
 
         {/* 2. MIDDLE: Desktop Navigation Menu */}
-        <div className="hidden lg:flex items-center space-x-3 xl:space-x-5 text-xs uppercase tracking-wider font-medium text-[#2B2C2A]">
+        <div className="hidden lg:flex items-center space-x-7 text-xs uppercase tracking-wider font-medium text-[#2B2C2A]">
           <Link href="/" className="hover:text-[#5A6249] transition-colors py-2">
             Home
           </Link>
@@ -118,9 +118,6 @@ export default function Navbar() {
           </Link>
           <Link href="/contact" className="hover:text-[#5A6249] transition-colors py-2">
             Contact
-          </Link>
-          <Link href="/privacy-policy" className="hover:text-[#5A6249] transition-colors py-2">
-            Privacy Policy
           </Link>
         </div>
 
@@ -287,9 +284,6 @@ export default function Navbar() {
                 </Link>
                 <Link href="/contact" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#5A6249] transition-colors py-1">
                   Contact
-                </Link>
-                <Link href="/privacy-policy" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#5A6249] transition-colors py-1">
-                  Privacy Policy
                 </Link>
               </div>
             </div>
