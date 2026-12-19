@@ -12,6 +12,7 @@ const STATIC_ROUTES = [
   "/digital-catalog",
   "/products/sofa",
   "/products/curtains",
+  "/privacy-policy",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

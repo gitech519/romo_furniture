@@ -43,7 +43,7 @@ export default function ShadeFilter() {
   };
 
   const handleWhatsAppOrder = (fabricName: string) => {
-    const phoneNumber = "03135288233";
+    const phoneNumber = "923135288233";
     const message = encodeURIComponent(
       `Hi, I want to order/inquire about the fabric: ${fabricName}`
     );

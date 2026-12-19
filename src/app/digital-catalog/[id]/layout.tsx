@@ -129,6 +129,28 @@ function catalogProductJsonLd(id: string) {
         ]),
         "@id": `${canonical}#breadcrumb`,
       },
+      {
+        "@type": "FAQPage",
+        "@id": `${canonical}#faq`,
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "How many shades are available in Mosha Velvet CAT No. 105?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Mosha Velvet CAT No. 105 is available in 36 shades, from Pearl Cream and Ivory Cream to Burgundy, Deep Teal, Midnight Navy and Jet Black. Each shade has a separate article number in the catalog.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the weight of Mosha Velvet CAT No. 105?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Mosha Velvet CAT No. 105 is a 220 GSM velvet fabric suitable for sofa upholstery, cushions, headboards, curtains and drapery, supplied wholesale by ROMO Furnishers across Pakistan.",
+            },
+          },
+        ],
+      },
     ],
   };
 }

@@ -2,19 +2,36 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+
+const FABRIC_OPTIONS = [
+  "Mosha Velvet (CAT No. 105, 220 GSM)",
+  "Velvet",
+  "Sheer",
+  "Chenille",
+  "Georgette",
+  "Jute",
+  "Organza",
+  "Self Textured Velvet",
+  "Suede",
+  "Other / General Wholesale Inquiry",
+];
+
+const DEFAULT_FABRIC = FABRIC_OPTIONS[0];
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
     city: "",
-    fabricType: "Double Mosha Velvet (280 GSM)",
+    fabricType: DEFAULT_FABRIC,
     message: "",
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [lastWhatsAppUrl, setLastWhatsAppUrl] = useState("");
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -32,12 +49,13 @@ export default function ContactPage() {
 
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 
+    setLastWhatsAppUrl(whatsappUrl);
     setSubmitted(true);
     setFormData({
       name: "",
       phone: "",
       city: "",
-      fabricType: "Double Mosha Velvet (280 GSM)",
+      fabricType: DEFAULT_FABRIC,
       message: "",
     });
   };
@@ -250,13 +268,31 @@ export default function ContactPage() {
                         ✓
                       </span>
 
-                      <p className="leading-relaxed">
-                        <strong>
-                          Your inquiry is ready in WhatsApp.
-                        </strong>{" "}
-                        Please review it and press Send to share it with our
-                        team.
-                      </p>
+                      <div className="leading-relaxed space-y-1.5">
+                        <p>
+                          <strong>
+                            Thank you! Your inquiry message is ready in
+                            WhatsApp.
+                          </strong>{" "}
+                          Please review it in WhatsApp and press the Send
+                          button so it reaches our team. Your message is not
+                          sent until you press Send in WhatsApp.
+                        </p>
+
+                        {lastWhatsAppUrl && (
+                          <p>
+                            <a
+                              href={lastWhatsAppUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="font-bold underline underline-offset-2 hover:text-emerald-950"
+                            >
+                              WhatsApp did not open? Tap here to open the chat
+                              again →
+                            </a>
+                          </p>
+                        )}
+                      </div>
                     </div>
                   )}
 
@@ -358,21 +394,11 @@ export default function ContactPage() {
                         }
                         className="w-full bg-[#F5F2EB]/60 rounded-xl px-3.5 py-2.5 text-xs text-[#2B2C2A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#484F39] focus:bg-white transition-all font-sans cursor-pointer"
                       >
-                        <option value="Double Mosha Velvet (280 GSM)">
-                          Double Mosha Velvet (280 GSM)
-                        </option>
-                        <option value="Heavy Mosha Velvet (300 GSM)">
-                          Heavy Mosha Velvet (300 GSM)
-                        </option>
-                        <option value="Textured Bouclé (340+50 GSM)">
-                          Textured Bouclé White (340+50 GSM)
-                        </option>
-                        <option value="Milky Velvet Burnout Curtains">
-                          Milky Velvet Burnout Curtains (260+50 GSM)
-                        </option>
-                        <option value="300cm Extra Width Sheer Voiles">
-                          300cm Extra Width Sheer Voiles
-                        </option>
+                        {FABRIC_OPTIONS.map((fabric) => (
+                          <option key={fabric} value={fabric}>
+                            {fabric}
+                          </option>
+                        ))}
                       </select>
                     </div>
 
@@ -405,6 +431,17 @@ export default function ContactPage() {
                     >
                       SEND QUERY ON WHATSAPP →
                     </button>
+
+                    <p className="text-[11px] text-[#2B2C2A]/60 font-sans leading-relaxed text-center">
+                      By sending this query you agree to our{" "}
+                      <Link
+                        href="/privacy-policy"
+                        className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
+                      >
+                        Privacy Policy
+                      </Link>
+                      .
+                    </p>
                   </form>
                 </div>
               </div>
@@ -470,6 +507,81 @@ export default function ContactPage() {
                   Fast nationwide cargo freight directly to your doorstep.
                 </p>
               </div>
+            </div>
+          </section>
+
+          {/* SEO CONTENT: WHOLESALE FABRIC ORDER GUIDE */}
+          <section
+            aria-labelledby="contact-order-guide-heading"
+            className="py-12 sm:py-16 bg-[#F5F2EB] px-4 sm:px-6 lg:px-12 border-t border-[#C7B89A]/30 font-sans"
+          >
+            <div className="max-w-3xl mx-auto">
+              <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
+                WHOLESALE FABRIC INQUIRY GUIDE
+              </span>
+
+              <h2
+                id="contact-order-guide-heading"
+                className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4"
+              >
+                How to Order Wholesale Fabric from ROMO Furnishers
+              </h2>
+
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
+                ROMO Furnishers supplies wholesale sofa fabric, curtain fabric
+                and cushion fabric to furniture makers, upholstery workshops,
+                curtain makers, furnishing stores and fabric dealers across
+                Pakistan. Our current published catalog is Mosha Velvet CAT No.
+                105, a 220 GSM velvet fabric in 36 shades for sofa upholstery,
+                sofa covers, cushions, headboards, curtains and drapery. Our
+                fabric collections also include Velvet, Sheer, Chenille,
+                Georgette, Jute, Organza, Self Textured Velvet and Suede.
+              </p>
+
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
+                Send your inquiry using the quote form on this page or message
+                us directly on WhatsApp at 0313 5288233. Include the fabric or
+                shade you need, the approximate quantity in meters or rolls,
+                and your city so our team can confirm the current wholesale
+                rate, stock availability and delivery details.
+              </p>
+
+              <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
+                Wholesale Fabric Delivery Across Pakistan
+              </h3>
+
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
+                Orders are dispatched from Lahore and Karachi to Islamabad,
+                Rawalpindi, Faisalabad, Multan and other cities across Punjab
+                and Sindh. Whether you need sofa fabric for a furniture
+                workshop, curtain fabric for a furnishing store or velvet
+                fabric by the roll for resale, share your requirement on
+                WhatsApp for the latest wholesale price per yard or meter.
+              </p>
+
+              <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
+                Fabrics Available for Wholesale Inquiry
+              </h3>
+
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
+                Select your fabric interest in the quote form above. For the
+                published Mosha Velvet collection, you can view the full shade
+                range in the{" "}
+                <Link
+                  href="/digital-catalog/105"
+                  className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
+                >
+                  Mosha Velvet CAT No. 105 digital catalog
+                </Link>{" "}
+                or see specifications on the{" "}
+                <Link
+                  href="/products/sofa/mosha-velvet"
+                  className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
+                >
+                  Mosha Velvet sofa upholstery fabric
+                </Link>{" "}
+                page.
+              </p>
             </div>
           </section>
         </main>

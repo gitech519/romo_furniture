@@ -259,6 +259,13 @@ export default function Footer() {
             <span>Sofa Fabrics</span>
             <span>•</span>
             <span>Curtain Drapery</span>
+            <span>•</span>
+            <Link
+              href="/privacy-policy"
+              className="hover:text-[#F5F2EB] underline underline-offset-4 transition-colors"
+            >
+              Privacy Policy
+            </Link>
           </div>
         </div>
       </div>

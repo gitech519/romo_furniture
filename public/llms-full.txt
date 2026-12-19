@@ -38,6 +38,7 @@ ROMO Furnishers sells fabric only; it does not provide upholstery, polishing or 
 - [About](https://www.romofurnishers.com/about): Company profile and fabric supply information
 - [Showroom](https://www.romofurnishers.com/showroom): Showroom information for Lahore and Karachi
 - [Contact](https://www.romofurnishers.com/contact): Contact details and quote requests
+- [Privacy Policy](https://www.romofurnishers.com/privacy-policy): How ROMO Furnishers handles contact and WhatsApp inquiry data
 
 ## Frequently asked questions
 

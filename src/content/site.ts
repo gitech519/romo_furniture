@@ -5,8 +5,8 @@ export const site = {
   tagline: "Furnishers",
   year: 2026, // fixed value, because this Next.js version does not allow new Date() in a static page
   // Fill these in when ready. Empty values are handled safely by the components.
-  whatsapp: "", // digits only with country code, for example 923001234567
-  email: "",
+  whatsapp: "923135288233", // digits only with country code, for example 923001234567
+  email: "info@romofurnishers.com",
   // Hero media. Leave empty to show the built in fabric rolls illustration.
   // Put compressed files in /public/media and use paths like "/media/hero.webm".
   heroVideoWebm: "",
