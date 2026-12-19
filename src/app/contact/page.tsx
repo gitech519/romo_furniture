@@ -605,7 +605,7 @@ export default function ContactPage() {
               </h2>
 
               <p className="text-xs sm:text-sm text-[#2B2C2A]/60 font-sans mb-6">
-                Last updated: 19 December 2026
+                Last updated: 20 December 2026
               </p>
 
               <div className="space-y-6 text-xs sm:text-sm text-[#2B2C2A]/80 font-sans leading-relaxed">
