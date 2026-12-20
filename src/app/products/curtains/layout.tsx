@@ -76,7 +76,7 @@ const PAGE_JSON_LD = {
           {
             "@type": "ListItem",
             position: 1,
-            item: MOSHA_VELVET_PRODUCT,
+            item: { "@id": MOSHA_VELVET_PRODUCT["@id"] },
           },
         ],
       },
@@ -91,6 +91,7 @@ const PAGE_JSON_LD = {
       ]),
       "@id": `${siteUrl}/products/curtains#breadcrumb`,
     },
+    MOSHA_VELVET_PRODUCT,
   ],
 };
 
