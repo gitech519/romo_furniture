@@ -270,7 +270,8 @@ export default function Footer() {
               <strong className="text-white block font-medium">
                 Lahore Central Showroom:
               </strong>
-              Lahore, Pakistan
+              143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore,
+              Pakistan
             </p>
 
             <p>

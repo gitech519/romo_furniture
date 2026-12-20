@@ -62,6 +62,18 @@ const brandJsonLd = {
       location: [
         {
           "@type": "Place",
+          name: "ROMO Furnishers Lahore Showroom",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress:
+              "143 Main Ferozpur Road, Opposite WAPDA Hospital",
+            addressLocality: "Lahore",
+            addressRegion: "Punjab",
+            addressCountry: "PK",
+          },
+        },
+        {
+          "@type": "Place",
           name: "ROMO Furnishers Karachi Hub",
           address: {
             "@type": "PostalAddress",

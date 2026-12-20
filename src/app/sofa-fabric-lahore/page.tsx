@@ -55,8 +55,8 @@ const content: CityPageContent = {
       text: "Mosha Velvet works for both sofa upholstery and drapery, so Lahore trade buyers can order matching shades for sofas, cushions and curtains from one catalogue.",
     },
     {
-      title: "Lahore Supply Desk",
-      text: "Orders for Lahore are handled through our Lahore supply desk and Karachi hub. Message on WhatsApp to confirm stock, collection or dispatch for your business address.",
+      title: "Lahore Showroom and Supply Desk",
+      text: "Orders for Lahore are handled through our Lahore showroom at 143 Main Ferozpur Road and our Karachi hub. Message on WhatsApp to confirm stock, collection or dispatch for your business address.",
     },
   ],
   rangeTitle: "Sofa Fabric Shades Available for Lahore Buyers",
@@ -76,15 +76,18 @@ const content: CityPageContent = {
     },
     {
       title: "Dispatch or Collection",
-      text: "Once confirmed, your order is prepared from our Lahore supply desk and dispatched to your workshop, store or preferred delivery point in Lahore.",
+      text: "Once confirmed, your order is prepared from our Lahore showroom and dispatched to your workshop, store or preferred delivery point in Lahore.",
     },
   ],
+  locationTitle: "ROMO Furnishers Lahore Showroom Address",
+  locationText:
+    "143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, Pakistan. Message us on WhatsApp at 0313 5288233 before visiting so the team can confirm stock availability and coordinate your collection or dispatch.",
   faqTitle: "Wholesale Sofa Fabric in Lahore Questions",
   faqs: [
     {
       question: "Where can I buy wholesale sofa fabric in Lahore?",
       answer:
-        "ROMO Furnishers supplies wholesale sofa fabric to trade buyers in Lahore through its Lahore supply desk and Karachi hub. Message us on WhatsApp at 0313 5288233 with your required shades and quantity to confirm stock and current rates.",
+        "ROMO Furnishers supplies wholesale sofa fabric to trade buyers in Lahore from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, and from its Karachi hub. Message us on WhatsApp at 0313 5288233 with your required shades and quantity to confirm stock and current rates.",
     },
     {
       question: "Do you sell sofa fabric by the metre or by the roll?",
