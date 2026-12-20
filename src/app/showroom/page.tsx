@@ -502,6 +502,12 @@ export default function ShowroomPage() {
                     Commercial distribution & live fabric inspection desk open
                     for bulk orders.
                   </p>
+
+                  <p className="mt-2 font-sans text-xs leading-relaxed text-[#F5F2EB]/85 sm:text-sm">
+                    Shop No. 01, Plot No. SA-83, Karachi Administration
+                    Employees Co-operative Housing Society, Block-7, Karachi,
+                    Pakistan
+                  </p>
                 </div>
               </div>
             </div>

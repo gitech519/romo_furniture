@@ -51,6 +51,20 @@ const brandJsonLd = {
           name: "Karachi",
         },
       ],
+      location: [
+        {
+          "@type": "Place",
+          name: "ROMO Furnishers Karachi Hub",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress:
+              "Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7",
+            addressLocality: "Karachi",
+            addressRegion: "Sindh",
+            addressCountry: "PK",
+          },
+        },
+      ],
       knowsAbout: [
         "Wholesale sofa fabric",
         "Sofa upholstery fabric",

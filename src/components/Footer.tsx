@@ -250,7 +250,8 @@ export default function Footer() {
               <strong className="text-white block font-medium">
                 Karachi Hub:
               </strong>
-              Karachi, Pakistan
+              Shop No. 01, Plot No. SA-83, Karachi Administration Employees
+              Co-operative Housing Society, Block-7, Karachi, Pakistan
             </p>
           </div>
         </div>
