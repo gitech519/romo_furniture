@@ -50,6 +50,14 @@ const brandJsonLd = {
           "@type": "City",
           name: "Karachi",
         },
+        {
+          "@type": "City",
+          name: "Islamabad",
+        },
+        {
+          "@type": "City",
+          name: "Rawalpindi",
+        },
       ],
       location: [
         {
