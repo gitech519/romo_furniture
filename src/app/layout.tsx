@@ -50,40 +50,6 @@ const brandJsonLd = {
           "@type": "City",
           name: "Karachi",
         },
-        {
-          "@type": "City",
-          name: "Islamabad",
-        },
-        {
-          "@type": "City",
-          name: "Rawalpindi",
-        },
-      ],
-      location: [
-        {
-          "@type": "Place",
-          name: "ROMO Furnishers Lahore Showroom",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress:
-              "143 Main Ferozpur Road, Opposite WAPDA Hospital",
-            addressLocality: "Lahore",
-            addressRegion: "Punjab",
-            addressCountry: "PK",
-          },
-        },
-        {
-          "@type": "Place",
-          name: "ROMO Furnishers Karachi Hub",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress:
-              "Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7",
-            addressLocality: "Karachi",
-            addressRegion: "Sindh",
-            addressCountry: "PK",
-          },
-        },
       ],
       knowsAbout: [
         "Wholesale sofa fabric",

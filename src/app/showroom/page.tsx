@@ -491,11 +491,6 @@ export default function ShowroomPage() {
                     Full fabric rolls & swatch archive available. Walk-ins &
                     trade consultations welcome.
                   </p>
-
-                  <p className="mt-2 font-sans text-xs leading-relaxed text-[#F5F2EB]/85 sm:text-sm">
-                    143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore,
-                    Pakistan
-                  </p>
                 </div>
 
                 <div className="border-t border-[#484F39]/60 pt-4">
@@ -506,12 +501,6 @@ export default function ShowroomPage() {
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
                     Commercial distribution & live fabric inspection desk open
                     for bulk orders.
-                  </p>
-
-                  <p className="mt-2 font-sans text-xs leading-relaxed text-[#F5F2EB]/85 sm:text-sm">
-                    Shop No. 01, Plot No. SA-83, Karachi Administration
-                    Employees Co-operative Housing Society, Block-7, Karachi,
-                    Pakistan
                   </p>
                 </div>
               </div>

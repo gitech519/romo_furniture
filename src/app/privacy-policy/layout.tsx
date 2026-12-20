@@ -35,7 +35,7 @@ const PAGE_JSON_LD = {
       description: pageDescription,
       inLanguage: "en-PK",
       datePublished: "2026-12-19",
-      dateModified: "2026-12-20",
+      dateModified: "2026-12-19",
       isPartOf: {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,

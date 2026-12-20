@@ -191,42 +191,6 @@ export default function Footer() {
                 </ul>
               )}
             </li>
-
-            <li>
-              <Link
-                href="/sofa-fabric-lahore"
-                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
-              >
-                Sofa Fabric in Lahore
-              </Link>
-            </li>
-
-            <li>
-              <Link
-                href="/sofa-fabric-karachi"
-                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
-              >
-                Sofa Fabric in Karachi
-              </Link>
-            </li>
-
-            <li>
-              <Link
-                href="/furnishing-fabric-islamabad-rawalpindi"
-                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
-              >
-                Furnishing Fabric Islamabad and Rawalpindi
-              </Link>
-            </li>
-
-            <li>
-              <Link
-                href="/privacy-policy"
-                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
-              >
-                Privacy Policy
-              </Link>
-            </li>
           </ul>
         </div>
 
@@ -270,16 +234,14 @@ export default function Footer() {
               <strong className="text-white block font-medium">
                 Lahore Central Showroom:
               </strong>
-              143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore,
-              Pakistan
+              Lahore, Pakistan
             </p>
 
             <p>
               <strong className="text-white block font-medium">
                 Karachi Hub:
               </strong>
-              Shop No. 01, Plot No. SA-83, Karachi Administration Employees
-              Co-operative Housing Society, Block-7, Karachi, Pakistan
+              Karachi, Pakistan
             </p>
           </div>
         </div>

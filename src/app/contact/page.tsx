@@ -113,20 +113,9 @@ export default function ContactPage() {
                         Lahore Hub
                       </h3>
 
-                      <p className="text-xs sm:text-sm text-[#2B2C2A]/75 font-sans leading-relaxed pb-2">
-                        143 Main Ferozpur Road, Opposite WAPDA Hospital,
-                        Lahore, Pakistan
-                      </p>
-
                       <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#C75A28]">
                         Karachi Hub
                       </h3>
-
-                      <p className="text-xs sm:text-sm text-[#2B2C2A]/75 font-sans leading-relaxed pt-1">
-                        Shop No. 01, Plot No. SA-83, Karachi Administration
-                        Employees Co-operative Housing Society, Block-7,
-                        Karachi, Pakistan
-                      </p>
                     </div>
 
                     <div className="pt-2">

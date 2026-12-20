@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { SITE_URL } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { MOSHA_VELVET_PRODUCT, SITE_URL } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
 
@@ -52,10 +53,26 @@ export async function generateMetadata({
   };
 }
 
-export default function CurtainProductLayout({
+export default async function CurtainProductLayout({
   children,
+  params,
 }: {
   children: React.ReactNode;
+  params: Props["params"];
 }) {
-  return <>{children}</>;
+  const { id } = await params;
+
+  return (
+    <>
+      {id === "mosha-velvet" && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@graph": [MOSHA_VELVET_PRODUCT],
+          }}
+        />
+      )}
+      {children}
+    </>
+  );
 }
