@@ -487,7 +487,7 @@ export default function ShowroomPage() {
                     Lahore
                   </h3>
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
-                    143 Main Ferozpur Road, Lahore, Pakistan
+                    143 main Ferozpur road Opp Wapda Hospital Lahore
                     <br />
                     Full fabric rolls & swatch archive available. Walk-ins &
                     trade consultations welcome.
@@ -499,7 +499,7 @@ export default function ShowroomPage() {
                     Karachi
                   </h3>
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
-                    SA-83 KAEC Society, Karachi, Pakistan
+                    Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
                     <br />
                     Commercial distribution & live fabric inspection desk open
                     for bulk orders.

@@ -114,7 +114,7 @@ export default function ContactPage() {
                         Lahore Hub
                       </h3>
                       <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
-                        143 Main Ferozpur Road, Lahore, Pakistan
+                        143 main Ferozpur road Opp Wapda Hospital Lahore
                         <br />
                         24/7 B2B Trade & Dispatch Desk Available
                       </p>
@@ -123,7 +123,7 @@ export default function ContactPage() {
                         Karachi Hub
                       </h3>
                       <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
-                        SA-83 KAEC Society, Karachi, Pakistan
+                        Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
                         <br />
                         Commercial distribution & live fabric inspection desk open for bulk orders
                       </p>

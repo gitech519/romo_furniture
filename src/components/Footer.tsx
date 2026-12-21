@@ -234,14 +234,14 @@ export default function Footer() {
               <strong className="text-white block font-medium">
                 Lahore Central Showroom:
               </strong>
-              143 Main Ferozpur Road, Lahore, Pakistan
+              143 main Ferozpur road Opp Wapda Hospital Lahore
             </p>
 
             <p>
               <strong className="text-white block font-medium">
                 Karachi Hub:
               </strong>
-              SA-83 KAEC Society, Karachi, Pakistan
+              Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
             </p>
           </div>
         </div>
