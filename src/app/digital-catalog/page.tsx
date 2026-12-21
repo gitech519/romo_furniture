@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -77,7 +77,7 @@ function BookCardContent({ book }: { book: CatalogBook }) {
         )}
 
         <h2 className="sr-only sm:not-sr-only font-serif sm:text-xl lg:text-2xl text-[#2B2C2A] group-hover:text-[#C75A28] transition-colors leading-tight">
-          {book.name ? `${book.catNo} — ${book.name}` : book.catNo}
+          {book.name ? `${book.catNo} â?" ${book.name}` : book.catNo}
         </h2>
 
         {!isReady && (
@@ -178,7 +178,7 @@ export default function DigitalCatalogHub() {
               aria-label="Close"
               className="absolute top-3 right-3 w-9 h-9 flex items-center justify-center rounded-full text-[#484F39] hover:bg-[#484F39]/10 transition-colors text-xl leading-none"
             >
-              ×
+              A-
             </button>
 
             <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
@@ -222,7 +222,7 @@ export default function DigitalCatalogHub() {
             ROMO Furnishers digital fabric catalogs let furniture makers, sofa dealers, curtain makers, upholstery workshops and furnishing stores browse available shades before ordering wholesale fabric. Available fabrics include Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede, Double Mosha, Special Collection and Self Printed Mosha. Open a catalog book to view each article number, shade name and fabric preview.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            For wholesale fabric price in Pakistan, share the catalog number and required shades on WhatsApp at 0313 5288233. Ready stock is dispatched from Lahore and Karachi to cities across Pakistan.
+            For wholesale fabric online Pakistan and curtain cloth market, share the catalog number and required shades on WhatsApp at 0313 5288233 and required shades on WhatsApp at 0313 5288233. Ready stock is dispatched from Lahore and Karachi to cities across Pakistan.
           </p>
 
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2 mt-8">

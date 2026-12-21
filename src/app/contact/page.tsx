@@ -1,4 +1,4 @@
-
+﻿
 "use client";
 
 import React, { useState } from "react";
@@ -121,7 +121,7 @@ export default function ContactPage() {
 
                     <div className="pt-2">
                       <span className="inline-block bg-[#484F39]/10 text-[#484F39] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-mono font-semibold tracking-wider">
-                        <span aria-hidden="true">● </span>
+                        <span aria-hidden="true">â-? </span>
                         24/7 B2B Trade & Dispatch Desk Available
                       </span>
                     </div>
@@ -231,7 +231,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="inline-block bg-[#484F39] hover:bg-[#C75A28] text-white text-xs uppercase tracking-widest font-bold px-6 sm:px-8 py-3.5 rounded-full transition-all shadow-md hover:shadow-lg text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
-                      WHATSAPP US NOW →
+                      WHATSAPP US NOW â+'
                     </a>
                   </div>
                 </div>
@@ -249,7 +249,7 @@ export default function ContactPage() {
                     </h2>
 
                     <p className="text-xs text-[#2B2C2A]/70 font-sans mt-0.5">
-                      Share your requirements — our team responds promptly with
+                      Share your requirements â?" our team responds promptly with
                       mill wholesale pricing.
                     </p>
                   </div>
@@ -266,7 +266,7 @@ export default function ContactPage() {
                         aria-hidden="true"
                         className="text-emerald-600 font-bold text-base"
                       >
-                        ✓
+                        âo"
                       </span>
 
                       <div className="leading-relaxed space-y-1.5">
@@ -289,7 +289,7 @@ export default function ContactPage() {
                               className="font-bold underline underline-offset-2 hover:text-emerald-950"
                             >
                               WhatsApp did not open? Tap here to open the chat
-                              again →
+                              again â+'
                             </a>
                           </p>
                         )}
@@ -430,7 +430,7 @@ export default function ContactPage() {
                       type="submit"
                       className="w-full bg-[#2B2C2A] hover:bg-[#C75A28] text-white text-xs uppercase tracking-widest font-bold py-3.5 rounded-xl transition-all shadow-sm hover:shadow cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
-                      SEND QUERY ON WHATSAPP →
+                      SEND QUERY ON WHATSAPP â+'
                     </button>
 
                     <p className="text-[11px] text-[#2B2C2A]/60 font-sans leading-relaxed text-center">
@@ -462,7 +462,7 @@ export default function ContactPage() {
               {/* Physical Sample Books */}
               <div className="space-y-2 pl-4 border-l-2 border-[#484F39]">
                 <span className="text-[10px] font-mono font-bold text-[#484F39] uppercase tracking-wider block">
-                  01 · PHYSICAL ATELIER
+                  01 A· PHYSICAL ATELIER
                 </span>
 
                 <h3 className="font-serif text-lg font-bold text-[#2B2C2A]">
@@ -479,7 +479,7 @@ export default function ContactPage() {
               {/* Ready Warehouse Stock */}
               <div className="space-y-2 pl-4 border-l-2 border-[#484F39]">
                 <span className="text-[10px] font-mono font-bold text-[#484F39] uppercase tracking-wider block">
-                  02 · REAL INVENTORY
+                  02 A· REAL INVENTORY
                 </span>
 
                 <h3 className="font-serif text-lg font-bold text-[#2B2C2A]">
@@ -496,7 +496,7 @@ export default function ContactPage() {
               {/* Direct Mill Wholesale */}
               <div className="space-y-2 pl-4 border-l-2 border-[#C75A28]">
                 <span className="text-[10px] font-mono font-bold text-[#C75A28] uppercase tracking-wider block">
-                  03 · TRADE ADVANTAGE
+                  03 A· TRADE ADVANTAGE
                 </span>
 
                 <h3 className="font-serif text-lg font-bold text-[#2B2C2A]">
@@ -532,7 +532,7 @@ export default function ContactPage() {
                 ROMO Furnishers supplies wholesale sofa fabric, curtain fabric
                 and cushion fabric to furniture makers, upholstery workshops,
                 curtain makers, furnishing stores and fabric dealers across
-                Pakistan. Our current published catalog is Mosha Velvet CAT No.
+                Pakistan. As leading wholesale fabric suppliers in Pakistan\, our current published catalog is Mosha Velvet CAT No.
                 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery,
                 sofa covers, cushions, headboards, curtains and drapery. Our
                 fabric collections also include Velvet, Sheer, Chenille,
