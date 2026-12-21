@@ -408,11 +408,13 @@ export default function ShowroomPage() {
                   02 · LIVE ROLL INSPECTION
                 </span>
 
-                <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  Every running volume is physically stocked on the floor 101
-                  Mosha Velvet, 201 Double Mosha, Chenille, Jute, Organza, Self Textured Velvet, Suede, Jacquard and Drapery Sheers.
-                  Inspect full 50 meter rolls under 5000K calibrated daylight
-                  to verify continuous dye-lots.
+                <h3 className="font-serif text-xl font-bold text-[#2B2C2A] sm:text-2xl">
+                  2 Lac+ Meters Ready
+                </h3>
+
+                <p className="font-sans text-sm leading-relaxed text-[#2B2C2A]/75">
+                  More than 200,000 meters available in our warehouse. Whatever
+                  quantity you need is ready for fast dispatch.
                 </p>
               </div>
 
