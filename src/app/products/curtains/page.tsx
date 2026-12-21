@@ -121,7 +121,7 @@ export default function CurtainsHubPage() {
             Wholesale Curtain Fabric and Drapery Fabric in Pakistan
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4 max-w-3xl">
-            ROMO Furnishers supplies wholesale curtain fabric and drapery fabric to curtain makers, furnishing stores, interior designers and fabric dealers across Pakistan. Our current curtain fabric range features Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for living room curtains, bedroom curtains and matching sofa upholstery.
+            ROMO Furnishers supplies wholesale curtain fabric and drapery fabric to curtain makers, furnishing stores, interior designers and fabric dealers across Pakistan. Our current curtain fabric range features Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for living room curtains, bedroom curtains and matching sofa upholstery. Along with Mosha Velvet, we also offer Velvet, Double Mosha, Self Print, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede and Special Collection fabrics for complete room setups and diverse curtain designs. Our Lahore and Karachi showrooms stock these fabrics for immediate dispatch across Punjab and Sindh.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-8 max-w-3xl">
             Velvet curtain fabric gives drapery a rich fall and soft texture. Customers also ask us about sheer curtains, net curtains, blackout lining, roman blinds and curtain fabric in chenille, jacquard and linen looks, and our team helps trade buyers match shades for complete room setups.

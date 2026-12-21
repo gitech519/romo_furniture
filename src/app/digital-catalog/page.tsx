@@ -219,7 +219,7 @@ export default function DigitalCatalogHub() {
             Digital Fabric Catalog for Wholesale Sofa and Curtain Fabric
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            ROMO Furnishers digital fabric catalogs let furniture makers, sofa dealers, curtain makers, upholstery workshops and furnishing stores browse available shades before ordering wholesale fabric. Open a catalog book to view each article number, shade name and fabric preview.
+            ROMO Furnishers digital fabric catalogs let furniture makers, sofa dealers, curtain makers, upholstery workshops and furnishing stores browse available shades before ordering wholesale fabric. Available fabrics include Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede, Double Mosha, Special Collection and Self Printed Mosha. Open a catalog book to view each article number, shade name and fabric preview.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
             For wholesale fabric price in Pakistan, share the catalog number and required shades on WhatsApp at 0313 5288233. Ready stock is dispatched from Lahore and Karachi to cities across Pakistan.

@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   title: homeTitle,
 
   description:
-    "Wholesale sofa fabric, curtain fabric and velvet upholstery fabric in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
+    "Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi.",
 
   alternates: {
     canonical: `${siteUrl}/`,
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     siteName: "ROMO Furnishers",
     title: homeTitle,
     description:
-      "Wholesale sofa fabric, curtain fabric and velvet upholstery fabric in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
+      "Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi.",
     locale: "en_PK",
     images: [
       {
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: homeTitle,
     description:
-      "Wholesale sofa fabric, curtain fabric and velvet upholstery fabric in Pakistan. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
+      "Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi.",
     images: ["/Gallery/Romo%20Sofa.webp"],
   },
 };

@@ -410,7 +410,7 @@ export default function ShowroomPage() {
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
                   Every running volume is physically stocked on the floor 101
-                  Mosha Velvet, 201 Double Mosha, Boucle, and Drapery Sheers.
+                  Mosha Velvet, 201 Double Mosha, Chenille, Jute, Organza, Self Textured Velvet, Suede, Jacquard and Drapery Sheers.
                   Inspect full 50 meter rolls under 5000K calibrated daylight
                   to verify continuous dye-lots.
                 </p>

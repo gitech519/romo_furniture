@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 
 const FABRIC_OPTIONS = [
   "Mosha Velvet (CAT No. 105, 220 GSM)",
-  "Velvet",
+  "Double Mosha Velvet",
   "Sheer",
   "Chenille",
   "Georgette",
@@ -16,6 +16,7 @@ const FABRIC_OPTIONS = [
   "Organza",
   "Self Textured Velvet",
   "Suede",
+  "Special Collection",
   "Other / General Wholesale Inquiry",
 ];
 
@@ -535,7 +536,7 @@ export default function ContactPage() {
                 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery,
                 sofa covers, cushions, headboards, curtains and drapery. Our
                 fabric collections also include Velvet, Sheer, Chenille,
-                Georgette, Jute, Organza, Self Textured Velvet and Suede.
+                Georgette, Jute, Organza, Self Textured Velvet, Suede, Double Mosha, Special Collection and Self Printed Mosha.
               </p>
 
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">

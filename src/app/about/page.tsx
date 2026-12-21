@@ -200,7 +200,7 @@ export default function AboutPage() {
                     Our Vision
                   </h2>
                   <p className="text-sm sm:text-base text-[#2B2C2A]/90 leading-relaxed font-light">
-                    To grow as a trusted fabric brand, expanding our range and
+                    To grow as a trusted fabric brand, expanding our range of Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede and Special Collection fabrics and
                     reaching new markets through quality and consistency.
                   </p>
                 </div>

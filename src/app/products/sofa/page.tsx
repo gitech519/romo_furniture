@@ -121,7 +121,7 @@ export default function SofaHubPage() {
             Wholesale Sofa Fabric and Sofa Upholstery Fabric in Pakistan
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4 max-w-3xl">
-            ROMO Furnishers supplies wholesale sofa fabric and sofa upholstery fabric to furniture makers, sofa dealers, upholstery workshops and furnishing stores across Pakistan. Our current sofa cloth range features Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades, suitable for sofa upholstery, sofa covers, cushions, headboards and matching curtains.
+            ROMO Furnishers supplies wholesale sofa fabric and sofa upholstery fabric to furniture makers, sofa dealers, upholstery workshops and furnishing stores across Pakistan. Our current sofa cloth range features Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades, suitable for sofa upholstery, sofa covers, cushions, headboards and matching curtains. Along with velvet, we also offer Double Mosha, Self Print, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede and Special Collection upholstery fabrics for diverse sofa designs. Our Lahore and Karachi showrooms stock these fabrics for immediate dispatch across Punjab and Sindh.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-8 max-w-3xl">
             Velvet remains a favorite for drawing room sofas because it gives rich color depth and a soft feel. Along with velvet sofa fabric, customers ask us about chenille, boucle and suede upholstery fabric, and our team helps trade buyers choose the right fabric weight and shade for their orders.
