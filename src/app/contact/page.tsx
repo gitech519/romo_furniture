@@ -131,7 +131,7 @@ export default function ContactPage() {
 
                     <div className="pt-2">
                       <span className="inline-block bg-[#484F39]/10 text-[#484F39] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-mono font-semibold tracking-wider">
-                        <span aria-hidden="true">â-? </span>
+                        <span aria-hidden="true"></span>
                         24/7 B2B Trade & Dispatch Desk Available
                       </span>
                     </div>
