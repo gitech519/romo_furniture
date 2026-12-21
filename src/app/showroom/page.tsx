@@ -737,9 +737,9 @@ export default function ShowroomPage() {
                   03 · REAL STOCK
                 </span>
 
-                <h3 className="font-serif text-xl font-bold text-[#2B2C2A] sm:text-2xl">
-                  2 Lac+ Meters Ready
-                </h3>
+                <span className="block font-mono text-[15px] font-bold tracking-wider text-[#484F39] uppercase">
+                  03 · REAL STOCK
+                </span>
 
                 <p className="font-sans text-sm leading-relaxed text-[#2B2C2A]/75">
                   More than 200,000 meters available in our warehouse. Whatever
