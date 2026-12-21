@@ -486,8 +486,9 @@ export default function ShowroomPage() {
                   <h3 className="font-serif text-3xl font-bold tracking-tight text-[#F5F2EB]">
                     Lahore
                   </h3>
-
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
+                    143 Main Ferozpur Road, Lahore, Pakistan
+                    <br />
                     Full fabric rolls & swatch archive available. Walk-ins &
                     trade consultations welcome.
                   </p>
@@ -497,8 +498,9 @@ export default function ShowroomPage() {
                   <h3 className="font-serif text-3xl font-bold tracking-tight text-[#D8C3A5]">
                     Karachi
                   </h3>
-
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
+                    SA-83 KAEC Society, Karachi, Pakistan
+                    <br />
                     Commercial distribution & live fabric inspection desk open
                     for bulk orders.
                   </p>

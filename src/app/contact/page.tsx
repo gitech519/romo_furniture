@@ -113,10 +113,20 @@ export default function ContactPage() {
                       <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#2B2C2A]">
                         Lahore Hub
                       </h3>
+                      <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
+                        143 Main Ferozpur Road, Lahore, Pakistan
+                        <br />
+                        24/7 B2B Trade & Dispatch Desk Available
+                      </p>
 
                       <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#C75A28]">
                         Karachi Hub
                       </h3>
+                      <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
+                        SA-83 KAEC Society, Karachi, Pakistan
+                        <br />
+                        Commercial distribution & live fabric inspection desk open for bulk orders
+                      </p>
                     </div>
 
                     <div className="pt-2">

@@ -234,14 +234,14 @@ export default function Footer() {
               <strong className="text-white block font-medium">
                 Lahore Central Showroom:
               </strong>
-              Lahore, Pakistan
+              143 Main Ferozpur Road, Lahore, Pakistan
             </p>
 
             <p>
               <strong className="text-white block font-medium">
                 Karachi Hub:
               </strong>
-              Karachi, Pakistan
+              SA-83 KAEC Society, Karachi, Pakistan
             </p>
           </div>
         </div>
