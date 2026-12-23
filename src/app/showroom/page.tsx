@@ -114,7 +114,7 @@ export default function ShowroomPage() {
                 id="showroom-title"
                 className="animate-logo-pulse font-serif text-5xl leading-none font-bold tracking-tight text-[#2B2C2A] uppercase sm:text-7xl lg:text-[100px]"
               >
-                ROMO Fabric Showrooms.
+                Wholesale Fabric Showroom
               </h1>
 
               <span className="block pt-2 font-sans text-xs font-semibold tracking-[0.4em] text-[#484F39] uppercase sm:text-sm">
