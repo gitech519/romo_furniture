@@ -9,10 +9,10 @@ import {
 const siteUrl = SITE_URL;
 
 const pageTitle =
-  "Wholesale Sofa Fabric and Upholstery in Pakistan by ROMO";
+  "Wholesale Sofa Fabric in Pakistan | ROMO Furnishers";
 
 const pageDescription =
-  "Buy wholesale sofa fabric and sofa upholstery from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.";
+  "Wholesale sofa fabric and upholstery fabric in Pakistan. Velvet, chenille, suede and more. Lahore and Karachi showrooms, supply all over Pakistan. Get rates.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -41,15 +41,23 @@ const FAQ_JSON_LD = {
       name: "Which fabric is best for sofa upholstery?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Velvet is a popular choice for sofa upholstery because it looks premium and holds color well. Mosha Velvet at 220 GSM is suitable for sofas, cushions and headboards, with 36 shades available for wholesale buyers.",
+        text: "Velvet, chenille and suede are popular for sofas. The best choice depends on use, color and budget. ROMO Furnishers can help you pick the right option.",
       },
     },
     {
       "@type": "Question",
-      name: "Can I buy sofa fabric wholesale for my furniture business?",
+      name: "What is the sofa fabric price in Pakistan?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. ROMO Furnishers supplies wholesale sofa fabric to furniture makers, upholstery shops, sofa dealers and furnishing stores. Contact us on WhatsApp at 0313 5288233 with your shade and quantity requirements.",
+        text: "Sofa fabric price depends on fabric type, GSM, shade and order quantity. WhatsApp ROMO Furnishers at 0313 5288233 for the latest wholesale rate.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you deliver sofa fabric all over Pakistan?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. ROMO Furnishers has showrooms in Lahore and Karachi and supplies sofa fabric all over Pakistan.",
       },
     },
   ],
