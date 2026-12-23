@@ -442,7 +442,7 @@ function SofaDetailContent() {
             {product.name} Curtain Fabric for Drapery
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            {product.name} ({product.catNo}) is a {product.gsm} velvet fabric for curtains, drapery and window styling. {product.shadesCount} available for curtain makers, furnishing stores and interior projects.
+            {product.name} ({product.catNo}) is a {product.gsm} velvet fabric for curtains, drapery and window styling. {product.shadesCount.replace(" Colors Available", " shades")} available for curtain makers, furnishing stores and interior projects.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
             Choose your shade, then WhatsApp for latest rate and stock. Showrooms in Lahore & Karachi. Supply all over Pakistan.
@@ -452,7 +452,7 @@ function SofaDetailContent() {
               <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Curtain Fabric Details</h3>
               <ul className="text-xs sm:text-sm text-[#2B2C2A]/75 space-y-2">
                 <li>Catalog: {product.catNo}</li>
-                <li>Fabric: {product.name} Velvet</li>
+                <li>Fabric: {product.name}</li>
                 <li>Weight: {product.gsm}</li>
                 <li>Shades: {product.shadesCount.replace(" Colors Available", " shades")}</li>
                 <li>Use: Curtains, drapery, window styling</li>
