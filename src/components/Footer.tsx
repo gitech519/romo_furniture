@@ -232,9 +232,16 @@ export default function Footer() {
 
             <p className="pt-1">
               <strong className="text-white block font-medium">
-                Supply Coverage:
+                Lahore Showroom:
               </strong>
-              All furnishing fabrics available with wholesale supply all over Pakistan.
+              143 main Ferozpur road Opp Wapda Hospital Lahore
+            </p>
+
+            <p>
+              <strong className="text-white block font-medium">
+                Karachi Showroom:
+              </strong>
+              Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
             </p>
           </div>
         </div>
