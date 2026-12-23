@@ -7,7 +7,7 @@ const siteUrl = SITE_URL;
 const pageTitle = "Wholesale Fabric Digital Catalogs by ROMO Furnishers";
 
 const pageDescription =
-  "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa, curtain and velvet fabrics, with shades for furnishing businesses across Pakistan.";
+  "Browse ROMO Furnishers wholesale fabric catalogs for sofa, curtain and upholstery fabrics. All fabrics and catalogs available for B2B buyers in Pakistan.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -23,8 +23,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/digital-catalog`,
     siteName: "ROMO Furnishers",
     title: pageTitle,
-    description:
-      "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa, curtain and velvet upholstery fabrics, with available shades for furnishing businesses across Pakistan.",
+    description: pageDescription,
   },
 };
 
@@ -41,18 +40,6 @@ const PAGE_JSON_LD = {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: `${siteUrl}/`,
-      },
-      mainEntity: {
-        "@type": "ItemList",
-        numberOfItems: 1,
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Mosha Velvet CAT No. 105",
-            url: `${siteUrl}/digital-catalog/105`,
-          },
-        ],
       },
       breadcrumb: {
         "@id": `${siteUrl}/digital-catalog#breadcrumb`,
@@ -74,15 +61,15 @@ const PAGE_JSON_LD = {
           name: "How do I get the wholesale price of a fabric from the catalog?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Share the catalog number, article number, required meters or rolls and your city on WhatsApp at 0313 5288233. Wholesale rates depend on shade and order quantity, so our team confirms the current price and stock availability for your order.",
+            text: "Share the catalog number, article number, required meters or rolls and your city on WhatsApp at 0313 5288233. ROMO Furnishers confirms current wholesale rates, stock availability and delivery details for all furnishing fabrics across Pakistan.",
           },
         },
         {
           "@type": "Question",
-          name: "Which catalog is available for wholesale ordering?",
+          name: "Which fabric catalogs are available at ROMO Furnishers?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The published ROMO Furnishers catalog is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery and curtains. Other catalog books shown on this page are marked coming soon.",
+            text: "ROMO Furnishers offers all furnishing fabric catalogs and fabric collections, including sofa fabric, curtain fabric, upholstery fabric, velvet, sheer, chenille, jute, organza and more. Contact us on WhatsApp at 0313 5288233 for any catalog or fabric requirement.",
           },
         },
       ],

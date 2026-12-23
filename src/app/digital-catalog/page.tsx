@@ -82,7 +82,7 @@ function BookCardContent({ book }: { book: CatalogBook }) {
 
         {!isReady && (
           <span className="text-[11px] sm:text-xs text-[#C75A28] font-semibold">
-            Coming Soon
+            Available on Request
           </span>
         )}
       </div>
@@ -189,13 +189,12 @@ export default function DigitalCatalogHub() {
               id="coming-soon-title"
               className="font-serif text-3xl sm:text-4xl text-[#2B2C2A] tracking-tight leading-[1.1]"
             >
-              Coming{" "}
-              <span className="italic font-normal text-[#484F39]">Soon.</span>
+              Available{" "}
+              <span className="italic font-normal text-[#484F39]">on Request.</span>
             </h2>
 
             <p className="mt-3 text-sm sm:text-base text-[#2B2C2A]/70">
-              This catalog book has not been released yet. Please check back
-              soon.
+              This catalog is available. Contact ROMO Furnishers on WhatsApp for shades, stock and wholesale rates.
             </p>
 
             <button
@@ -216,37 +215,30 @@ export default function DigitalCatalogHub() {
             WHOLESALE FABRIC CATALOG GUIDE
           </span>
           <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
-            Digital Fabric Catalog for Wholesale Sofa and Curtain Fabric
+            Digital Fabric Catalogs for Wholesale Sofa, Curtain and Upholstery Fabric
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            ROMO Furnishers digital fabric catalogs let furniture makers, sofa dealers, curtain makers, upholstery workshops and furnishing stores browse available shades before ordering wholesale fabric. Available fabrics include Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede, Double Mosha, Special Collection and Self Printed Mosha. Open a catalog book to view each article number, shade name and fabric preview.
+            ROMO Furnishers digital fabric catalogs help furniture makers, sofa manufacturers, curtain makers, upholstery workshops and furnishing stores browse fabric shades before ordering. We have all furnishing fabrics and catalogs available for B2B buyers, including sofa fabric, curtain fabric, upholstery fabric, cushion fabric, velvet, sheer, chenille, jute, organza, self textured velvet, suede, double mosha and special collection fabrics.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            For wholesale fabric online Pakistan and curtain cloth market, share the catalog number and required shades on WhatsApp at 0313 5288233 and required shades on WhatsApp at 0313 5288233. Ready stock is dispatched from Lahore and Karachi to cities across Pakistan.
+            Open any catalog book to explore shades and fabric options. For wholesale fabric rates, stock availability and bulk orders, share the catalog number and required shades on WhatsApp at 0313 5288233. We supply all over Pakistan.
           </p>
 
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2 mt-8">
-            Mosha Velvet CAT No. 105 Wholesale Fabric Catalog
+            All Fabric Catalogs Available
           </h3>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            The current published catalog book is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric offered in 36 shades. Each shade has its own article number and color name, from Pearl Cream, Ivory Cream and Warm Camel to Burgundy, Deep Teal, Midnight Navy and Jet Black. The same fabric can be used for sofa upholstery, sofa covers, cushions, headboards, curtains and drapery.
+            ROMO Furnishers offers all fabric catalogs for wholesale furnishing needs. Browse available catalog books for velvet fabrics, sofa upholstery fabrics, curtain fabrics and more. For any catalog, article number or shade requirement, our team will share details, wholesale price and availability on WhatsApp.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            Open the{" "}
-            <Link
-              href="/digital-catalog/105"
-              className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-            >
-              Mosha Velvet CAT No. 105 catalog
-            </Link>{" "}
-            to browse all shades, or visit the{" "}
+            You can also visit our{" "}
             <Link
               href="/products/sofa/mosha-velvet"
               className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
             >
               Mosha Velvet sofa upholstery fabric
             </Link>{" "}
-            page for specifications. Other catalog books shown on this page are marked coming soon until they are released.
+            page for product details, or contact us for any other fabric catalog.
           </p>
 
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2 mt-8">
@@ -256,7 +248,7 @@ export default function DigitalCatalogHub() {
             <li>Open a catalog book and note the catalog number, article number and shade name you want.</li>
             <li>Message us on WhatsApp at 0313 5288233 with the article number, required meters or rolls and your city.</li>
             <li>Our team confirms the current wholesale rate, stock availability and delivery details.</li>
-            <li>Orders are dispatched from Lahore and Karachi to Islamabad, Rawalpindi, Faisalabad, Multan and other cities across Punjab and Sindh.</li>
+            <li>We supply wholesale furnishing fabrics all over Pakistan.</li>
           </ol>
 
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3 mt-8">
@@ -268,15 +260,15 @@ export default function DigitalCatalogHub() {
                 How do I get the wholesale price of a fabric from the catalog?
               </h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Share the catalog number, article number, required meters or rolls and your city on WhatsApp at 0313 5288233. Wholesale rates depend on shade and order quantity, so our team confirms the current price and stock availability for your order.
+                Share the catalog number, article number, required meters or rolls and your city on WhatsApp at 0313 5288233. ROMO Furnishers confirms current wholesale rates, stock availability and delivery details for all furnishing fabrics across Pakistan.
               </p>
             </div>
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                Which catalog is available for wholesale ordering?
+                Which fabric catalogs are available at ROMO Furnishers?
               </h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                The published ROMO Furnishers catalog is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery and curtains. Other catalog books shown on this page are marked coming soon.
+                ROMO Furnishers offers all furnishing fabric catalogs and fabric collections, including sofa fabric, curtain fabric, upholstery fabric, velvet, sheer, chenille, jute, organza and more. Contact us on WhatsApp at 0313 5288233 for any catalog or fabric requirement.
               </p>
             </div>
           </div>
