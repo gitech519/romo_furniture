@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   title: homeTitle,
 
   description:
-    "Wholesale sofa, curtain and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers. Order on WhatsApp for rates and stock.",
+    "Wholesale sofa fabric, curtain fabric and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers. Get rates on WhatsApp.",
 
   alternates: {
     canonical: `${siteUrl}/`,
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     siteName: "ROMO Furnishers",
     title: homeTitle,
     description:
-      "Wholesale sofa, curtain and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers. Order on WhatsApp for rates and stock.",
+      "Wholesale sofa fabric, curtain fabric and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers. Get rates on WhatsApp.",
     locale: "en_PK",
     images: [
       {
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: homeTitle,
     description:
-      "Wholesale sofa, curtain and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers. Order on WhatsApp for rates and stock.",
+      "Wholesale sofa fabric, curtain fabric and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers. Get rates on WhatsApp.",
     images: ["/Gallery/Romo%20Sofa.webp"],
   },
 };
