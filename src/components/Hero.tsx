@@ -6,7 +6,7 @@ import { preload } from "react-dom";
 const HEADLINE_PART_1 = "Wholesale Sofa, Curtain and Upholstery Fabric for ";
 const HEADLINE_PART_2 = "Every Business Need.";
 
-const SUBTEXT = "All furnishing fabrics available for sofa, curtain, cushion and drapery use. Wholesale B2B supply all over Pakistan.";
+const SUBTEXT = "Wholesale sofa fabric, curtain fabric and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers.";
 
 const COLORS = {
   ivory: "#F2E5CE",
