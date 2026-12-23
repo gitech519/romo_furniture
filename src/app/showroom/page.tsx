@@ -112,7 +112,7 @@ export default function ShowroomPage() {
             <div className="space-y-1">
               <h1
                 id="showroom-title"
-            className="animate-logo-pulse font-serif text-2xl leading-none font-bold tracking-tight text-[#2B2C2A] uppercase sm:text-7xl lg:text-[100px]"              >
+            className="animate-logo-pulse font-serif text-3xl leading-none font-bold tracking-tight text-[#2B2C2A] uppercase sm:text-7xl lg:text-[100px]"              >
                 ROMO Fabric Showroom
               </h1>
 
