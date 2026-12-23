@@ -198,7 +198,7 @@ export default function ShadeFilter() {
             <div className="relative w-full h-[70vh]">
               <Image
                 src={activeModalImage}
-                alt="Fabric Zoom"
+                alt="ROMO furnishing fabric close-up"
                 fill
                 sizes="(max-width: 768px) 100vw, 768px"
                 className="object-contain rounded-xl"

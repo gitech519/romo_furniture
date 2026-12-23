@@ -100,7 +100,7 @@ export default function RoomInspirations() {
             {/* Image with Zoom-In */}
             <img
               src="/Gallery/Romo Sofa.webp"
-              alt="ROMO Sofa Fabric"
+              alt="ROMO wholesale sofa fabric collection"
               className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
             />
             {/* 👇 SOFA BUTTON POSITION: 'top-[32%]' ko aap upar/neeche kar sakti hain */}
@@ -120,7 +120,7 @@ export default function RoomInspirations() {
             {/* Image with Zoom-In */}
             <img
               src="/Gallery/Romo Curtains.webp"
-              alt="Curtain Fabrics"
+              alt="ROMO wholesale curtain fabric collection"
               className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
             />
             {/* 👇 CURTAINS BUTTON POSITION: 'top-[42%]' ko aap upar/neeche kar sakti hain */}
@@ -140,7 +140,7 @@ export default function RoomInspirations() {
             {/* Image with Zoom-In */}
             <img
               src="/Gallery/Romo Cushions.webp"
-              alt="Cushion Fabrics"
+              alt="ROMO cushion and upholstery fabric collection"
               className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
             />
             {/* 👇 CUSHIONS BUTTON POSITION: 'top-[50%]' ko aap upar/neeche kar sakti hain */}

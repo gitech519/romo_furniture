@@ -80,7 +80,7 @@ export default function SofaHubPage() {
                   </span>
                   <img
                     src={product.image}
-                    alt={product.name}
+                    alt={`${product.name} sofa upholstery fabric`}
                     className="w-full h-full object-contain scale-140 sm:scale-150"
                   />
                 </div>

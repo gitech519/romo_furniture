@@ -80,7 +80,7 @@ export default function CurtainsHubPage() {
                   </span>
                   <img
                     src={product.image}
-                    alt={product.name}
+                    alt={`${product.name} curtain fabric`}
                     className="w-full h-full object-contain scale-140 sm:scale-150 translate-y-5"
                   />
                 </div>
