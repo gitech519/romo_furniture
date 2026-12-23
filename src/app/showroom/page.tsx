@@ -473,10 +473,7 @@ export default function ShowroomPage() {
                     Lahore
                   </h3>
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
-                    143 main Ferozpur road Opp Wapda Hospital Lahore
-                    <br />
-                    Full fabric rolls & swatch archive available. Walk-ins &
-                    trade consultations welcome.
+                    143 main Ferozpur road Opp Wapda Hospital Lahore, Pakisan
                   </p>
                 </div>
 
@@ -486,9 +483,7 @@ export default function ShowroomPage() {
                   </h3>
                   <p className="mt-1 font-sans text-xs leading-relaxed text-[#D8C3A5] sm:text-sm">
                     Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
-                    <br />
-                    Commercial distribution & live fabric inspection desk open
-                    for bulk orders.
+                   
                   </p>
                 </div>
               </div>
@@ -739,12 +734,11 @@ export default function ShowroomPage() {
                 </span>
 
                 <h3 className="font-serif text-xl font-bold text-[#2B2C2A] sm:text-2xl">
-                  Factory Wholesale Rate
+                  Quick Rate on WhatsApp
                 </h3>
 
                 <p className="font-sans text-sm leading-relaxed text-[#2B2C2A]/75">
-                  No middleman margin. Enjoy direct factory pricing and receive
-                  your itemized wholesale quote right away.
+                  Share fabric name and quantity on WhatsApp. We’ll send the latest rate and stock details.
                 </p>
               </div>
             </div>
