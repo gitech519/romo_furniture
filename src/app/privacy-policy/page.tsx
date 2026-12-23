@@ -81,8 +81,7 @@ export default function PrivacyPolicyPage() {
                   When we share information
                 </h2>
                 <ul className="list-disc pl-5 space-y-1.5">
-                  <li><strong>WhatsApp/Meta:</strong> only when you choose to message us on WhatsApp.</li>
-                  <li><strong>Service providers:</strong> hosting, email or IT support needed to run the website.</li>
+                  <li><strong>WhatsApp:</strong> only when you choose to message us on WhatsApp.</li>
                   <li><strong>Delivery partners:</strong> only details needed to deliver an order.</li>
                   <li><strong>Legal:</strong> if required by law or valid authority request.</li>
                 </ul>
