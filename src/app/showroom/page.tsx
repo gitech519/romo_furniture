@@ -358,14 +358,14 @@ export default function ShowroomPage() {
                 id="floor-story-heading"
                 className="font-serif text-3xl leading-tight tracking-tight text-[#2B2C2A] sm:text-5xl lg:text-6xl"
               >
-                Designed as a working trade atelier{" "}
+                A Fabric Showroom Built for{" "}
                 <span className="font-normal text-[#484F39] italic">
-                  engineered for B2B procurement.
+                  B2B Buyers.
                 </span>
               </h2>
 
               <p className="pt-1 font-sans text-xs tracking-wide text-[#2B2C2A]/70 sm:text-sm">
-                Fabric supply for furniture makers, interior designers and B2B buyers across Pakistan.
+                Sofa fabric, curtain fabric and upholstery fabric for furniture makers, interior designers and businesses across Pakistan.
               </p>
             </div>
 
@@ -387,31 +387,31 @@ export default function ShowroomPage() {
             <div className="grid grid-cols-1 gap-10 md:grid-cols-3 lg:gap-14">
               <div className="space-y-3">
                 <span className="block font-mono text-[15px] font-bold tracking-wider text-[#484F39] uppercase">
-                  01 · TRADE SPECIFICATION
+                  01 · FABRIC SELECTION
                 </span>
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  Bring your project sizes and room photos. We help you choose the right sofa fabric, curtain fabric or upholstery fabric for your business needs.
+                  Bring your room photos and sizes. We help you pick the right sofa fabric, curtain fabric or upholstery fabric.
                 </p>
               </div>
 
               <div className="space-y-3">
                 <span className="block font-mono text-[15px] font-bold tracking-wider text-[#484F39] uppercase">
-                  02 · LIVE ROLL INSPECTION
+                  02 · SEE FABRICS IN PERSON
                 </span>
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  See all fabrics in person. Explore Velvet, Chenille, Jute, Organza, Sheer, Self Textured Velvet, Suede and more before you order.
+                  Check Velvet, Sheer, Chenille, Jute, Organza, Suede and more in person before you order.
                 </p>
               </div>
 
               <div className="space-y-3">
                 <span className="block font-mono text-[15px] font-bold tracking-wider text-[#484F39] uppercase">
-                  03 · DIRECT B2B PRICING & LOGISTICS
+                  03 · RATES & STOCK
                 </span>
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  Get wholesale rates, swatches and stock details on the spot. We supply all furnishing fabrics all over Pakistan.
+                  Get rates, swatches and stock details on the spot. All furnishing fabrics available with supply all over Pakistan.
                 </p>
               </div>
             </div>
