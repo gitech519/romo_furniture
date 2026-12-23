@@ -3,10 +3,10 @@
 import React, { useState, useEffect, useRef } from "react";
 import { preload } from "react-dom";
 
-const HEADLINE_PART_1 = "Wholesale Sofa Fabric and Curtain Fabric for ";
+const HEADLINE_PART_1 = "Wholesale Sofa, Curtain and Upholstery Fabric for ";
 const HEADLINE_PART_2 = "Every Business Need.";
 
-const SUBTEXT = "Wholesale sofa upholstery fabric, curtain fabric, drapery fabric and cushion fabrics. All fabrics available with B2B supply all over Pakistan.";
+const SUBTEXT = "All furnishing fabrics available for sofa, curtain, cushion and drapery use. Wholesale B2B supply all over Pakistan.";
 
 const COLORS = {
   ivory: "#F2E5CE",
