@@ -9,10 +9,10 @@ import {
 const siteUrl = SITE_URL;
 
 const pageTitle =
-  "Wholesale Curtain Fabric and Drapery in Pakistan by ROMO";
+  "Wholesale Curtain Fabric in Pakistan | ROMO Furnishers";
 
 const pageDescription =
-  "Buy wholesale curtain fabric and drapery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for curtain makers and stores.";
+  "Wholesale curtain fabric and drapery fabric in Pakistan. Velvet, sheer, chenille and more. Lahore and Karachi showrooms, supply all over Pakistan. Get rates.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -38,18 +38,26 @@ const FAQ_JSON_LD = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Which fabric is best for curtains in Pakistan?",
+      name: "Which fabric is best for curtains?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Velvet is a popular curtain fabric for drawing rooms and bedrooms because it hangs beautifully and gives rich color depth. Mosha Velvet at 220 GSM works for curtains, drapery and matching cushions, with 36 shades available for wholesale buyers.",
+        text: "Velvet, sheer and chenille are popular curtain fabrics. The best choice depends on room, look and budget.",
       },
     },
     {
       "@type": "Question",
-      name: "Can I order matching curtain and sofa fabric?",
+      name: "What is curtain fabric price in Pakistan?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Mosha Velvet is suitable for both curtains and sofa upholstery, so you can order matching fabric for sofas, cushions and drapery from the same shade. Contact us on WhatsApp at 0313 5288233.",
+        text: "Curtain fabric price depends on fabric type, GSM, shade and quantity. WhatsApp ROMO Furnishers at 0313 5288233 for the latest rate.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you deliver curtain fabric all over Pakistan?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. ROMO Furnishers has showrooms in Lahore and Karachi and supplies curtain fabric all over Pakistan.",
       },
     },
   ],
