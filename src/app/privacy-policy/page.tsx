@@ -101,35 +101,10 @@ export default function PrivacyPolicyPage() {
 
               <section>
                 <h2 className="font-serif text-xl sm:text-2xl text-[#2B2C2A] mb-2">
-                  Your choices
+                  Third-party links
                 </h2>
                 <p>
-                  You can ask us to access, correct or delete your shared contact details (where we are not required to keep them). Email{" "}
-                  <a
-                    href="mailto:info@romofurnishers.com"
-                    className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-                  >
-                    info@romofurnishers.com
-                  </a>{" "}
-                  or WhatsApp{" "}
-                  <a
-                    href="https://wa.me/923135288233"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-                  >
-                    0313 5288233
-                  </a>
-                  .
-                </p>
-              </section>
-
-              <section>
-                <h2 className="font-serif text-xl sm:text-2xl text-[#2B2C2A] mb-2">
-                  Third-party links & children
-                </h2>
-                <p>
-                  Links to WhatsApp/Facebook/Instagram/TikTok follow their own policies. This website is for business buyers and adults, not children under 13.
+                  Links to WhatsApp, Facebook, Instagram and TikTok follow their own policies.
                 </p>
               </section>
 
