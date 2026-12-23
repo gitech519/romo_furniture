@@ -4,10 +4,10 @@ import { ORG_ID, SITE_URL, breadcrumbList } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
 
-const pageTitle = "ROMO Furnishers Fabric Showroom in Lahore and Karachi";
+const pageTitle = "Fabric Showroom in Lahore and Karachi | ROMO Furnishers";
 
 const pageDescription =
-  "Visit ROMO Furnishers showroom in Lahore and Karachi to inspect wholesale sofa, curtain and velvet fabrics, sample books and bulk stock.";
+  "Visit ROMO Furnishers fabric showrooms in Lahore and Karachi for wholesale sofa, curtain and upholstery fabrics. All fabrics available, supply all over Pakistan.";
 
 export const metadata: Metadata = {
   title: pageTitle,

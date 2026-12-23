@@ -114,20 +114,16 @@ export default function ShowroomPage() {
                 id="showroom-title"
                 className="animate-logo-pulse font-serif text-5xl leading-none font-bold tracking-tight text-[#2B2C2A] uppercase sm:text-7xl lg:text-[100px]"
               >
-                The ROMO Flagship.
+                ROMO Fabric Showrooms.
               </h1>
 
               <span className="block pt-2 font-sans text-xs font-semibold tracking-[0.4em] text-[#484F39] uppercase sm:text-sm">
-                E X P E R I E N C E • H U B S
+                LAHORE • KARACHI
               </span>
             </div>
 
             <p className="mx-auto max-w-2xl pt-2 font-sans text-xs leading-relaxed font-light text-[#2B2C2A]/80 sm:text-base">
-              A fabric is a multi decade decision. Don’t make it from a phone
-              screen. Walk our floor run your hand along a double mosha weave,
-              lift a roll of textured bouclé. Inspect swatches under calibrated
-              daylight. Talk to textile engineers who supply hundreds of
-              showrooms across Pakistan.
+              Visit ROMO Furnishers showrooms in Lahore and Karachi to see wholesale sofa fabric, curtain fabric and upholstery fabric in person. All furnishing fabrics available with supply all over Pakistan.
             </p>
           </div>
         </section>
@@ -369,8 +365,7 @@ export default function ShowroomPage() {
               </h2>
 
               <p className="pt-1 font-sans text-xs tracking-wide text-[#2B2C2A]/70 sm:text-sm">
-                Direct mill supply for furniture makers, interior architects,
-                and contract projects across Pakistan.
+                Wholesale fabric supply for furniture makers, interior designers and B2B buyers across Pakistan.
               </p>
             </div>
 
@@ -396,10 +391,7 @@ export default function ShowroomPage() {
                 </span>
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  Bring your commercial schedules, project yardages, and room
-                  mood boards. We cross-reference rub counts, Martindale
-                  durability, and fire retardant contract requirements tailored
-                  for bulk furniture manufacturing.
+                  Bring your project sizes and room photos. We help you choose the right sofa fabric, curtain fabric or upholstery fabric for your business needs.
                 </p>
               </div>
 
@@ -409,10 +401,7 @@ export default function ShowroomPage() {
                 </span>
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  Every running volume is physically stocked on the floor 101
-                  Mosha Velvet, 201 Double Mosha, Chenille, Jute, Organza, Self Textured Velvet, Suede, Jacquard and Drapery Sheers.
-                  Inspect full 50 meter rolls under 5000K calibrated daylight
-                  to verify continuous dye-lots.
+                  See all fabrics in person. Explore Velvet, Chenille, Jute, Organza, Sheer, Self Textured Velvet, Suede and more before you order.
                 </p>
               </div>
 
@@ -422,10 +411,7 @@ export default function ShowroomPage() {
                 </span>
 
                 <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/80 sm:text-sm">
-                  Direct consultation with senior mill partners. Benefit from
-                  verified wholesale tier pricing, on-the-spot physical
-                  swatches, continuous roll reserves, and immediate freight
-                  dispatch from our central warehouse.
+                  Get wholesale rates, swatches and stock details on the spot. We supply all furnishing fabrics all over Pakistan.
                 </p>
               </div>
             </div>
@@ -698,8 +684,7 @@ export default function ShowroomPage() {
               </h2>
 
               <p className="pt-1 font-sans text-sm text-[#2B2C2A]/75 sm:text-base">
-                Bring photos of your room and sofa size our experts will help
-                you pick the exact matching fabric.
+                Visit our Lahore or Karachi showroom to check fabric shade, feel, and quality before bulk order.
               </p>
             </div>
 
@@ -739,9 +724,12 @@ export default function ShowroomPage() {
                   03 · REAL STOCK
                 </span>
 
+                <h3 className="font-serif text-xl font-bold text-[#2B2C2A] sm:text-2xl">
+                  All Fabrics Available
+                </h3>
+
                 <p className="font-sans text-sm leading-relaxed text-[#2B2C2A]/75">
-                  More than 200,000 meters available in our warehouse. Whatever
-                  quantity you need is ready for fast dispatch.
+                  All furnishing fabrics available in stock for wholesale orders, with supply all over Pakistan.
                 </p>
               </div>
 
@@ -781,8 +769,7 @@ export default function ShowroomPage() {
             </h2>
 
             <p className="mx-auto max-w-xl font-sans text-xs leading-relaxed font-light text-[#2B2C2A]/80 sm:text-base">
-              Out-of-town visits, designer consultations, and private
-              appointments are available on request. Walk-ins always welcome.
+              Visit our Lahore or Karachi showroom, or order from anywhere in Pakistan. Walk-ins welcome.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
