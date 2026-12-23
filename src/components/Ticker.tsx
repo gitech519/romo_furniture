@@ -5,7 +5,7 @@ const TICKER_ITEMS = [
   "Curtains Drapery",
   "Cushion Upholstery",
   "Repeat Stock Availability",
-  "B2B Support",
+  "All Fabrics Available",
   "All Over Pakistan",
   "Premium Fabrics",
   "Sofa Fabrics",

@@ -34,7 +34,7 @@ export default function ColorVibrancy() {
           </h2>
 
           <p className="text-xs sm:text-base leading-relaxed text-[#F5F2EB]/75 max-w-xl mx-auto lg:mx-0 mb-4 lg:mb-6">
-            We supply furnishing fabrics to showrooms, interior designers and businesses across the furnishing industry.
+            We supply all furnishing fabrics to showrooms, interior designers and businesses across the furnishing industry all over Pakistan.
           </p>
 
           <Link

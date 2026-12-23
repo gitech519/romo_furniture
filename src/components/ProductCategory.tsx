@@ -20,7 +20,7 @@ export default function RoomInspirations() {
           </h2>
 
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-           Explore premium sofa upholstery, curtain and cushion fabrics for your business needs.
+           Explore premium sofa upholstery, curtain and cushion fabrics for your business needs. All fabrics available with wholesale supply all over Pakistan.
           </p>
         </div>
 

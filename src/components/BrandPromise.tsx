@@ -55,7 +55,7 @@ export default function BrandPromise() {
             </h2>
 
             <p className="text-xs sm:text-[13px] font-medium text-[#2B2C2A]/85 leading-relaxed pt-0.5">
-             Reliable furnishing fabric supply with repeat stock and a nationwide network of warehouses.
+             All furnishing fabrics available with repeat stock and reliable wholesale supply all over Pakistan.
             </p>
           </div>
 
@@ -80,7 +80,7 @@ export default function BrandPromise() {
             {/* Point 3 */}
             <div className="pt-2.5 border-t border-[#C7B89A]/30 space-y-0.5">
               <h3 className="font-serif text-base sm:text-lg text-[#2B2C2A] font-semibold">
-                3. Nationwide Warehouse Network
+                3. All Fabrics Available
               </h3>
              
             </div>
@@ -88,7 +88,7 @@ export default function BrandPromise() {
             {/* Point 4 */}
             <div className="pt-2.5 border-t border-[#C7B89A]/30 space-y-0.5">
               <h3 className="font-serif text-base sm:text-lg text-[#2B2C2A] font-semibold">
-                4. Nationwide B2B Supply
+                4. B2B Supply All Over Pakistan
               </h3>
               
             </div>

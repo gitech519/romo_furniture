@@ -56,7 +56,7 @@ export default function CushionArchive() {
 
           {/* 1-Line AEO & SEO Punchy Subtext */}
           <p className="text-xs sm:text-sm font-medium text-[#2B2C2A]/85 leading-snug max-w-sm">
-            Direct mill source for continuous dye-lot plain velvet cushions and bulk rolls.
+            Wholesale plain velvet cushion fabrics available in bulk for B2B orders all over Pakistan.
           </p>
 
           {/* BUTTON AT THE END (Sab se aakhir me) */}

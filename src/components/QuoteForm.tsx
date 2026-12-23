@@ -38,7 +38,7 @@ export default function QuoteForm() {
           Tell us what you need. <em className="text-terracotta">We will send samples.</em>
         </h2>
         <p className="mt-6 max-w-md text-sm leading-relaxed text-charcoal/80">
-          Share your fabric type and quantity. Our team replies with swatches and a bulk price.
+          Share your fabric type and quantity. Our team replies with swatches and a wholesale price. We supply all fabrics all over Pakistan.
         </p>
       </Reveal>
 
