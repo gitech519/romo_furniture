@@ -1,0 +1,18 @@
+{
+  "captures": [
+    {
+      "url": "https://furniturehub.pk/",
+      "output": "C:\\romo-furnishers\\romofurnishers.com-audit\\competitors\\furniturehub.pk\\screenshots\\furniturehub_pk_mobile.png",
+      "viewport": "mobile",
+      "success": true,
+      "sandbox": true,
+      "error": null,
+      "full_page": false,
+      "scroll_through": null,
+      "scroll_timed_out": false,
+      "settle": null,
+      "hide_overlays": false,
+      "overlays_hidden": null
+    }
+  ]
+}

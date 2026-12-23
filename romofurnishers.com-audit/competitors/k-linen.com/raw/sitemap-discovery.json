@@ -1,0 +1,72 @@
+{
+  "target": "https://www.k-linen.com",
+  "robots_url": "https://www.k-linen.com/robots.txt",
+  "declared": [
+    {
+      "url": "https://k-linen.com/sitemap.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://k-linen.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null,
+      "cross_host": true
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://k-linen.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null,
+      "cross_host": true
+    },
+    {
+      "url": "https://k-linen.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://www.k-linen.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://www.k-linen.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://www.k-linen.com/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": [],
+  "error": null
+}

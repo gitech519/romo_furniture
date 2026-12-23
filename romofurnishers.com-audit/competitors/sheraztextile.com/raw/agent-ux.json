@@ -1,0 +1,29 @@
+{
+  "url": "https://sheraztextile.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 2,
+    "real_anchors": 28,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 18,
+    "inputs_without_aria": 0,
+    "inputs_without_label": 0
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 436,
+    "interactive_nodes": 14,
+    "role_button": 0,
+    "role_link": 14,
+    "role_generic": 138,
+    "unnamed_interactive": 1
+  },
+  "score": 97,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "1 interactive node(s) without accessible name (-3)"
+  ]
+}

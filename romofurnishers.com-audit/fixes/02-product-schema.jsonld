@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://www.romofurnishers.com/products/sofa/mosha-velvet#product",
+  "name": "Mosha Velvet",
+  "description": "Mosha Velvet (CAT No. 105) is a 220 GSM velvet fabric in 36 shades for sofa upholstery, cushions, headboards, curtains and drapery, supplied wholesale by ROMO Furnishers across Pakistan.",
+  "image": [
+    "https://www.romofurnishers.com/products/Sofa%20product.webp",
+    "https://www.romofurnishers.com/products/curtain%20product.webp"
+  ],
+  "category": "Sofa upholstery and curtain fabric",
+  "material": "Velvet",
+  "brand": {
+    "@type": "Brand",
+    "name": "ROMO Furnishers"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "@id": "https://www.romofurnishers.com/#organization",
+    "name": "ROMO Furnishers",
+    "url": "https://www.romofurnishers.com/"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Catalog number",
+      "value": "CAT No. 105"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Weight",
+      "value": "220 GSM"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shades",
+      "value": "36"
+    }
+  ],
+  "url": "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+}

@@ -1,0 +1,8 @@
+site,pages_crawled,crawl_complete,missing_titles,missing_descriptions,duplicate_titles,duplicate_descriptions,duplicate_h1s,words_avg,words_median,thin_pages,title_avg,desc_avg,multi_h1,pages_with_jsonld,jsonld_types,missing_alt,agentic_p0_pass,agentic_p1_pass,agentic_p1_info,ux_score,content_quality,meta_template_risk,lighthouse_fraction,hsts,csp_issues
+romofurnishers.com,11,True,0,0,0,0,0,456.5,389,2,55.1,146.7,0,11,Organization|WebSite|BreadcrumbList|FAQPage|CollectionPage|Product|WebPage|AboutPage|ContactPage,0,4,3,2,96,94,low,3/3,True,3
+sheikhjee.com,25,False,0,3,0,0,1,1168.9,624.5,3,81.1,220.5,18,13,CollectionPage,6,2,3,2,71,93,low,3/4,True,3
+k-linen.com,40,False,0,3,0,0,0,692.1,708.5,0,47.1,120.2,0,39,Organization|BreadcrumbList|CollectionPage|VideoObject|WebSite,1,2,3,2,86,94,low,3/4,True,3
+hbfabrics.pk,35,True,0,9,3,3,0,956.4,854,0,55.5,102.7,5,35,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|SearchAction|WebSite|ReadAction|WebPage|CollectionPage|Article|Person|Product|UnitPriceSpecification|AggregateOffer|Offer,78,,,3,76,96,low,0/7,False,3
+furniturehub.pk,40,False,0,37,0,0,0,1081.9,1122.0,6,36.8,0.0,12,0,,0,2,2,3,88,86,low,1/2,False,1
+sheraztextile.com,15,True,0,15,1,0,0,248.6,253,12,31.7,0.0,0,0,,52,,,3,97,92,low,0/7,False,3
+ktckhantradingco.com,14,True,0,0,2,1,0,169.6,123.0,12,35.1,135.8,0,0,,0,2,2,3,100,90,low,2/2,True,0

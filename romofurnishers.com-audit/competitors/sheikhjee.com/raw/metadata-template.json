@@ -1,0 +1,290 @@
+{
+  "pages": [
+    {
+      "url": "https://sheikhjee.com/",
+      "title": "Home Decor and Curtain Shop In Lahore \u2013 Sheikh Jee Home Furnishings",
+      "description": "Sheikh Jee is offering furnishing fabrics, home decor accessories including curtain fabric, sofa fabric, wall hangings, table lamps & much more at best prices.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://sheikhjee.com/pages/about-us",
+      "title": "About Us \u2013 Sheikh Jee Home Furnishings",
+      "description": "Sheikh Jee Home Furnishings has been in the business of making your house a home for close to 5 decades. From our humble beginnings, we have grown to become a leading retailer of premium curtains and decorative accessories. Our experience and hard work has enabled us to penetrate into different markets of Lahore and no",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://sheikhjee.com/pages/contact-us",
+      "title": "Contact Sheikh Jee Home Furnishings Lahore Pakistan",
+      "description": "Telephone\u00a0+92-333-4670888Fax+92-42-36680001 Opening Times11:00 AM till 9:00 PM",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://sheikhjee.com/pages/made-to-measure",
+      "title": "Made to Measure Curtains in Pakistan - Designer Curtains - Sheikh Jee \u2013 Sheikh Jee Home Furnishings",
+      "description": "Our made to measure and customised window curtains are created to your exact requirements and are available in a choice of heading style, eyelets, tab tops, pencil pleat, double pinch pleat, goblet pleat, rod pocket or roman blinds. Order online matching tiebacks, tassels and cushions to enhance your entire room.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/account",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/cart",
+      "title": "Your Shopping Cart \u2013 Sheikh Jee Home Furnishings",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/accessories",
+      "title": "Accessories \u2013 Sheikh Jee Home Furnishings",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/candle-stand",
+      "title": "Buy Candle Stands & Candle Holders Online in Pakistan - Sheikh Jee \u2013 Sheikh Jee Home Furnishings",
+      "description": "Create a peaceful ambiance with our antique and modern design candle holders, here we offer a wide range of candle stands in both classical and retro style made of Antique metals, glass, porcelain and ceramic material. Lahore - Pakistan - Karachi - Islamabad - Peshawar - Quetta - Multan",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/comforters-throws",
+      "title": "Cotton Blankets - Comforters - Throws - Lahore Karachi Islamabad Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "Modern and timeless, our line of comforter, throws and blankets has something for everyone. We make the most comfortable 100% cotton blankets you\u2019ll ever own and they\u2019re perfect for giving a finishing touch to your indoor and outdoor spaces. Buy Online and get it delivered in Lahore - Karachi - Islamabad - Peshawar - Quetta - Multan - Faisalabad - Sialkot - Pakistan",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/curtain-accessories",
+      "title": "Luxury Curtain Accessories - Curtain Hardware - Sheikh Jee - Lahore \u2013 Sheikh Jee Home Furnishings",
+      "description": "Sheikh Jee offer Luxury Curtain Accessories for your Home Decor needs like Double Curtain Rod, Brackets, Curtain Hooks, Pipe, Tassels, Poles, Clips & Holders. Lahore - Karachi - Islamabad - Peshawar - Quetta - Multan - Faisalabad - Sialkot - Rawalpindi - Gujranwala - Pakistan",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/curtain-sofa-blind-fabrics",
+      "title": "Drapes & Draperies - Sofa & Upholstery - Roman Blind Fabrics - Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "With a vast range of curtains cloth, roman blind cloth and sofa cloth, our latest designer furnishing fabric collections contain all cheap, economical, top quality, premium, high-end prices and are suitable for any room of your house or office. Order for secure international deliveries from Pakistan. DHL or Post Office",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/curtain-tassels-tiebacks",
+      "title": "Curtain Tassels & Tiebacks in Lahore Karachi Islamabad Multan Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "Buy Curtain Tassels & Tiebacks online in Lahore and all across Pakistan. We make custom Tassels as per your colour scheme and requirements. Message us in case if you wanna get them customised and made to order.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/cushion",
+      "title": "Decorative - Embroidered - Digital - Cushion Covers - Lahore - Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "Our new Collection\u2019 22 of decorative cushions can instantly transform and refresh your home decor. We have a wide range of decorative, embroidered and digitally printed cushions. Lahore - Karachi - Islamabad - Peshawar - Quetta - Multan - Faisalabad - Sialkot - Pakistan",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/cushions",
+      "title": "Embroidered Cushions Online | Buy Decorative Cushions \u2013 Sheikh Jee Home Furnishings",
+      "description": "Buy Decorative and Embroidered Cushion Covers in different colours & designs for your Drawing Rooms, TV Lounge, Master Bed, Study Room, Guest Bed and Living Room. Best as a gift for a birthday or any other event. We deliver in Lahore - Karachi - Islamabad - Peshawar - Quetta - Multan - Faisalabad - Sialkot - Pakistan",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/decor",
+      "title": "Sheikh Jee Home Decor Items | Buy Decoration Pieces Online | Lahore \u2013 Sheikh Jee Home Furnishings",
+      "description": "Refresh your space today with our latest collection of online home accessories in Pakistan. Browse everything from cushions and lamps to planters, clocks, wall hangings, flower arrangements, glass, and ceramic vases, brass finish decor, and candle stands at affordable prices delivered across Pakistan",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/deduced-prices",
+      "title": "Reduced Prices \u2013 Sheikh Jee Home Furnishings",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/fabric-for-net-sheer-day-curtains",
+      "title": "Sheer Curtain Fabrics - Net Curtains - Organza for Curtain in Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "Sheer curtain is an excellent option for a living room where the desire is to feel minimalistic, airy, and relaxed. Our sheer curtain fabrics allow light to diffuse in whilst providing enough seclusion throughout the day. Improve the look of your living area by selecting a light-weight fabric to filter daylight and blur activity from the outside world.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/flower-arrangements",
+      "title": "Artificial Flower Arrangements and Flower Sticks - Lahore - Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "Discover & Buy Flower Arrangements according to your needs from Sheikh Jee Home Furnishings Flower Arrangements collections at best prices. Artificial Flowers and Flower Sticks are also available. Explore online or visit our Lahore showrooms!",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'Sheikh Jee Home Furnishings' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'Sheikh Jee Home Furnishings' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-fabrics",
+      "title": "Shop Best Curtains & Sofa Fabrics Online Store in Lahore, Pakistan \u2013 Sheikh Jee Home Furnishings",
+      "description": "Sheikh Jee offers a diverse range of Furnishing Fabrics including Luxury Curtain Fabrics & Roman Blinds. Also explore our Modern & Silk Velvet Curtains.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-item-sale/products/2118",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-item-sale/products/2118?variant=43708213002410",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-item-sale/products/2118?variant=43708213133482",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-item-sale/products/2511",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-item-sale/products/2511?variant=43708202025130",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.sheikhjee.com/collections/furnishing-item-sale/products/2511?variant=43708202057898",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    }
+  ],
+  "pages_checked": 25,
+  "templated_count": 0,
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "site_flags": [],
+  "site_risk": "low",
+  "method": "heuristic"
+}

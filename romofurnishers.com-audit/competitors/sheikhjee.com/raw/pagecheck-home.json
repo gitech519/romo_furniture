@@ -1,0 +1,163 @@
+{
+  "url": "https://www.sheikhjee.com/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Home Decor and Curtain Shop In Lahore \u2013 Sheikh Jee Home Furnishings",
+    "title_length": 67,
+    "title_count": 1,
+    "meta_description": "Sheikh Jee is offering furnishing fabrics, home decor accessories including curtain fabric, sofa fabric, wall hangings, table lamps & much more at best prices.",
+    "meta_description_length": 159,
+    "h1": [
+      "Request a Sample",
+      "Consult a sales representative",
+      "Sheikh Jee Home Furnishings"
+    ],
+    "h1_count": 3,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 2,
+    "canonical": "https://www.sheikhjee.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": null,
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 18,
+      "content_total": 16,
+      "control_total": 2,
+      "decorative_total": 0,
+      "missing_alt": 5,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 11,
+      "missing_dimensions": 8,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 107,
+      "without_text": 4,
+      "generic_anchor": 2,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 26,
+      "query_params": []
+    },
+    "html_bytes": 282176,
+    "dom": {
+      "nodes": 1124,
+      "max_depth": 19,
+      "max_children": 89,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:site_name": "Sheikh Jee Home Furnishings",
+      "og:url": "https://www.sheikhjee.com/",
+      "og:title": "Home Decor and Curtain Shop In Lahore \u2013 Sheikh Jee Home Furnishings",
+      "og:type": "website",
+      "og:description": "Sheikh Jee is offering furnishing fabrics, home decor accessories including curtain fabric, sofa fabric, wall hangings, table lamps & much more at best prices."
+    },
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 1020,
+    "words_measured": true,
+    "title_relevance": 0.75,
+    "description_relevance": 0.63,
+    "requested_url": "https://sheikhjee.com/",
+    "redirects": 1
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "67 characters: Home Decor and Curtain Shop In Lahore \u2013 Sheikh Jee Home Furnishings"
+    },
+    {
+      "id": "images-missing-alt",
+      "severity": "Medium",
+      "message": "Some content images have no alt attribute. Screen readers and image search rely on alt text. An empty alt is correct for decorative images.",
+      "evidence": "5 of 16 content images: //www.sheikhjee.com/cdn/shop/files/label_2_18babe07-30f5-..., //www.sheikhjee.com/cdn/shop/files/JC_USP_HERE_TO_HELP_ae..., //www.sheikhjee.com/cdn/shop/files/JC_USP_FREE_DE...",
+      "count": 5
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "8 of 18 images: //www.sheikhjee.com/cdn/shop/files/logosheikh2_1_5ceda52b..., //www.sheikhjee.com/cdn/shop/files/logosheikh2_1_5ceda52b..., //www.sheikhjee.com/cdn/shop/files/label_2_18babe07-30f5-...",
+      "count": 8
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on //www.sheikhjee.com/cdn/shop/files/Desktop.jpg?v=1768471664&width=2400"
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "4 link(s): https://www.facebook.com/SheikhJeeHomeFurnishings, https://instagram.com/sheikhjeehomefurnishings, /collections/deduced-prices, (empty href)",
+      "count": 4
+    },
+    {
+      "id": "multiple-h1",
+      "severity": "Low",
+      "message": "The page has more than one H1. Google says there is no ideal number of headings, so this does not affect Search on its own. Check that the most prominent heading names the page.",
+      "evidence": "3 H1 headings: Request a Sample, Consult a sales representative, Sheikh Jee Home Furnishings",
+      "count": 3
+    },
+    {
+      "id": "generic-anchor-text",
+      "severity": "Low",
+      "message": "Some links in the content use generic text such as \"click here\", which says nothing about where they lead.",
+      "evidence": "2 link(s): \"Click Here\" to https://www.sheikhjee.com/collections/cur..., \"Click Here\" to https://www.sheikhjee.com/collections/fab...",
+      "count": 2
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 89 direct children"
+    },
+    {
+      "id": "missing-og-image",
+      "severity": "Low",
+      "message": "The page has no og:image, so shared links show no preview image.",
+      "evidence": "og:title is present, og:image is not"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 5,
+    "Low": 4,
+    "total": 9,
+    "checks_run": 49
+  }
+}

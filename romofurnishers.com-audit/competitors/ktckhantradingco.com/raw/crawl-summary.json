@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "start_url": "https://ktckhantradingco.com/",
+    "canonical_host": "ktckhantradingco.com",
+    "pages_crawled": 14,
+    "max_pages": 40,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 7,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 14
+    },
+    "duplicate_titles": [
+      {
+        "title": "KTC Khan Trading Co \u00b7 Storefront",
+        "urls": [
+          "https://ktckhantradingco.com/",
+          "https://ktckhantradingco.com/account",
+          "https://ktckhantradingco.com/custom",
+          "https://ktckhantradingco.com/fabric-calculator"
+        ]
+      },
+      {
+        "title": "The collection \u00b7 KTC Khan Trading Co",
+        "urls": [
+          "https://ktckhantradingco.com/shop",
+          "https://ktckhantradingco.com/shop?category=accessories",
+          "https://ktckhantradingco.com/shop?category=cushion-covers",
+          "https://ktckhantradingco.com/shop?category=foam",
+          "https://ktckhantradingco.com/shop?category=samples",
+          "https://ktckhantradingco.com/shop?category=sofa-covers",
+          "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+        ]
+      }
+    ],
+    "duplicate_descriptions": [
+      {
+        "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+        "urls": [
+          "https://ktckhantradingco.com/",
+          "https://ktckhantradingco.com/account",
+          "https://ktckhantradingco.com/custom",
+          "https://ktckhantradingco.com/fabric-calculator",
+          "https://ktckhantradingco.com/measurement-guide",
+          "https://ktckhantradingco.com/shop",
+          "https://ktckhantradingco.com/shop?category=accessories",
+          "https://ktckhantradingco.com/shop?category=cushion-covers",
+          "https://ktckhantradingco.com/shop?category=foam",
+          "https://ktckhantradingco.com/shop?category=samples",
+          "https://ktckhantradingco.com/shop?category=sofa-covers",
+          "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+        ]
+      }
+    ],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://ktckhantradingco.com/account",
+      "https://ktckhantradingco.com/custom",
+      "https://ktckhantradingco.com/fabric-calculator",
+      "https://ktckhantradingco.com/measurement-guide",
+      "https://ktckhantradingco.com/reach-us",
+      "https://ktckhantradingco.com/shop",
+      "https://ktckhantradingco.com/shop?category=accessories",
+      "https://ktckhantradingco.com/shop?category=cushion-covers",
+      "https://ktckhantradingco.com/shop?category=foam",
+      "https://ktckhantradingco.com/shop?category=samples",
+      "https://ktckhantradingco.com/shop?category=sofa-covers",
+      "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://ktckhantradingco.com/",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/about-us",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/account",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/custom",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/fabric-calculator",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/measurement-guide",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/reach-us",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/shop",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/shop?category=accessories",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "inlinks": 13
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://ktckhantradingco.com/",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/about-us",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/account",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/custom",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/fabric-calculator",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/measurement-guide",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/reach-us",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/shop",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/shop?category=accessories",
+        "inlinks": 13
+      },
+      {
+        "url": "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "inlinks": 13
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://ktckhantradingco.com/",
+      "final_url": "https://ktckhantradingco.com/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "title_len": 32,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Great spaces start with great materials."
+      ],
+      "h1_count": 1,
+      "word_count": 369,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 10,
+      "images_content_total": 10,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/about-us",
+      "final_url": "https://ktckhantradingco.com/about-us",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About us \u00b7 Since 1995 \u00b7 KTC Khan Trading Co",
+      "title_len": 43,
+      "meta_description": "KHAN TRADING CO. has been dedicated to quality furnishing fabrics and textile trading since 1995, serving furniture manufacturers, wholesalers, retailers, interior designers and commercial businesses.",
+      "desc_len": 200,
+      "h1": [
+        "KHAN TRADING CO."
+      ],
+      "h1_count": 1,
+      "word_count": 387,
+      "canonical": "https://ktckhantradingco.com/about-us",
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_content_total": 3,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/account",
+      "final_url": "https://ktckhantradingco.com/account",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "title_len": 32,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 33,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/custom",
+      "final_url": "https://ktckhantradingco.com/custom",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "title_len": 32,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "A perfect fit starts with you."
+      ],
+      "h1_count": 1,
+      "word_count": 213,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_content_total": 3,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/fabric-calculator",
+      "final_url": "https://ktckhantradingco.com/fabric-calculator",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "title_len": 32,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "A little help with the metres."
+      ],
+      "h1_count": 1,
+      "word_count": 84,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 3,
+      "images_content_total": 3,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/measurement-guide",
+      "final_url": "https://ktckhantradingco.com/measurement-guide",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Measure your sofa \u00b7 KTC Khan Trading Co",
+      "title_len": 39,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Measure once. Check twice. Make yourself comfortable."
+      ],
+      "h1_count": 1,
+      "word_count": 213,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/reach-us",
+      "final_url": "https://ktckhantradingco.com/reach-us",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Reach us \u00b7 KTC Khan Trading Co",
+      "title_len": 30,
+      "meta_description": "Contact KTC Khan Trading Co for upholstery fabrics, sofa covers and cushioning materials. Visit Office #26, 3rd Floor, Madina Tower, Muslim Town, Lahore.",
+      "desc_len": 153,
+      "h1": [
+        "Let\u2019s talk materials."
+      ],
+      "h1_count": 1,
+      "word_count": 216,
+      "canonical": "https://ktckhantradingco.com/reach-us",
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop",
+      "final_url": "https://ktckhantradingco.com/shop",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Shop our collection."
+      ],
+      "h1_count": 1,
+      "word_count": 124,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=accessories",
+      "final_url": "https://ktckhantradingco.com/shop?category=accessories",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Accessories"
+      ],
+      "h1_count": 1,
+      "word_count": 121,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=cushion-covers",
+      "final_url": "https://ktckhantradingco.com/shop?category=cushion-covers",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Cushion covers"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=foam",
+      "final_url": "https://ktckhantradingco.com/shop?category=foam",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Foam & cushioning"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=samples",
+      "final_url": "https://ktckhantradingco.com/shop?category=samples",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Fabric samples"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=sofa-covers",
+      "final_url": "https://ktckhantradingco.com/shop?category=sofa-covers",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Sofa covers"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=upholstery-fabric",
+      "final_url": "https://ktckhantradingco.com/shop?category=upholstery-fabric",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "title_len": 36,
+      "meta_description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "desc_len": 129,
+      "h1": [
+        "Upholstery fabric"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": null,
+      "inlinks": 13,
+      "outlinks": 13,
+      "images_total": 2,
+      "images_content_total": 2,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    }
+  ]
+}

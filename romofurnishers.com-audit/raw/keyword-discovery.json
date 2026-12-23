@@ -1,0 +1,1211 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC or DataForSEO for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "romo furnishers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 9,
+      "relevance_score": 92.62,
+      "cluster": "romo",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/contact",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/privacy-policy",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "keyword": "mosha velvet",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 6,
+      "relevance_score": 73.75,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "fabric in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 37.52,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "wholesale sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 4,
+      "relevance_score": 34.0,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "keyword": "curtain fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 3,
+      "relevance_score": 32.38,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "wholesale fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 4,
+      "relevance_score": 31.0,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "pakistan by romo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "romo",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "sofa upholstery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 21.88,
+      "cluster": "sofa",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "sofa upholstery fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 16.39,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "lahore and karachi",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 15.09,
+      "cluster": "lahore",
+      "urls": [
+        "https://www.romofurnishers.com/contact",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "keyword": "upholstery fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 14.25,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "fabric wholesale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 13.5,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "wholesale sofa fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 12.07,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "220 gsm",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "gsm",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "36 shades",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "shades",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "sofa fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 10.5,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "fabric and drapery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "mosha velvet cat",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "velvet cat 105",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "furnishers wholesale fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "romo furnishers wholesale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "mosha velvet curtain",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "mosha velvet sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "velvet sofa upholstery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "wholesale curtain fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains"
+      ]
+    },
+    {
+      "keyword": "digital catalog",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 9.75,
+      "cluster": "digital",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "privacy policy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "privacy",
+      "urls": [
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "curtain and velvet",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "keyword": "gsm in 36",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "gsm",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "cat 105",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "cat",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "digital fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "velvet cat",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "furnishers wholesale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "contact romo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "romo",
+      "urls": [
+        "https://www.romofurnishers.com/contact"
+      ]
+    },
+    {
+      "keyword": "fabric catalog",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "velvet curtain",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "velvet sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "velvet",
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "wholesale curtain",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains"
+      ]
+    },
+    {
+      "keyword": "drapery fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 8.25,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "wholesale fabric digital",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog"
+      ]
+    },
+    {
+      "keyword": "across pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "pakistan",
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "furnishing businesses",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "furnishing",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "keyword": "ready stock",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "stock",
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "keyword": "fabric digital",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog"
+      ]
+    },
+    {
+      "keyword": "105 digital fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "cat 105 digital",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "digital",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "contact romo furnishers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "romo",
+      "urls": [
+        "https://www.romofurnishers.com/contact"
+      ]
+    },
+    {
+      "keyword": "digital fabric catalog",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "fabric",
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog/105"
+      ]
+    },
+    {
+      "keyword": "furnishers for wholesale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "wholesale",
+      "urls": [
+        "https://www.romofurnishers.com/contact"
+      ]
+    },
+    {
+      "keyword": "showroom in lahore",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "lahore",
+      "urls": [
+        "https://www.romofurnishers.com/showroom"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does romo furnishers work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/contact",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/privacy-policy",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "question": "What is romo furnishers?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/contact",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/privacy-policy",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "question": "How does mosha velvet work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "question": "What is mosha velvet?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "question": "How does fabric in pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "question": "What is fabric in pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "question": "How does pakistan by romo work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "question": "How does wholesale fabric work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "question": "How does wholesale sofa work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "question": "What is pakistan by romo?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa"
+      ]
+    },
+    {
+      "question": "What is wholesale fabric?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/privacy-policy"
+      ]
+    },
+    {
+      "question": "What is wholesale sofa?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/showroom"
+      ]
+    },
+    {
+      "question": "How does curtain fabric work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "question": "How does sofa upholstery work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    },
+    {
+      "question": "What is curtain fabric?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ]
+    },
+    {
+      "question": "What is sofa upholstery?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "fabric in pakistan",
+      "page_count": 5,
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "romo furnishers",
+      "page_count": 5,
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/contact",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/privacy-policy",
+        "https://www.romofurnishers.com/showroom"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "pakistan by romo",
+      "page_count": 4,
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "wholesale fabric",
+      "page_count": 4,
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/digital-catalog",
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/privacy-policy"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "curtain fabric",
+      "page_count": 3,
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/curtains",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "mosha velvet",
+      "page_count": 3,
+      "urls": [
+        "https://www.romofurnishers.com/digital-catalog/105",
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "fabric wholesale",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "furnishers wholesale",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/privacy-policy"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "furnishers wholesale fabric",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/privacy-policy"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "romo furnishers wholesale",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/about",
+        "https://www.romofurnishers.com/privacy-policy"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "sofa fabric",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/sofa"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sofa upholstery",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sofa upholstery fabric",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "upholstery fabric",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/products/sofa",
+        "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wholesale sofa",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/sofa"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wholesale sofa fabric",
+      "page_count": 2,
+      "urls": [
+        "https://www.romofurnishers.com/",
+        "https://www.romofurnishers.com/products/sofa"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

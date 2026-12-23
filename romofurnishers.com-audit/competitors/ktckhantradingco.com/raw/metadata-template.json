@@ -1,0 +1,151 @@
+{
+  "pages": [
+    {
+      "url": "https://ktckhantradingco.com/",
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/about-us",
+      "title": "About us \u00b7 Since 1995 \u00b7 KTC Khan Trading Co",
+      "description": "KHAN TRADING CO. has been dedicated to quality furnishing fabrics and textile trading since 1995, serving furniture manufacturers, wholesalers, retailers, interior designers and commercial businesses.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/account",
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/custom",
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/fabric-calculator",
+      "title": "KTC Khan Trading Co \u00b7 Storefront",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/measurement-guide",
+      "title": "Measure your sofa \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/reach-us",
+      "title": "Reach us \u00b7 KTC Khan Trading Co",
+      "description": "Contact KTC Khan Trading Co for upholstery fabrics, sofa covers and cushioning materials. Visit Office #26, 3rd Floor, Madina Tower, Muslim Town, Lahore.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=accessories",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=cushion-covers",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=foam",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=samples",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=sofa-covers",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://ktckhantradingco.com/shop?category=upholstery-fabric",
+      "title": "The collection \u00b7 KTC Khan Trading Co",
+      "description": "Upholstery fabrics, sofa covers and cushioning materials from KTC Khan Trading Co. Browse the catalog or request a project quote.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    }
+  ],
+  "pages_checked": 14,
+  "templated_count": 0,
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "site_flags": [],
+  "site_risk": "low",
+  "method": "heuristic"
+}

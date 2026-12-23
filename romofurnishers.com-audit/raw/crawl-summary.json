@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "start_url": "https://www.romofurnishers.com/",
+    "canonical_host": "www.romofurnishers.com",
+    "pages_crawled": 11,
+    "max_pages": 100,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 10,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 11
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+      "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://www.romofurnishers.com/",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/about",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/contact",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/digital-catalog",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/privacy-policy",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/showroom",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+        "inlinks": 4
+      },
+      {
+        "url": "https://www.romofurnishers.com/products/sofa",
+        "inlinks": 3
+      },
+      {
+        "url": "https://www.romofurnishers.com/digital-catalog/105",
+        "inlinks": 2
+      },
+      {
+        "url": "https://www.romofurnishers.com/products/curtains",
+        "inlinks": 2
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+        "inlinks": 1
+      },
+      {
+        "url": "https://www.romofurnishers.com/digital-catalog/105",
+        "inlinks": 2
+      },
+      {
+        "url": "https://www.romofurnishers.com/products/curtains",
+        "inlinks": 2
+      },
+      {
+        "url": "https://www.romofurnishers.com/products/sofa",
+        "inlinks": 3
+      },
+      {
+        "url": "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+        "inlinks": 4
+      },
+      {
+        "url": "https://www.romofurnishers.com/",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/about",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/contact",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/digital-catalog",
+        "inlinks": 10
+      },
+      {
+        "url": "https://www.romofurnishers.com/privacy-policy",
+        "inlinks": 10
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://www.romofurnishers.com/",
+      "final_url": "https://www.romofurnishers.com/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "Wholesale Sofa and Curtain Fabric in Pakistan by ROMO",
+      "title_len": 53,
+      "meta_description": "Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi.",
+      "desc_len": 166,
+      "h1": [
+        "Wholesale Sofa Fabric and Curtain Fabric for Every Business Need."
+      ],
+      "h1_count": 1,
+      "word_count": 680,
+      "canonical": "https://www.romofurnishers.com",
+      "inlinks": 10,
+      "outlinks": 7,
+      "images_total": 43,
+      "images_content_total": 18,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/about",
+      "final_url": "https://www.romofurnishers.com/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About ROMO Furnishers Wholesale Fabric Supplier in Pakistan",
+      "title_len": 59,
+      "meta_description": "Know ROMO Furnishers, a wholesale supplier of sofa, curtain and velvet furnishing fabrics for furniture stores and fabric dealers across Pakistan.",
+      "desc_len": 146,
+      "h1": [
+        "The Fabric BehindBeautiful Interiors."
+      ],
+      "h1_count": 1,
+      "word_count": 317,
+      "canonical": "https://www.romofurnishers.com/about",
+      "inlinks": 10,
+      "outlinks": 6,
+      "images_total": 14,
+      "images_content_total": 13,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "AboutPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/contact",
+      "final_url": "https://www.romofurnishers.com/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact ROMO Furnishers for Wholesale Fabrics in Pakistan",
+      "title_len": 57,
+      "meta_description": "Contact ROMO Furnishers for wholesale furnishing fabric inquiries, mill pricing and bulk orders. Get in touch with our team in Lahore and Karachi.",
+      "desc_len": 146,
+      "h1": [
+        "Contact ROMO"
+      ],
+      "h1_count": 1,
+      "word_count": 512,
+      "canonical": "https://www.romofurnishers.com/contact",
+      "inlinks": 10,
+      "outlinks": 7,
+      "images_total": 1,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "ContactPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/digital-catalog",
+      "final_url": "https://www.romofurnishers.com/digital-catalog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Wholesale Fabric Digital Catalogs by ROMO Furnishers",
+      "title_len": 52,
+      "meta_description": "Browse ROMO Furnishers digital fabric catalogs for wholesale sofa, curtain and velvet fabrics, with shades for furnishing businesses across Pakistan.",
+      "desc_len": 149,
+      "h1": [
+        "Wholesale Fabric Digital Catalog"
+      ],
+      "h1_count": 1,
+      "word_count": 458,
+      "canonical": "https://www.romofurnishers.com/digital-catalog",
+      "inlinks": 10,
+      "outlinks": 7,
+      "images_total": 7,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/digital-catalog/105",
+      "final_url": "https://www.romofurnishers.com/digital-catalog/105",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Mosha Velvet CAT 105 Digital Fabric Catalog by ROMO",
+      "title_len": 51,
+      "meta_description": "Browse the Mosha Velvet CAT 105 digital fabric catalog. 220 GSM fabric in 36 shades for sofa upholstery and drapery, wholesale across Pakistan.",
+      "desc_len": 143,
+      "h1": [
+        "Mosha Velvet Wholesale Fabric Catalog CAT No. 105"
+      ],
+      "h1_count": 1,
+      "word_count": 375,
+      "canonical": "https://www.romofurnishers.com/digital-catalog/105",
+      "inlinks": 2,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "Product",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/privacy-policy",
+      "final_url": "https://www.romofurnishers.com/privacy-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy Policy for ROMO Furnishers Wholesale Fabric Website",
+      "title_len": 59,
+      "meta_description": "Read how ROMO Furnishers handles the contact details you share on our wholesale fabric website, including WhatsApp inquiries and your choices.",
+      "desc_len": 142,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h1_count": 1,
+      "word_count": 906,
+      "canonical": "https://www.romofurnishers.com/privacy-policy",
+      "inlinks": 10,
+      "outlinks": 5,
+      "images_total": 1,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/products/curtains",
+      "final_url": "https://www.romofurnishers.com/products/curtains",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Wholesale Curtain Fabric and Drapery in Pakistan by ROMO",
+      "title_len": 56,
+      "meta_description": "Buy wholesale curtain fabric and drapery fabric from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock for curtain makers and stores.",
+      "desc_len": 151,
+      "h1": [
+        "Wholesale Curtain Fabric in Pakistan"
+      ],
+      "h1_count": 1,
+      "word_count": 389,
+      "canonical": "https://www.romofurnishers.com/products/curtains",
+      "inlinks": 2,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+      "final_url": "https://www.romofurnishers.com/products/curtains/mosha-velvet",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Mosha Velvet Curtain Fabric Wholesale in Pakistan by ROMO",
+      "title_len": 57,
+      "meta_description": "Buy Mosha Velvet curtain fabric and drapery fabric wholesale from ROMO Furnishers. Check shades, GSM and stock for furnishing businesses in Pakistan.",
+      "desc_len": 149,
+      "h1": [
+        "Mosha Velvet Curtain and Drapery Fabric in Pakistan"
+      ],
+      "h1_count": 1,
+      "word_count": 247,
+      "canonical": "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+      "inlinks": 1,
+      "outlinks": 7,
+      "images_total": 1,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "Product",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/products/sofa",
+      "final_url": "https://www.romofurnishers.com/products/sofa",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Wholesale Sofa Fabric and Upholstery in Pakistan by ROMO",
+      "title_len": 56,
+      "meta_description": "Buy wholesale sofa fabric and sofa upholstery from ROMO Furnishers. Mosha Velvet 220 GSM in 36 shades with ready stock in Lahore and Karachi.",
+      "desc_len": 141,
+      "h1": [
+        "Wholesale Sofa Upholstery Fabric in Pakistan"
+      ],
+      "h1_count": 1,
+      "word_count": 384,
+      "canonical": "https://www.romofurnishers.com/products/sofa",
+      "inlinks": 3,
+      "outlinks": 7,
+      "images_total": 2,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+      "final_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Mosha Velvet Sofa Upholstery Fabric Wholesale by ROMO",
+      "title_len": 53,
+      "meta_description": "Buy Mosha Velvet sofa upholstery fabric wholesale from ROMO Furnishers. View shades, GSM and stock details for furnishing businesses in Pakistan.",
+      "desc_len": 145,
+      "h1": [
+        "Mosha Velvet Sofa Upholstery Fabric in Pakistan"
+      ],
+      "h1_count": 1,
+      "word_count": 251,
+      "canonical": "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+      "inlinks": 4,
+      "outlinks": 7,
+      "images_total": 1,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "Product",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://www.romofurnishers.com/showroom",
+      "final_url": "https://www.romofurnishers.com/showroom",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "ROMO Furnishers Fabric Showroom in Lahore and Karachi",
+      "title_len": 53,
+      "meta_description": "Visit ROMO Furnishers showroom in Lahore and Karachi to inspect wholesale sofa, curtain and velvet fabrics, sample books and bulk stock.",
+      "desc_len": 136,
+      "h1": [
+        "The ROMO Flagship."
+      ],
+      "h1_count": 1,
+      "word_count": 502,
+      "canonical": "https://www.romofurnishers.com/showroom",
+      "inlinks": 10,
+      "outlinks": 5,
+      "images_total": 11,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

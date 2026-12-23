@@ -1,0 +1,142 @@
+{
+  "url": "https://sheraztextile.com/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Sheraz Textile \u2013 Sheraz Textile",
+    "title_length": 31,
+    "title_count": 1,
+    "meta_description": "",
+    "meta_description_length": 0,
+    "h1": [
+      "Sheraz Textile \u2013 Delivering Exceptional Textile Solutions"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 3,
+    "template_heading_level_skips": 0,
+    "canonical": "https://sheraztextile.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: max-image-preview:large",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en-US",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 13,
+      "content_total": 13,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 8,
+      "missing_dimensions": 2,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 22,
+      "without_text": 1,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 26,
+      "query_params": []
+    },
+    "html_bytes": 141113,
+    "dom": {
+      "nodes": 593,
+      "max_depth": 21,
+      "max_children": 66,
+      "widest_element": "head"
+    },
+    "open_graph": {},
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 244,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": null
+  },
+  "findings": [
+    {
+      "id": "missing-meta-description",
+      "severity": "Medium",
+      "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+      "evidence": "no <meta name=\"description\"> with content"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "2 of 13 images: https://sheraztextile.com/wp-content/uploads/elementor/th..., https://sheraztextile.com/wp-content/uploads/elementor/th...",
+      "count": 2
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "1 link(s): https://www.linkedin.com/company/sheraz-textile/",
+      "count": 1
+    },
+    {
+      "id": "missing-open-graph",
+      "severity": "Medium",
+      "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+      "evidence": "no og:title and no og:image"
+    },
+    {
+      "id": "heading-level-skip",
+      "severity": "Low",
+      "message": "Heading levels skip inside the main content, for example from H2 to H4. Google Search does not mind heading order, but screen reader users move through a page by heading level.",
+      "evidence": "3 skipped heading level(s) in the main content",
+      "count": 3
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 66 direct children"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 4,
+    "Low": 2,
+    "total": 6,
+    "checks_run": 47
+  }
+}

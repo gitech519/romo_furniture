@@ -1,0 +1,644 @@
+{
+  "pages": [
+    {
+      "url": "https://k-linen.com/blogs/news",
+      "title": "K-Linen Home Guides",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/cart",
+      "title": "Your Shopping Cart | K-Linen",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/accessories",
+      "title": "Home Accessories Online in Pakistan | K-Linen",
+      "description": "Shop home accessories at K-Linen. Explore portable mattresses, chair pads, curtains, rugs, prayer mats, and more quality household items across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/accessories-chair-pads",
+      "title": "Comfortable Cotton Chair Pads & Cushions Online | K-Linen",
+      "description": "Shop premium chair pads and cushions at K-Linen. Explore cotton, printed & plain padded seat covers designed for comfort, style, and long-lasting durability.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/all",
+      "title": "Shop All Home Textiles in Pakistan | K-Linen",
+      "description": "Browse every K-Linen product: bedsheets, sofa covers, chair covers, curtains, bath and more. Delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/all-chair-covers",
+      "title": "All Chair Covers: Jersey, Terry, Velvet & Jacquard | K-Linen",
+      "description": "Browse all K-Linen chair covers: jersey, terry, velvet, jacquard and bohemian designs for dining and Turkish chairs. Delivery across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/all-sofa-covers",
+      "title": "Sofa Covers in Pakistan: Jersey, Velvet, Jacquard | K-Linen",
+      "description": "Buy sofa covers online in Pakistan. Jersey, velvet and jacquard covers for 1, 2, 3 seater and L shape sofas. Easy to fit and machine washable.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/bath",
+      "title": "Bath Essentials & Accessories Online in Pakistan | K-Linen",
+      "description": "Shop bath essentials at K-Linen. Explore towels, bathrobes, and accessories crafted for comfort. Find everything you need for a luxurious bath experience.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bath-bathmat",
+      "title": "Premium Bath Mats Online in Pakistan | K-Linen",
+      "description": "Shop premium bath mats at K-Linen. Explore linen, and discounted bath mats in various designs. Find bath mat sets and quality mats from top sellers in Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bath-bathrobe",
+      "title": "Bathrobes in Pakistan: Fluffy, Waffle, Velour | K-Linen",
+      "description": "Shop soft bathrobes online in Pakistan. Fluffy, waffle, velour, terry and satin robes for adults and kids.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/bath-sheet",
+      "title": "Coloured Bath Sheets Online in Pakistan | K-Linen",
+      "description": "Shop coloured bath sheets at K-Linen. Explore soft, durable bath sheets in various colors. Find quality bath sheets from trusted sellers across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bath-towels",
+      "title": "Premium Towels Online Store in Pakistan | K-Linen",
+      "description": "Shop premium towels at K-Linen. Discover soft, durable bath, kitchen, and hand towels in various colors and sizes. Find the best towel sets and discounts.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bed-skirts",
+      "title": "Bed Skirts Online in Pakistan | K-Linen",
+      "description": "Shop bed skirts at K-Linen to finish your bed neatly and hide the base. Delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bedding",
+      "title": "Bedsheets & Bedding Sets Online in Pakistan | K-Linen",
+      "description": "Shop bedsheets, bedsheet sets, duvet covers and comforters online in Pakistan. Cotton, satin, velvet and jacquard bedding for every bedroom.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/bedding-blanket",
+      "title": "Blankets in Pakistan: Fleece, Plush & Heavy | K-Linen",
+      "description": "Buy warm blankets online in Pakistan. Fleece, plush and heavy printed blankets for adults and kids, in many colors.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/bedding-comforters-amp-fillings",
+      "title": "Comforters & Quilts Online in Pakistan | K-Linen",
+      "description": "Buy comforters, quilts and bedding fillings online in Pakistan. Warm comforters for winter, plus pillow and cushion fillings.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/bedding-wedding-bells",
+      "title": "Bridal Bedsheets & Wedding Bedding Sets Online | K-Linen",
+      "description": "Shop bridal bedsheets and wedding bedding sets at K-Linen. Discover luxury bridal bed sets, comforter sets, and elegant bedding styles to complete your bedroom.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bedsheet-set",
+      "title": "Premium Bedsheet Sets & Spreads Online in Pakistan | K-Linen",
+      "description": "Shop premium Pakistani bedsheet sets at K-Linen. Explore cotton, king, knitted & branded bedding in tulip, blue, white, and colorful patterned designs online",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bohemian-chair-cover",
+      "title": "Bohemian Chair Covers in Pakistan | K-Linen",
+      "description": "Shop bohemian print chair covers at K-Linen. Add boho patterns to your dining chairs, delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bohemian-fitted-sheet",
+      "title": "Bohemian Fitted Bedsheets in Pakistan | K-Linen",
+      "description": "Shop bohemian print fitted sheets at K-Linen. Boho patterns for your bedroom, delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bohemian-sofa-cover",
+      "title": "Bohemian Sofa Covers in Pakistan | K-Linen",
+      "description": "Shop bohemian print sofa covers online at K-Linen. Bring boho patterns to your living room, with delivery across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+      "title": "Bohemian Turkish Chair Covers in Pakistan | K-Linen",
+      "description": "Shop bohemian print covers for Turkish chairs at K-Linen. Boho patterns for your dining room, delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/buy5get20off",
+      "title": "Buy 5 Get 20% Off | K-Linen",
+      "description": "Buy any 5 K-Linen products and get 20% off: bedsheets, sofa covers, chair covers and more.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/children",
+      "title": "Kids Clothing & Accessories Online in Pakistan | K-Linen",
+      "description": "Shop stylish kids clothing & accessories at K-Linen. Explore dresses, shirts, bedding & everyday essentials made with soft fabrics and playful designs.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/clothing",
+      "title": "Trendy Clothing Online in Pakistan | K-Linen",
+      "description": "Discover stylish clothing at K-Linen. Shop shirts, kurtas & casual wear made with premium fabrics, modern cuts & comfortable designs for men and women.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/cotton-bedsheet",
+      "title": "Printed Bedsheets in Pakistan: Sets & Singles | K-Linen",
+      "description": "Browse printed bedsheets and bedsheet sets in plain and printed designs. Pick your size and order online across Pakistan.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/curtain",
+      "title": "Curtains in Pakistan: Velvet, Jacquard & Net | K-Linen",
+      "description": "Shop velvet, jacquard and net curtains online in Pakistan. Choose your color and give your room a fresh look. We deliver across Pakistan.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/curved-chair-cover",
+      "title": "Curved Chair Cover | K-Linen",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/cushion-cover",
+      "title": "Cushion Covers Online Store in Pakistan | K-Linen",
+      "description": "Shop cushion covers at K-Linen. Explore velvet, printed, waterproof, and jersey cushion covers in modern designs and colors to style and protect your cushions.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/duvet-cover",
+      "title": "Duvet Covers & Quilt Covers in Pakistan | K-Linen",
+      "description": "Shop duvet covers and quilt cover sets online in Pakistan. A simple way to refresh your bed, in solid and printed designs.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/fitted-sheets",
+      "title": "Fitted Bedsheets in Pakistan: Jersey, Satin | K-Linen",
+      "description": "Fitted bedsheets in jersey, terry, satin, velvet and waterproof fabrics. Find the right fit for your mattress and order online across Pakistan.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/fleece-blanket",
+      "title": "Fleece & Plush Blankets in Pakistan | K-Linen",
+      "description": "Shop soft fleece and plush blankets at K-Linen. Warm winter blankets in many colors, delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/floor-cushion",
+      "title": "Floor Cushions in Pakistan: Round & Square | K-Linen",
+      "description": "Buy velvet floor cushions in Pakistan. Round and square cushions, sold in packs of two, in many colors.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    },
+    {
+      "url": "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+      "title": "Flora Jacquard Sofa Covers in Pakistan | K-Linen",
+      "description": "Shop Flora jacquard sofa covers with woven floral patterns at K-Linen. A quick way to refresh your sofa, with delivery across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+      "title": "Flora L Shape Sofa Covers in Pakistan | K-Linen",
+      "description": "Shop Flora jacquard covers made for L shape sofas at K-Linen. Woven floral designs, delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/floral-jacquard-dining-chair-covers",
+      "title": "Floral Jacquard Dining Chair Covers | K-Linen",
+      "description": "Shop floral jacquard dining chair covers at K-Linen. Woven floral patterns to dress up your dining table, delivered across Pakistan.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/hotel-collection",
+      "title": "Hotel Collection Solid Bedsheet Sets Online | K-Linen",
+      "description": "Shop Hotel Collection bedsheet sets at K-Linen. Discover premium black and navy blue solid cotton sheets designed for durability, comfort, and luxury style.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/jacquard-bedsheet",
+      "title": "Jacquard Bedsheets & Bed Sets Online in Pakistan | K-Linen",
+      "description": "Shop jacquard bedsheets at K-Linen. Find elegant blue, black & patterned bed sets for king and queen sizes. Order luxury jacquard bedding online today.",
+      "templated": false,
+      "severity": "low",
+      "cta_phrase": null,
+      "flags": [
+        "brand-suffix-in-description"
+      ],
+      "signals": [
+        {
+          "id": "brand_suffix_in_description",
+          "severity": "low",
+          "message": "The title's brand suffix 'K-Linen' was concatenated into the meta description body. That is a generation artefact rather than a written sentence, and it spends SERP characters on your own name.",
+          "recommendation": "Remove 'K-Linen' from the description body; the title already carries it."
+        }
+      ]
+    },
+    {
+      "url": "https://k-linen.com/collections/jacquard-chair-cover",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    },
+    {
+      "url": "https://www.k-linen.com/",
+      "title": "K-Linen: Sofa Covers, Bed Sheets & Home Textiles in Pakistan",
+      "description": "Shop sofa covers, bed sheets, curtains, bathrobes and more from K-Linen, a Karachi home textile brand since 2016. Order online across Pakistan.",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [],
+      "signals": []
+    }
+  ],
+  "pages_checked": 40,
+  "templated_count": 0,
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "site_flags": [],
+  "site_risk": "low",
+  "method": "heuristic"
+}

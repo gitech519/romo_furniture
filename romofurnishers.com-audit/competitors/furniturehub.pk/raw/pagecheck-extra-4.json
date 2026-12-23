@@ -1,0 +1,138 @@
+{
+  "url": "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Online Furniture Pakistan At Furniturehub.Pk | About US \u2013 furniturehub.pk",
+    "title_length": 73,
+    "title_count": 1,
+    "meta_description": "",
+    "meta_description_length": 0,
+    "h1": [
+      "Online Furniture Pakistan At Furniturehub.Pk | About US"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": null,
+    "canonical_status": "missing",
+    "canonical_note": null,
+    "meta_robots": "robots: max-image-preview:large",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 1,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 27,
+      "content_total": 4,
+      "control_total": 12,
+      "decorative_total": 11,
+      "missing_alt": 0,
+      "control_missing_alt": 6,
+      "decorative_missing_alt": 0,
+      "empty_alt": 10,
+      "missing_dimensions": 20,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 200,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 77,
+      "query_params": []
+    },
+    "html_bytes": 276887,
+    "dom": {
+      "nodes": 736,
+      "max_depth": 13,
+      "max_children": 114,
+      "widest_element": "body"
+    },
+    "open_graph": {},
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 720,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": null
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "73 characters: Online Furniture Pakistan At Furniturehub.Pk | About US \u2013 furniturehub.pk"
+    },
+    {
+      "id": "missing-meta-description",
+      "severity": "Medium",
+      "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+      "evidence": "no <meta name=\"description\"> with content"
+    },
+    {
+      "id": "missing-canonical",
+      "severity": "Medium",
+      "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+      "evidence": "no <link rel=\"canonical\"> with an href"
+    },
+    {
+      "id": "control-images-missing-alt",
+      "severity": "Medium",
+      "message": "Some interactive images or images inside buttons, links or other controls provide no accessible name or alt text. A control image is functional, not decorative, unless an enclosing control already has its own accessible label and the image sets alt=\"\".",
+      "evidence": "6 control image(s): https://furniturehub.pk/wp-content/themes/furniturehub_no..., https://furniturehub.pk/wp-content/themes/furniturehub_no..., https://furniturehub.pk/wp-content/themes/furniturehu...",
+      "count": 6
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "20 of 27 images: https://furniturehub.pk/wp-content/themes/furniturehub_no..., https://furniturehub.pk/wp-content/themes/furniturehub_no..., https://furniturehub.pk/wp-content/themes/furniturehub_n...",
+      "count": 20
+    },
+    {
+      "id": "missing-open-graph",
+      "severity": "Medium",
+      "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+      "evidence": "no og:title and no og:image"
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<body> has 114 direct children"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 6,
+    "Low": 1,
+    "total": 7,
+    "checks_run": 49
+  }
+}

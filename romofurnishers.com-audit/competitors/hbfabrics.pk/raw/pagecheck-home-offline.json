@@ -1,0 +1,140 @@
+{
+  "url": "https://hbfabrics.pk/",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Sofa Covers, Curtains, Bed Sheets, Blankets - HB Fabrics Pakistan",
+    "title_length": 65,
+    "title_count": 1,
+    "meta_description": "Premium Curtains, Sofa Covers, Bedsheets, Blankets, Bed Covers, Waterproof Mattress Covers, Machine Covers Available to Order Online.",
+    "meta_description_length": 133,
+    "h1": [
+      "Premium Curtains, Sofa Covers, Bed Sheets and Blankets in Pakistan | HB Fabrics"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://hbfabrics.pk/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en-US",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 202,
+      "content_total": 200,
+      "control_total": 0,
+      "decorative_total": 2,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 1,
+      "missing_dimensions": 110,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 372,
+      "without_text": 14,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 21,
+      "query_params": []
+    },
+    "html_bytes": 456967,
+    "dom": {
+      "nodes": 3987,
+      "max_depth": 19,
+      "max_children": 89,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "Sofa Covers, Curtains, Bed Sheets, Blankets - HB Fabrics Pakistan",
+      "og:description": "Premium Curtains, Sofa Covers, Bedsheets, Blankets, Bed Covers, Waterproof Mattress Covers, Machine Covers Available to Order Online.",
+      "og:url": "https://hbfabrics.pk/",
+      "og:site_name": "HB Fabrics Pakistan | Buy Premium Bedding Online",
+      "og:image": "https://hbfabrics.pk/wp-content/uploads/2023/06/hb-logo-e1686047309142.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "636",
+      "og:image:type": "image/jpeg"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 2809,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.85
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "65 characters: Sofa Covers, Curtains, Bed Sheets, Blankets - HB Fabrics Pakistan"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "110 of 202 images: https://hbfabrics.pk/wp-content/uploads/2025/08/babypink-..., https://hbfabrics.pk/wp-content/uploads/2025/08/babypink-..., https://hbfabrics.pk/wp-content/uploads/2022/12/Velvet...",
+      "count": 110
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "14 link(s): https://hbfabrics.pk/collections/curtains-in-pakistan/, https://hbfabrics.pk/collections/sofa-covers-in-pakistan/, https://hbfabrics.pk/collections/sofa-covers-in-pakistan/, https://hbf...",
+      "count": 14
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 89 direct children"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 3,
+    "Low": 1,
+    "total": 4,
+    "checks_run": 47
+  }
+}

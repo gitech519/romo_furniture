@@ -1,0 +1,30 @@
+﻿{
+    "category":  "Images",
+    "score":  75,
+    "weight":  5,
+    "what_works":  [
+                       "0 missing alt attributes on content images across all 11 pages",
+                       "0 control or interactive images missing alt text",
+                       "All images are served through Next.js image optimization with WebP sources"
+                   ],
+    "findings":  [
+                     {
+                         "title":  "Static HTML images lack width and height attributes",
+                         "severity":  "Medium",
+                         "description":  "page_checks.py reports missing width and height attributes on all images on every page (43 of 43 on the homepage, 14 on /about, 11 on /showroom). Despite this, the local mobile Lighthouse run measured CLS 0, so the practical risk may be limited by CSS sizing.",
+                         "recommendation":  "Review Next.js Image usage and ensure width, height or explicit aspect-ratio containers are set on content images, especially hero and gallery images, to protect against future layout shifts.",
+                         "effort":  "Low",
+                         "surface":  "Codebase/CMS",
+                         "verify_check":  "Re-run page_checks.py and confirm missing_dimensions drops; re-check CLS in a full Lighthouse performance run."
+                     },
+                     {
+                         "title":  "First content image is lazy-loaded on the homepage",
+                         "severity":  "Medium",
+                         "description":  "page_checks.py flagged the first image in main content on the homepage as loading=lazy. The hero preload with fetchpriority high mitigates this for the main visual.",
+                         "recommendation":  "Ensure the true LCP image is not lazy-loaded. Keep preload and fetchpriority high on the hero and set priority on the first content image.",
+                         "effort":  "Low",
+                         "surface":  "Codebase/CMS",
+                         "verify_check":  "Fetch the rendered homepage HTML and confirm the LCP image has fetchpriority high and no loading=lazy."
+                     }
+                 ]
+}

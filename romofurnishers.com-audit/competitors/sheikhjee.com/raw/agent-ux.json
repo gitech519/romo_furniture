@@ -1,0 +1,30 @@
+{
+  "url": "https://www.sheikhjee.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 45,
+    "real_anchors": 144,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 8,
+    "inputs_without_aria": 27,
+    "inputs_without_label": 16
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 1080,
+    "interactive_nodes": 82,
+    "role_button": 6,
+    "role_link": 75,
+    "role_generic": 204,
+    "unnamed_interactive": 3
+  },
+  "score": 71,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "16 input(s) without an accessible label (-20)",
+    "3 interactive node(s) without accessible name (-9)"
+  ]
+}

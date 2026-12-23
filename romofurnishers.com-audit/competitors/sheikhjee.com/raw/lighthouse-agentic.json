@@ -1,0 +1,271 @@
+{
+  "source": "local-mobile",
+  "requested_url": "https://sheikhjee.com/",
+  "final_url": "https://www.sheikhjee.com/",
+  "lighthouse_version": "13.8.0",
+  "fetch_time": "2026-12-23T16:55:29.116Z",
+  "form_factor": "mobile",
+  "host_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "fraction": {
+    "available": true,
+    "passed": 3,
+    "counted": 4,
+    "informative": 2,
+    "display": "3/4",
+    "category_score": 0.75
+  },
+  "error": null,
+  "audits": [
+    {
+      "id": "agent-accessibility-tree",
+      "group": "agent-accessibility",
+      "title": "Accessibility tree is not well-formed",
+      "mode": "binary",
+      "score": 0,
+      "status": "fail",
+      "counted": true,
+      "display_value": null,
+      "explanation": null,
+      "note": "Binary. Fails when any of 33 axe rules fails (names and labels, ARIA validity, tree structure, tabindex, autocomplete). Fix the listed rules.",
+      "failed_rules": [
+        {
+          "rule": "ARIA attributes must conform to valid values",
+          "selector": "div.header-item > div.site-nav > div.site-nav__icons > a.site-nav__link",
+          "snippet": "<a href=\"/cart\" class=\"site-nav__link site-nav__link--icon js-drawer-open-cart\" aria-controls=\"CartDrawer\" data-icon=\"bag-minimal\">"
+        },
+        {
+          "rule": "Buttons must have discernible text",
+          "selector": "div.grid > div.grid__item > div.footer__item-padding > button.h4",
+          "snippet": "<button type=\"button\" class=\"h4 footer__title collapsible-trigger collapsible-trigger-btn medium-up--hi\u2026\" aria-controls=\"Footer-custom_8jdRn3\" aria-expanded=\"false\">"
+        },
+        {
+          "rule": "Links must have discernible text",
+          "selector": "div#AnnouncementSlide-announcement_CbfGRj > div.grx-header-wrap > span.announcement-si > a",
+          "snippet": "<a href=\"https://www.facebook.com/SheikhJeeHomeFurnishings\">"
+        }
+      ]
+    },
+    {
+      "id": "webmcp-form-coverage",
+      "group": "webmcp",
+      "title": "WebMCP form coverage",
+      "mode": "informative",
+      "score": 1,
+      "status": "informative",
+      "counted": false,
+      "display_value": "22 forms missing annotations",
+      "explanation": null,
+      "note": "Informative while any form lacks both toolname and tooldescription; counts as a binary pass once every form has one. N/A with no forms or no WebMCP support in the testing browser.",
+      "forms_missing_annotations": [
+        {
+          "node": "div.modal-dialog > div.modal-content > div.modal-body > form#contact_form"
+        },
+        {
+          "node": "div.modal-dialog > div.modal-content > div.modal-body > form#contact_form"
+        },
+        {
+          "node": "div.modal-content > div.modal-body > section.hrx-m2m-form-section > form#contact_form"
+        },
+        {
+          "node": "div.site-header__search-container > div.site-header__search > div.page-width > form#HeaderSearchForm"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid-product__content > div.grid__item-image-wrapper > div.grid-product__image-mask > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div.grid__item-image-wrapper > a.grid-product__link > div.grid-product__meta > form#[object HTMLInputElement]"
+        },
+        {
+          "node": "div#Footer-newsletter_7fPPtR > div.collapsible-content__inner > div.footer__collapsible > form#newsletter-footer"
+        },
+        {
+          "node": "div.newsletter > div.newsletter-popup__content > div.popup-cta > form#newsletter-newsletter-popup"
+        }
+      ]
+    },
+    {
+      "id": "webmcp-registered-tools",
+      "group": "webmcp",
+      "title": "WebMCP tools registered",
+      "mode": "informative",
+      "score": 1,
+      "status": "informative",
+      "counted": false,
+      "display_value": null,
+      "explanation": null,
+      "note": "Always informative. Lists declarative and imperative tools seen during the page load. Never changes the fraction.",
+      "tools": [
+        {
+          "name": "search_catalog",
+          "kind": "imperative",
+          "description": "Search the store catalog for products, collections, articles, and pages. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. Available products include the selected or first available variant_id and its variant_price. If the user asks for a specific product variant, call get_product after search_catalog to get that variant's id, or use show_variant to display it."
+        },
+        {
+          "name": "browse_store",
+          "kind": "imperative",
+          "description": "Browse OR navigate to store collections. Set navigate=true whenever the user wants to be taken to a collection page in the browser (triggers: \"browse to\", \"go to\", \"show me\", \"open\", \"take me to\", \"navigate to\" a collection or category). With navigate=false (default), returns collection or product data without changing the page \u2014 use this only when the user is asking a question about the catalog, not asking to view it. Without a collection handle, returns one page of up to 50 collections in ID order and next_cursor. Each collection-discovery call makes one API request. Pass next_cursor back as cursor without a collection handle to continue; null means the list is exhausted. With a handle, returns products from that collection; use \"all\" for the all-products listing. Product paging is still limited to the first 250 products; collection continuation metadata is not returned for product pages. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. Prefer this over search_catalog when the user names a category, collection, or wants to explore. With navigate=true this MOVES the browser to the collection page; the tool result confirms the destination, and no further navigation is needed to show it."
+        },
+        {
+          "name": "get_product",
+          "kind": "imperative",
+          "description": "Get product details, OR navigate the browser to the product page. Set catalog.navigate=true whenever the user wants to see/view the product in the browser (triggers: \"show me\", \"open\", \"view\", \"go to\", \"take me to\", \"navigate to\" a product). Set catalog.navigate=false (default) only when you need data (description, options, variants, prices, availability) to answer a question or to prepare a cart change \u2014 the browser stays on the current page. Defaults to the current page's product if no catalog.id is provided. Does NOT add anything to the cart; use create_cart or update_cart for that. To view a specific variant (color/size/etc.) in the browser, use show_variant instead \u2014 it accepts partial option selections like \"purple\" without needing every option. To add a specific variant to the cart, call get_product with catalog.selected_options to get its variant id. With catalog.navigate=true this MOVES the browser to the product page; the tool result confirms the destination, and no further navigation is needed to show it."
+        },
+        {
+          "name": "show_variant",
+          "kind": "imperative",
+          "description": "Navigate the browser to a product page, with a specific variant OR a partial option filter selected. Use for view intents: \"show me\", \"open\", \"view\", \"go to\", \"take me to\" a specific product configuration. Accepts EITHER variant_id (fully specified variant) OR selected_options (partial, e.g. only Color=Purple) \u2014 with partial options the first matching available variant is picked automatically, so DO NOT ask the user for missing options when their intent is to view. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. For cart operations you still need a full variant_id \u2014 call get_product with the full option combination first. This MOVES the browser to the exact variant page with the variant pre-selected; the tool result confirms the destination, and no further navigation is needed to show it."
+        },
+        {
+          "name": "get_cart",
+          "kind": "imperative",
+          "description": "Get the shopper's current cart: its id, every line (line id, product and variant titles, variant id, handle, URL, image, unit price, quantity, line price) and the totals. Everything needed to describe the cart to the user in natural language, without a follow-up get_product call per line. It is also where a change to an existing cart starts from: update_cart takes the cart's id and the complete set of lines the cart should hold, and create_cart applies only to a cart with no items. Works from any page."
+        },
+        {
+          "name": "create_cart",
+          "kind": "imperative",
+          "description": "Create the shopper's cart with the given items, for a shopper whose cart has no items yet. It is the tool for a shopper asking to add or buy something when the cart is empty, and that request is all the authorization it needs. Each line item names a ProductVariant GID in item.id (variant_id from search_catalog or browse_store, or variants[].id from get_product for specific options) and a quantity; every item from one request fits in one call. When the cart already has items, nothing is created or changed: the result is that existing cart with an error message, and update_cart can extend it with its current lines plus the new ones. Returns the whole resulting cart, including its id and line ids. Repeating a call with the same items leaves the cart as it is."
+        },
+        {
+          "name": "update_cart",
+          "kind": "imperative",
+          "description": "Set the shopper's cart to exactly the given line items. This is a full replacement, not a patch: afterwards the cart holds these lines and only these.\n- A listed line with its line_items[].id keeps its place and is set to the given quantity, which is absolute (2 means 2, not 2 more).\n- A listed item without a line id is added, or, when that variant is already on one line of the cart, sets that line's quantity.\n- A line in the cart that is not listed is removed.\nIt takes the cart's lines as most recently returned by get_cart, create_cart or update_cart. When the cart has changed since then (for example, the shopper edited it on the page, or a new cart replaced it), or an id is given that is not the shopper's current cart, nothing changes and the result is the current cart with an error message. Since the outcome depends only on the lines sent, repeating a call leaves the cart as it is. An empty line_items list empties the cart; leaving line_items out leaves the lines as they are. Returns the whole resulting cart, including its line ids, and messages about the call."
+        },
+        {
+          "name": "cancel_cart",
+          "kind": "imperative",
+          "description": "Remove all items from the cart in one step. Use when the user wants to empty their cart or start over."
+        },
+        {
+          "name": "proceed_to_checkout",
+          "kind": "imperative",
+          "description": "Proceed to checkout. Verifies the cart is not empty, then MOVES the browser to the checkout page. The tool result confirms the destination, and no further navigation is needed to show it."
+        },
+        {
+          "name": "manage_orders",
+          "kind": "imperative",
+          "description": "Navigate to the customer's order history page. Use when the user asks about past orders, order status, tracking, or returns. The user will be prompted to log in if not already authenticated. This MOVES the browser to the order history page; the tool result confirms the destination, and no further navigation is needed to show it."
+        },
+        {
+          "name": "ask_business",
+          "kind": "imperative",
+          "description": "Ask the store a question about its policies and services: returns, refunds and exchanges, shipping and delivery times, privacy, terms, subscriptions, customer service, contact forms and details, opening hours, or FAQ topics such as gift wrapping. The store answers it: from its own knowledge base when the store offers Ask, otherwise from its published policies, pages and articles matched by the question and recognized topics. Put the shopper's question in ask.query in their own words, one question per call; name the topic when the shopper only implies it (e.g. a question about sending back a gift is a returns question). Read-only: it does not change the cart, place orders, start returns, or submit contact forms. For products, prices and availability, use search_catalog or get_product.\nExamples of questions:\n  - What is your return policy?\n  - How long does shipping to Canada take?\n  - What is your phone number?\n  - Where can I find your customer-service contact form?\n  - What are your hours of operation?\n  - Do you offer gift wrapping?\n"
+        },
+        {
+          "name": "get_ucp_profile",
+          "kind": "imperative",
+          "description": "Get this store's Universal Commerce Protocol (UCP) profile, as served at /.well-known/ucp: the UCP version, the services the store offers with their endpoints (e.g. the store's UCP MCP server), its capabilities, and its payment handlers. Use it to discover how to continue a purchase with this store over UCP, or to check which platform operates the store. Read-only; works from any page."
+        }
+      ]
+    },
+    {
+      "id": "webmcp-schema-validity",
+      "group": "webmcp",
+      "title": "WebMCP schemas are valid",
+      "mode": "binary",
+      "score": 1,
+      "status": "pass",
+      "counted": true,
+      "display_value": null,
+      "explanation": null,
+      "note": "Scores 0 on errors (missing tool name or description, a required parameter without a name) and 0.5 on warnings, so both count as a failure. N/A when no tools and no issues exist.",
+      "issues": []
+    },
+    {
+      "id": "cumulative-layout-shift",
+      "group": null,
+      "title": "Cumulative Layout Shift",
+      "mode": "numeric",
+      "score": 1,
+      "status": "pass",
+      "counted": true,
+      "display_value": "0",
+      "explanation": null,
+      "note": "Numeric lab CLS. Passes at score 0.9 or higher (about CLS 0.1 or less)."
+    },
+    {
+      "id": "llms-txt",
+      "group": "agent-discoverability",
+      "title": "llms.txt follows recommendations",
+      "mode": "binary",
+      "score": 1,
+      "status": "pass",
+      "counted": true,
+      "display_value": null,
+      "explanation": null,
+      "note": "Binary. /llms.txt needs an H1, one Markdown link, and 50+ characters. A 4xx other than 429 makes it N/A; a 429, 5xx, body-less response, fetch error or an HTML page (a soft 404 or bot challenge) fails it.",
+      "issues": []
+    },
+    {
+      "id": "ard-schema",
+      "group": "agent-discoverability",
+      "title": "ARD manifest is valid",
+      "mode": "notApplicable",
+      "score": null,
+      "status": "not-applicable",
+      "counted": false,
+      "display_value": null,
+      "explanation": null,
+      "note": "Validates the Agentic Resource Discovery manifest. Explicit ARD signals are tried first (only the first link of each kind), then /.well-known/ard.json; the legacy ai-catalog locations and failed signals only score 0.9. A 4xx with no signal is N/A.",
+      "issues": []
+    }
+  ],
+  "paths": [
+    {
+      "audit": "agent-accessibility-tree",
+      "change": "fail -> pass",
+      "how": "Binary. Fails when any of 33 axe rules fails (names and labels, ARIA validity, tree structure, tabindex, autocomplete). Fix the listed rules."
+    },
+    {
+      "audit": "webmcp-form-coverage",
+      "change": "adds one counted audit",
+      "how": "Give every <form> a toolname or tooldescription attribute. Only annotate forms whose submission is safe for an agent to trigger; this is a Chrome-only declarative API in origin trial. Annotated forms become tools, so webmcp-schema-validity may start counting too, and it fails if any parameter lacks a description."
+    },
+    {
+      "audit": "ard-schema",
+      "change": "adds one counted audit",
+      "how": "Publish a valid /.well-known/ai-catalog.json only if you have agent resources to list (MCP server, A2A agent, skills). An invalid catalog adds a counted failure instead."
+    }
+  ]
+}

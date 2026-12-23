@@ -1,0 +1,30 @@
+{
+  "url": "https://k-linen.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 31,
+    "real_anchors": 634,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 8,
+    "inputs_without_aria": 3,
+    "inputs_without_label": 2
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 6376,
+    "interactive_nodes": 403,
+    "role_button": 17,
+    "role_link": 385,
+    "role_generic": 961,
+    "unnamed_interactive": 2
+  },
+  "score": 86,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "2 input(s) without an accessible label (-8)",
+    "2 interactive node(s) without accessible name (-6)"
+  ]
+}

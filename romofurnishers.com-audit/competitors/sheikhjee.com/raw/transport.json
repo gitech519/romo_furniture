@@ -1,0 +1,225 @@
+{
+  "url": "https://sheikhjee.com/",
+  "host": "sheikhjee.com",
+  "tls": {
+    "host": "sheikhjee.com",
+    "port": 443,
+    "connected_ip": "23.227.38.32",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": null,
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "YE1",
+      "organization": "Let's Encrypt"
+    },
+    "not_before": "2026-12-23T14:09:44Z",
+    "not_after": "2027-02-06T14:09:43Z",
+    "days_until_expiry": 44,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "sheikhjee.com"
+    ],
+    "san_count": 1,
+    "covers_host": true,
+    "sibling_host": "www.sheikhjee.com",
+    "covers_sibling": false,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256
+  },
+  "headers": {
+    "url": "https://www.sheikhjee.com/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=7889238",
+      "max_age": 7889238,
+      "include_subdomains": false,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "max-age is below 31536000 seconds (one year).",
+        "includeSubDomains is missing.",
+        "The preload directive is missing."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": [
+        "max-age is below one year.",
+        "includeSubDomains is not set."
+      ]
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": [
+        "No script-src or default-src, so script uses without a specific override are unrestricted.",
+        "No object-src restriction.",
+        "No base-uri restriction."
+      ]
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": "DENY",
+      "frame_ancestors": true,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": false,
+      "value": null,
+      "ok": false
+    },
+    "permissions_policy": {
+      "present": false,
+      "feature_policy_present": false
+    },
+    "cookies": [
+      {
+        "name": "_shopify_analytics",
+        "secure": true,
+        "http_only": true,
+        "same_site": "Lax",
+        "issues": []
+      },
+      {
+        "name": "_shopify_marketing",
+        "secure": true,
+        "http_only": true,
+        "same_site": "Lax",
+        "issues": []
+      },
+      {
+        "name": "localization",
+        "secure": false,
+        "http_only": false,
+        "same_site": null,
+        "issues": [
+          "Missing Secure on an HTTPS site.",
+          "Missing HttpOnly; fine only if scripts must read this cookie.",
+          "No SameSite attribute; browsers default to Lax."
+        ]
+      },
+      {
+        "name": "_shopify_cmp",
+        "secure": true,
+        "http_only": false,
+        "same_site": "Lax",
+        "issues": [
+          "Missing HttpOnly; fine only if scripts must read this cookie."
+        ]
+      }
+    ]
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://sheikhjee.com/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://sheikhjee.com/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 2,
+      "final_url": "https://www.sheikhjee.com/",
+      "error": null
+    },
+    "www": {
+      "host": "sheikhjee.com",
+      "sibling_host": "www.sheikhjee.com",
+      "host_final_url": "https://www.sheikhjee.com/",
+      "sibling_final_url": "https://www.sheikhjee.com/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": true,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "hsts-weak",
+      "severity": "Low",
+      "message": "The Strict-Transport-Security header is weak.",
+      "evidence": {
+        "value": "max-age=7889238",
+        "issues": [
+          "max-age is below one year.",
+          "includeSubDomains is not set."
+        ]
+      }
+    },
+    {
+      "id": "csp-weak",
+      "severity": "Low",
+      "message": "The Content-Security-Policy has obvious gaps.",
+      "evidence": {
+        "issues": [
+          "No script-src or default-src, so script uses without a specific override are unrestricted.",
+          "No object-src restriction.",
+          "No base-uri restriction."
+        ]
+      }
+    },
+    {
+      "id": "cookie-missing-secure",
+      "severity": "Low",
+      "message": "One or more cookies are set without the Secure flag.",
+      "evidence": {
+        "cookies": [
+          "localization"
+        ]
+      }
+    },
+    {
+      "id": "referrer-policy-missing",
+      "severity": "Info",
+      "message": "No Referrer-Policy header is sent, so the browser default applies.",
+      "evidence": {}
+    },
+    {
+      "id": "permissions-policy-missing",
+      "severity": "Info",
+      "message": "No Permissions-Policy header is sent.",
+      "evidence": {}
+    },
+    {
+      "id": "cookie-missing-httponly",
+      "severity": "Info",
+      "message": "One or more cookies are readable by scripts because HttpOnly is not set.",
+      "evidence": {
+        "cookies": [
+          "localization",
+          "_shopify_cmp"
+        ]
+      }
+    },
+    {
+      "id": "cookie-missing-samesite",
+      "severity": "Info",
+      "message": "One or more cookies set no SameSite attribute.",
+      "evidence": {
+        "cookies": [
+          "localization"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 3,
+    "Info": 4,
+    "total": 7
+  }
+}

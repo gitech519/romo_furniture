@@ -1,0 +1,25 @@
+{
+  "url": "https://furniturehub.pk/",
+  "speculation_rules": {
+    "inline_blocks": 1,
+    "header_present": false,
+    "actions": [
+      "prefetch"
+    ]
+  },
+  "preload_hints": 1,
+  "prerender_links": 0,
+  "bfcache_signals": {
+    "cache_control_no_store": false,
+    "unload_listener": false,
+    "beforeunload_listener": false
+  },
+  "lcp_resource_hints": {
+    "preload_lcp_candidate": false,
+    "fetchpriority_high": 0
+  },
+  "score": 75,
+  "recommendations": [
+    "Prioritize the LCP image with fetchpriority=\"high\" on its <img> or <link rel=\"preload\" as=\"image\"> element."
+  ]
+}

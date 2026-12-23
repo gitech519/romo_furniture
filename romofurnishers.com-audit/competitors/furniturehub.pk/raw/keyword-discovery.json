@@ -1,0 +1,1608 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC or DataForSEO for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "product category",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 27,
+      "relevance_score": 418.5,
+      "cluster": "product",
+      "urls": [
+        "https://furniturehub.pk/product-category/bathroom-interior-design",
+        "https://furniturehub.pk/product-category/beds",
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/dressing-tables",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/beds/side-tables",
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs",
+        "https://furniturehub.pk/product-category/curtain-design",
+        "https://furniturehub.pk/product-category/curtains-cloth",
+        "https://furniturehub.pk/product-category/eid-sale",
+        "https://furniturehub.pk/product-category/featured-products",
+        "https://furniturehub.pk/product-category/swati-furniture",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-chester-cabinets",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-doors",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-separator",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-sofa",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-swings",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "keyword": "chairs furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 72.0,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs"
+      ]
+    },
+    {
+      "keyword": "swati furniture",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 8,
+      "relevance_score": 57.0,
+      "cluster": "furniture",
+      "urls": [
+        "https://furniturehub.pk/product-category/swati-furniture",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-chester-cabinets",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-doors",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-separator",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-sofa",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-swings",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "keyword": "interior design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 3,
+      "relevance_score": 48.12,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space",
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ]
+    },
+    {
+      "keyword": "room chairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 3,
+      "relevance_score": 43.75,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "keyword": "price in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "pakistan",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs"
+      ]
+    },
+    {
+      "keyword": "bedroom chairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 2,
+      "relevance_score": 26.25,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs"
+      ]
+    },
+    {
+      "keyword": "beds in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 25.16,
+      "cluster": "pakistan",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "beds furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds",
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds"
+      ]
+    },
+    {
+      "keyword": "classic beds",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 2,
+      "relevance_score": 22.5,
+      "cluster": "beds",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "drawing room",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 2,
+      "relevance_score": 22.5,
+      "cluster": "room",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "keyword": "dining room chairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 21.56,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ]
+    },
+    {
+      "keyword": "drawing room chairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 21.56,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "keyword": "classic bedroom",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 18.75,
+      "cluster": "bedroom",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "dining room",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 18.75,
+      "cluster": "room",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ]
+    },
+    {
+      "keyword": "online furniture pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 18.11,
+      "cluster": "furniture",
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ]
+    },
+    {
+      "keyword": "pakistan at furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 18.11,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ]
+    },
+    {
+      "keyword": "side tables",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 17.5,
+      "cluster": "tables",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/beds/side-tables"
+      ]
+    },
+    {
+      "keyword": "classic bedroom furniture",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 17.25,
+      "cluster": "furniture",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "design furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design",
+        "https://furniturehub.pk/product-category/curtain-design"
+      ]
+    },
+    {
+      "keyword": "tables furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/dressing-tables",
+        "https://furniturehub.pk/product-category/beds/side-tables",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "keyword": "furniture pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "furniture",
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ]
+    },
+    {
+      "keyword": "online furniture",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "furniture",
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ]
+    },
+    {
+      "keyword": "casual chairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 1,
+      "relevance_score": 15.62,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/casual-chairs"
+      ]
+    },
+    {
+      "keyword": "semi classic",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 1,
+      "relevance_score": 15.62,
+      "cluster": "classic",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "chairs in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.09,
+      "cluster": "pakistan",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ]
+    },
+    {
+      "keyword": "bedroom furniture",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.0,
+      "cluster": "furniture",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "easy chairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.0,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs"
+      ]
+    },
+    {
+      "keyword": "chairs price",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 13.12,
+      "cluster": "chairs",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "keyword": "recent posts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 13.12,
+      "cluster": "recent",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space",
+        "https://furniturehub.pk/choosing-furniture-for-your-home",
+        "https://furniturehub.pk/interior-architecture-design-your-dream-bathroom-with-us"
+      ]
+    },
+    {
+      "keyword": "13 modern interior",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "interior",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "bathroom interior design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ]
+    },
+    {
+      "keyword": "design your dream",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/interior-architecture-design-your-dream-bathroom-with-us"
+      ]
+    },
+    {
+      "keyword": "hacks to maximize",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "maximize",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "interior architecture design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/interior-architecture-design-your-dream-bathroom-with-us"
+      ]
+    },
+    {
+      "keyword": "interior design hacks",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "maximize storage space",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "space",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "modern interior design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "policy of furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/privacy-policy-of-furniturehub-pk"
+      ]
+    },
+    {
+      "keyword": "semi classic beds",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "beds",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "classic beds furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "keyword": "interior design furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ]
+    },
+    {
+      "keyword": "room chairs furniturehub",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "furniturehub",
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "keyword": "13 modern",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "modern",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "architecture design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/interior-architecture-design-your-dream-bathroom-with-us"
+      ]
+    },
+    {
+      "keyword": "bathroom interior",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "interior",
+      "urls": [
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ]
+    },
+    {
+      "keyword": "curtain design",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/product-category/curtain-design"
+      ]
+    },
+    {
+      "keyword": "design hacks",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "design",
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space"
+      ]
+    },
+    {
+      "keyword": "dream bathroom",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "bathroom",
+      "urls": [
+        "https://furniturehub.pk/interior-architecture-design-your-dream-bathroom-with-us"
+      ]
+    },
+    {
+      "keyword": "eid sale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "sale",
+      "urls": [
+        "https://furniturehub.pk/product-category/eid-sale"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does product category work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/bathroom-interior-design",
+        "https://furniturehub.pk/product-category/beds",
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/dressing-tables",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/beds/side-tables",
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs",
+        "https://furniturehub.pk/product-category/curtain-design",
+        "https://furniturehub.pk/product-category/curtains-cloth",
+        "https://furniturehub.pk/product-category/eid-sale",
+        "https://furniturehub.pk/product-category/featured-products",
+        "https://furniturehub.pk/product-category/swati-furniture",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-chester-cabinets",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-doors",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-separator",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-sofa",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-swings",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "question": "What is product category?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/bathroom-interior-design",
+        "https://furniturehub.pk/product-category/beds",
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/dressing-tables",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/beds/side-tables",
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs",
+        "https://furniturehub.pk/product-category/curtain-design",
+        "https://furniturehub.pk/product-category/curtains-cloth",
+        "https://furniturehub.pk/product-category/eid-sale",
+        "https://furniturehub.pk/product-category/featured-products",
+        "https://furniturehub.pk/product-category/swati-furniture",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-chester-cabinets",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-doors",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-separator",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-sofa",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-swings",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "question": "How does chairs furniturehub work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs"
+      ]
+    },
+    {
+      "question": "How does swati furniture work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/swati-furniture",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-chester-cabinets",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-doors",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-separator",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-sofa",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-swings",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "question": "What is chairs furniturehub?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs"
+      ]
+    },
+    {
+      "question": "What is swati furniture?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/swati-furniture",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-chester-cabinets",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-doors",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-separator",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-sofa",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-swings",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ]
+    },
+    {
+      "question": "How does price in pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs"
+      ]
+    },
+    {
+      "question": "What is price in pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs"
+      ]
+    },
+    {
+      "question": "How does beds in pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "question": "How does interior design work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space",
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ]
+    },
+    {
+      "question": "How does room chairs work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "question": "What is beds in pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ]
+    },
+    {
+      "question": "What is interior design?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space",
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ]
+    },
+    {
+      "question": "What is room chairs?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ]
+    },
+    {
+      "question": "How does bedroom chairs work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs"
+      ]
+    },
+    {
+      "question": "What is bedroom chairs?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs"
+      ]
+    },
+    {
+      "question": "How to Choose Furniture That Fits Your Home, Budget, and Daily Life \u2013 furniturehub.pk?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/choosing-furniture-for-your-home"
+      ]
+    },
+    {
+      "question": "How to Choose Furniture That Fits Your Home, Budget, and Daily Life?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://furniturehub.pk/choosing-furniture-for-your-home"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "chairs furniturehub",
+      "page_count": 8,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/computer-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs",
+        "https://furniturehub.pk/product-category/chairs/other-chairs"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "price in pakistan",
+      "page_count": 5,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "beds furniturehub",
+      "page_count": 4,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds",
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-beds"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "beds in pakistan",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/modern-beds-in-pakistan",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "chairs in pakistan",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "chairs price",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "design furniturehub",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design",
+        "https://furniturehub.pk/product-category/curtain-design"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "interior design",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space",
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "recent posts",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/13-modern-interior-design-hacks-to-maximize-storage-space",
+        "https://furniturehub.pk/choosing-furniture-for-your-home",
+        "https://furniturehub.pk/interior-architecture-design-your-dream-bathroom-with-us"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "room chairs",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "side tables",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/beds/side-tables"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tables furniturehub",
+      "page_count": 3,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/dressing-tables",
+        "https://furniturehub.pk/product-category/beds/side-tables",
+        "https://furniturehub.pk/product-category/swati-furniture/swati-tables"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bed designs",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "bed with side",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "bedroom chairs",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "bedroom furniture",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "bedroom furniture sets",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "bedroom online",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "chair for bedroom",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "chairs for sale",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/casual-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "chairs online",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "chairs online pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "chairs set",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "classic bedroom",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "classic bedroom furniture",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "classic beds",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "classic beds furniturehub",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "dining room",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "dining room chairs",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "drawing room",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "drawing room chairs",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "easy chairs",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs",
+        "https://furniturehub.pk/product-category/chairs/easy-chairs"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "furniture in pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "furniture pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "furniture sets",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "hayat beds",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "interior design furniturehub",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/bathroom-interior-design"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "living room",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/home-interior-design",
+        "https://furniturehub.pk/product-category/chairs/casual-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "online furniture",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "online furniture pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "online pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/bedroom-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "pakistan at furniturehub",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/",
+        "https://furniturehub.pk/online-furniture-pakistan-at-furniturehub-pk-about-us"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "room chairs furniturehub",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/chairs/dining-room-chairs",
+        "https://furniturehub.pk/product-category/chairs/drawing-room-chairs"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "walnut beds",
+      "page_count": 2,
+      "urls": [
+        "https://furniturehub.pk/product-category/beds/classic-beds",
+        "https://furniturehub.pk/product-category/beds/semi-classic-beds"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    }
+  ]
+}

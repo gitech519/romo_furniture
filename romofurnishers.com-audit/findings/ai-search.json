@@ -1,0 +1,207 @@
+﻿{
+    "category":  "AI Search Readiness",
+    "score":  78,
+    "weight":  10,
+    "what_works":  [
+                       "agentic_check.py passes all 4 P0 checks: server-rendered content (871 words without JS), robots reachable, deliberate AI robot groups, and identical HTTP 200 responses to browser, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot and Perplexity-User",
+                       "llms.txt (2516 bytes) and llms-full.txt (3847 bytes) return HTTP 200 and pass the Lighthouse llms.txt check",
+                       "Local Lighthouse Agentic Browsing category scored 3/3 (100%) on mobile: accessibility tree passed all 33 axe rules, CLS 0, llms.txt present",
+                       "agent_ux_check.py score 96/100: 18 real buttons, 52 real anchors, 0 div-onclick widgets, 11 semantic landmarks, 0 unnamed interactive nodes"
+                   ],
+    "findings":  [
+                     {
+                         "title":  "Legacy Netlify pages with conflicting NAP remain indexed and outrank the live domain in search observations",
+                         "severity":  "High",
+                         "description":  "WebSearch for \u0027ROMO Furnishers wholesale fabric Lahore Karachi\u0027, \u0027ROMO Furnishers\u0027 and \u0027Sheikh Jee fabric Lahore wholesale sofa curtain fabric\u0027 returned pages on romo-furnishers.netlify.app showing +92 333 5597495, sales@romofurnishers.com and Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore. These conflict with the live site\u0027s 0313 5288233, info@romofurnishers.com and 143 main Ferozpur road Opp Wapda Hospital Lahore. Direct requests to the Netlify URLs now return HTTP 404, but the indexed snippets persist and the live domain did not appear in the returned WebSearch results for the brand query.",
+                         "recommendation":  "Add 301 redirects on the Netlify project to the live site, request removal of the legacy URLs in Search Console and Bing Webmaster Tools, request indexing of the live pages, and update every social bio and Google Business Profile to the exact live NAP.",
+                         "effort":  "Low",
+                         "surface":  "Off-Site Accounts",
+                         "verify_check":  "Search for \u0027ROMO Furnishers\u0027 in 30 days and confirm the live domain appears and legacy netlify URLs are gone or redirect; confirm no page shows the old phone, email or Haram Center address."
+                     },
+                     {
+                         "title":  "Search input on the homepage lacks an accessible label",
+                         "severity":  "Low",
+                         "description":  "agent_ux_check.py found 1 input without aria attributes and without an accessible label on the homepage.",
+                         "recommendation":  "Add an aria-label or visually hidden label to the search input.",
+                         "effort":  "Low",
+                         "surface":  "Codebase/CMS",
+                         "verify_check":  "Re-run agent_ux_check.py and confirm inputs_without_label is 0."
+                     },
+                     {
+                         "title":  "Optional agent features are not declared",
+                         "severity":  "Info",
+                         "description":  "agentic_check.py reports info-level gaps: no Content-Signal preference in robots.txt, no Markdown content negotiation or .md alternate, and no WebMCP tool registration for the quote form.",
+                         "recommendation":  "Treat as optional roadmap items. If desired, declare a Content-Signal policy, add Markdown alternates, and expose the quote form as a WebMCP tool after confirming backend handling.",
+                         "effort":  "Medium",
+                         "surface":  "Codebase/CMS",
+                         "verify_check":  "Re-run agentic_check.py and confirm the chosen checks move from info to pass."
+                     }
+                 ],
+    "offsite_entity":  {
+                           "canonical_name":  "ROMO Furnishers",
+                           "alternate_names":  [
+                                                   "ROMO Furnishings (seen in one WhatsApp inquiry string)",
+                                                   "ROMO Furnishers (used in Organization schema)"
+                                               ],
+                           "profiles":  [
+                                            {
+                                                "platform":  "Website",
+                                                "url":  "https://www.romofurnishers.com/",
+                                                "links_to_site":  true,
+                                                "name_match":  "Exact",
+                                                "facts_status":  "Aligned",
+                                                "notes":  "Live site with canonical NAP: 0313 5288233, info@romofurnishers.com, 143 main Ferozpur road Opp Wapda Hospital Lahore and the Karachi Block-7 address."
+                                            },
+                                            {
+                                                "platform":  "Facebook",
+                                                "url":  "https://www.facebook.com/romofurnishers",
+                                                "links_to_site":  null,
+                                                "name_match":  "Exact",
+                                                "facts_status":  "Unverified",
+                                                "notes":  "Profile returned HTTP 200 with title ROMO Furnishers; bio phone, email and address were not verified in this audit."
+                                            },
+                                            {
+                                                "platform":  "Instagram",
+                                                "url":  "https://www.instagram.com/romofurnishers/",
+                                                "links_to_site":  null,
+                                                "name_match":  "Exact",
+                                                "facts_status":  "Unverified",
+                                                "notes":  "Profile returned HTTP 200 as ROMO Furnishers Fabric Supplier (@romofurnishers); bio NAP was not verified."
+                                            },
+                                            {
+                                                "platform":  "TikTok",
+                                                "url":  "https://www.tiktok.com/@romo.furnishers",
+                                                "links_to_site":  null,
+                                                "name_match":  "Unverified",
+                                                "facts_status":  "Unverified",
+                                                "notes":  "URL returned HTTP 200 with a generic TikTok page title; profile details were not verified."
+                                            },
+                                            {
+                                                "platform":  "Legacy website",
+                                                "url":  "https://romo-furnishers.netlify.app/",
+                                                "links_to_site":  false,
+                                                "name_match":  "Exact",
+                                                "facts_status":  "Contradicts site",
+                                                "notes":  "Returned HTTP 404 to direct requests on 2026-12-23, but legacy pages remain indexed in search results with +92 333 5597495, sales@romofurnishers.com and Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore."
+                                            },
+                                            {
+                                                "platform":  "Google Business Profile",
+                                                "url":  "not verified",
+                                                "links_to_site":  null,
+                                                "name_match":  "Unverified",
+                                                "facts_status":  "Unverified",
+                                                "notes":  "No GBP credentials configured; presence and NAP were not verified. Claim and verify both showroom listings with exact addresses."
+                                            }
+                                        ],
+                           "fact_contradictions":  [
+                                                       "Live site phone 0313 5288233 vs legacy Netlify pages +92 333 5597495",
+                                                       "Live site email info@romofurnishers.com vs legacy Netlify pages sales@romofurnishers.com",
+                                                       "Live site Lahore address 143 main Ferozpur road Opp Wapda Hospital Lahore vs legacy Netlify pages Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore"
+                                                   ]
+                       },
+    "assistant_visibility":  {
+                                 "tested_date":  "2026-12-23",
+                                 "recheck_date":  "2027-01-22",
+                                 "method":  "Search \u0026 Entity Grounding Check (WebSearch Proxy)",
+                                 "data_source":  "WebSearch (zero-paid-tool fallback)",
+                                 "disclaimer":  "Point-in-time directional snapshot; results vary by model, search engine, session and location. No live AI assistant scraper was used.",
+                                 "visibility_score":  null,
+                                 "queries":  [
+                                                 {
+                                                     "query":  "ROMO Furnishers wholesale fabric Lahore Karachi",
+                                                     "query_type":  "Brand",
+                                                     "appeared":  true,
+                                                     "domain_cited":  false,
+                                                     "sources_cited":  [
+                                                                           "romo-furnishers.netlify.app"
+                                                                       ],
+                                                     "factual_errors":  "Returned legacy Netlify pages showing +92 333 5597495, sales@romofurnishers.com and Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore, which conflict with the live site NAP. Live www.romofurnishers.com did not appear."
+                                                 },
+                                                 {
+                                                     "query":  "wholesale sofa fabric Pakistan curtain fabric supplier Lahore Karachi",
+                                                     "query_type":  "Category",
+                                                     "appeared":  false,
+                                                     "domain_cited":  false,
+                                                     "sources_cited":  [
+                                                                           "sheikhjee.com",
+                                                                           "sheraztextile.com",
+                                                                           "kintex.com.pk",
+                                                                           "novrintextiles.com"
+                                                                       ],
+                                                     "factual_errors":  "None observed; ROMO absent from returned results."
+                                                 },
+                                                 {
+                                                     "query":  "mosha velvet fabric wholesale price Pakistan",
+                                                     "query_type":  "Category",
+                                                     "appeared":  false,
+                                                     "domain_cited":  false,
+                                                     "sources_cited":  [
+                                                                           "ranavelvett.com",
+                                                                           "divinostudios.pk",
+                                                                           "wcfabrics.com",
+                                                                           "indiamart.com",
+                                                                           "suppliervelvet.com"
+                                                                       ],
+                                                     "factual_errors":  "None observed; ROMO absent from returned results."
+                                                 },
+                                                 {
+                                                     "query":  "Sheikh Jee fabric Lahore wholesale sofa curtain fabric",
+                                                     "query_type":  "Brand",
+                                                     "appeared":  true,
+                                                     "domain_cited":  false,
+                                                     "sources_cited":  [
+                                                                           "sheikhjee.com",
+                                                                           "romo-furnishers.netlify.app"
+                                                                       ],
+                                                     "factual_errors":  "Legacy Netlify pages surfaced with outdated phone, email and address."
+                                                 },
+                                                 {
+                                                     "query":  "wholesale curtain fabric Lahore price per meter sofa fabric",
+                                                     "query_type":  "Category",
+                                                     "appeared":  false,
+                                                     "domain_cited":  false,
+                                                     "sources_cited":  [
+                                                                           "furniturehub.pk",
+                                                                           "sadatinterior.com",
+                                                                           "sheikhjee.com",
+                                                                           "ichrabazarlahore.pk"
+                                                                       ],
+                                                     "factual_errors":  "None observed; ROMO absent from returned results."
+                                                 },
+                                                 {
+                                                     "query":  "what is Mosha velvet fabric used for GSM upholstery curtain",
+                                                     "query_type":  "Use-Case",
+                                                     "appeared":  false,
+                                                     "domain_cited":  false,
+                                                     "sources_cited":  [
+                                                                           "suppliervelvet.com",
+                                                                           "haoyangfabric.com",
+                                                                           "everintex.com",
+                                                                           "velenatex.com"
+                                                                       ],
+                                                     "factual_errors":  "None observed; ROMO absent from returned results."
+                                                 }
+                                             ]
+                             },
+    "ai_readiness":  {
+                         "summary":  "Strong technical AI readiness: all agentic P0 checks pass, llms.txt and llms-full.txt are live, AI crawler user agents receive identical 200 responses, server-rendered HTML contains 871 homepage words without JS, and local Lighthouse Agentic Browsing scored 3/3 on mobile. The main weakness is entity grounding: legacy Netlify pages with conflicting NAP appear in WebSearch results while the live domain did not surface for brand queries.",
+                         "score":  82,
+                         "citability_score":  76,
+                         "agentic_fraction":  "3/3 (100%, Lighthouse Agentic Browsing, mobile, local run)",
+                         "llms_txt":  "Present (llms.txt 2516 bytes and llms-full.txt 3847 bytes, HTTP 200, Lighthouse check pass)",
+                         "crawlers":  {
+                                          "GPTBot":  "200, no challenge",
+                                          "OAI-SearchBot":  "200, allowed group in robots.txt",
+                                          "ChatGPT-User":  "200, no challenge",
+                                          "ClaudeBot":  "200, no challenge",
+                                          "Claude-SearchBot":  "200, allowed group in robots.txt",
+                                          "Claude-User":  "200, no challenge",
+                                          "PerplexityBot":  "200, allowed group in robots.txt",
+                                          "Perplexity-User":  "200, no challenge",
+                                          "Google-Extended":  "Allowed via User-Agent * group",
+                                          "Google-Agent":  "Allowed via User-Agent * group",
+                                          "Applebot-Extended":  "Allowed via User-Agent * group",
+                                          "CCBot":  "Allowed via User-Agent * group"
+                                      }
+                     }
+}

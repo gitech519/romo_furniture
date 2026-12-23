@@ -1,0 +1,255 @@
+{
+  "romofurnishers.com": {
+    "html_bytes": 130882,
+    "generator": null,
+    "platform_hints": [
+      "Next.js",
+      "Magento"
+    ],
+    "shopify_theme": null,
+    "analytics_marketing": [
+      "GA4 measurement ID",
+      "Meta / OG tags",
+      "Twitter card"
+    ],
+    "ga4_ids": [],
+    "gtm_ids": [],
+    "scripts": 32,
+    "inline_script_bytes": 20124,
+    "stylesheets": 1,
+    "images": 43,
+    "lazy_images": 35,
+    "webp_refs": 461,
+    "iframes": 0,
+    "lang": "en",
+    "h1_count": 1,
+    "h2_count": 5,
+    "h3_count": 11,
+    "canonical": "https://www.romofurnishers.com",
+    "meta_robots": "index, follow",
+    "has_llms_link": false,
+    "has_search": false,
+    "has_cart_link": false,
+    "has_prices_pkr": true
+  },
+  "sheikhjee.com": {
+    "html_bytes": 282170,
+    "generator": null,
+    "platform_hints": [
+      "Shopify"
+    ],
+    "shopify_theme": "{\"name\":\"Copy of Copy of Latest theme for ready to live[...\",\"id\":143063548074,\"schema_name\":\"Impulse\",\"schema_version\":\"7.5.2\",\"theme_store_id\":857,\"role\":\"mai",
+    "analytics_marketing": [
+      "Google Analytics / gtag",
+      "Google Tag Manager",
+      "GA4 measurement ID",
+      "Meta / OG tags",
+      "Twitter card"
+    ],
+    "ga4_ids": [
+      "G-MJ8MBN8CVQ"
+    ],
+    "gtm_ids": [
+      "GTM-MTTWDKKB",
+      "GTM-TMQCJDN"
+    ],
+    "scripts": 71,
+    "inline_script_bytes": 143125,
+    "stylesheets": 7,
+    "images": 22,
+    "lazy_images": 12,
+    "webp_refs": 16,
+    "iframes": 2,
+    "lang": "en",
+    "h1_count": 3,
+    "h2_count": 6,
+    "h3_count": 5,
+    "canonical": "https://www.sheikhjee.com/",
+    "meta_robots": null,
+    "has_llms_link": false,
+    "has_search": true,
+    "has_cart_link": true,
+    "has_prices_pkr": true
+  },
+  "k-linen.com": {
+    "html_bytes": 648102,
+    "generator": null,
+    "platform_hints": [
+      "Shopify",
+      "Magento",
+      "OpenCart"
+    ],
+    "shopify_theme": "{\"name\":\"03 Dec 2026\",\"id\":194410119456,\"schema_name\":\"Vogal\",\"schema_version\":\"v2.0.1\",\"theme_store_id\":null,\"role\":\"main\"}",
+    "analytics_marketing": [
+      "Google Tag Manager",
+      "GA4 measurement ID",
+      "Meta / OG tags",
+      "Twitter card"
+    ],
+    "ga4_ids": [
+      "G-EQBVBP4LXC"
+    ],
+    "gtm_ids": [
+      "GTM-W9FZZMR"
+    ],
+    "scripts": 85,
+    "inline_script_bytes": 176865,
+    "stylesheets": 13,
+    "images": 7,
+    "lazy_images": 4,
+    "webp_refs": 14,
+    "iframes": 2,
+    "lang": "en",
+    "h1_count": 1,
+    "h2_count": 8,
+    "h3_count": 2,
+    "canonical": "https://k-linen.com/",
+    "meta_robots": null,
+    "has_llms_link": false,
+    "has_search": true,
+    "has_cart_link": true,
+    "has_prices_pkr": true
+  },
+  "hbfabrics.pk": {
+    "html_bytes": 454210,
+    "generator": "WordPress 7.1.5",
+    "platform_hints": [
+      "WordPress",
+      "WooCommerce",
+      "Magento"
+    ],
+    "shopify_theme": null,
+    "analytics_marketing": [
+      "Google Analytics / gtag",
+      "Google Tag Manager",
+      "GA4 measurement ID",
+      "Facebook Pixel",
+      "Meta / OG tags",
+      "Twitter card"
+    ],
+    "ga4_ids": [
+      "G-FGREYM4E5X"
+    ],
+    "gtm_ids": [
+      "GTM-MQW77Z5M"
+    ],
+    "scripts": 97,
+    "inline_script_bytes": 52448,
+    "stylesheets": 9,
+    "images": 202,
+    "lazy_images": 0,
+    "webp_refs": 364,
+    "iframes": 1,
+    "lang": "en-US",
+    "h1_count": 1,
+    "h2_count": 13,
+    "h3_count": 8,
+    "canonical": "https://hbfabrics.pk/",
+    "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "has_llms_link": false,
+    "has_search": true,
+    "has_cart_link": true,
+    "has_prices_pkr": true
+  },
+  "furniturehub.pk": {
+    "html_bytes": 486372,
+    "generator": "WordPress 7.0.7",
+    "platform_hints": [
+      "WordPress",
+      "WooCommerce",
+      "Magento"
+    ],
+    "shopify_theme": null,
+    "analytics_marketing": [
+      "Google Analytics / gtag",
+      "Google Tag Manager",
+      "GA4 measurement ID",
+      "Facebook Pixel"
+    ],
+    "ga4_ids": [
+      "G-BDGYS6LKWT"
+    ],
+    "gtm_ids": [
+      "GTM-TDJQK24"
+    ],
+    "scripts": 124,
+    "inline_script_bytes": 54110,
+    "stylesheets": 0,
+    "images": 213,
+    "lazy_images": 0,
+    "webp_refs": 85,
+    "iframes": 1,
+    "lang": "en",
+    "h1_count": 1,
+    "h2_count": 70,
+    "h3_count": 34,
+    "canonical": null,
+    "meta_robots": "max-image-preview:large",
+    "has_llms_link": false,
+    "has_search": true,
+    "has_cart_link": true,
+    "has_prices_pkr": true
+  },
+  "sheraztextile.com": {
+    "html_bytes": 140319,
+    "generator": "WordPress 6.8.13",
+    "platform_hints": [
+      "WordPress",
+      "Elementor"
+    ],
+    "shopify_theme": null,
+    "analytics_marketing": [
+      "GA4 measurement ID"
+    ],
+    "ga4_ids": [],
+    "gtm_ids": [],
+    "scripts": 39,
+    "inline_script_bytes": 9751,
+    "stylesheets": 43,
+    "images": 13,
+    "lazy_images": 7,
+    "webp_refs": 0,
+    "iframes": 0,
+    "lang": "en-US",
+    "h1_count": 1,
+    "h2_count": 6,
+    "h3_count": 4,
+    "canonical": "https://sheraztextile.com/",
+    "meta_robots": "max-image-preview:large",
+    "has_llms_link": false,
+    "has_search": false,
+    "has_cart_link": false,
+    "has_prices_pkr": false
+  },
+  "ktckhantradingco.com": {
+    "html_bytes": 47923,
+    "generator": null,
+    "platform_hints": [
+      "Next.js",
+      "Magento"
+    ],
+    "shopify_theme": null,
+    "analytics_marketing": [
+      "GA4 measurement ID"
+    ],
+    "ga4_ids": [],
+    "gtm_ids": [],
+    "scripts": 13,
+    "inline_script_bytes": 23826,
+    "stylesheets": 1,
+    "images": 10,
+    "lazy_images": 7,
+    "webp_refs": 20,
+    "iframes": 0,
+    "lang": "en",
+    "h1_count": 1,
+    "h2_count": 6,
+    "h3_count": 17,
+    "canonical": null,
+    "meta_robots": "index, follow",
+    "has_llms_link": false,
+    "has_search": true,
+    "has_cart_link": false,
+    "has_prices_pkr": true
+  }
+}

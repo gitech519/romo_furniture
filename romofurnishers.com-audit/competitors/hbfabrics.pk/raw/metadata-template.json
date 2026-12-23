@@ -1,0 +1,23 @@
+{
+  "pages": [
+    {
+      "url": "https://hbfabrics.pk/",
+      "title": "",
+      "description": "",
+      "templated": false,
+      "severity": "none",
+      "cta_phrase": null,
+      "flags": [
+        "missing-metadata"
+      ],
+      "signals": []
+    }
+  ],
+  "pages_checked": 1,
+  "templated_count": 0,
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "site_flags": [],
+  "site_risk": "low",
+  "method": "heuristic"
+}

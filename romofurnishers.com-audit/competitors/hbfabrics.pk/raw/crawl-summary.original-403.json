@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "start_url": "https://hbfabrics.pk/",
+    "canonical_host": "hbfabrics.pk",
+    "pages_crawled": 1,
+    "max_pages": 40,
+    "robots_skipped": 0,
+    "robots_status": "unavailable_4xx",
+    "robots_http_status": 403,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 0,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": false
+  },
+  "summary": {
+    "status_counts": {
+      "403": 1
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": false,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://hbfabrics.pk/",
+        "inlinks": 0
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://hbfabrics.pk/",
+        "inlinks": 0
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://hbfabrics.pk/",
+      "final_url": "https://hbfabrics.pk/",
+      "status": 403,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 0,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    }
+  ]
+}

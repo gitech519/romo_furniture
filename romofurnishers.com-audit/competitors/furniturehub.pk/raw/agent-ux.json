@@ -1,0 +1,29 @@
+{
+  "url": "https://furniturehub.pk/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 45,
+    "real_anchors": 306,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 17,
+    "inputs_without_aria": 34,
+    "inputs_without_label": 3
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 2164,
+    "interactive_nodes": 247,
+    "role_button": 36,
+    "role_link": 209,
+    "role_generic": 201,
+    "unnamed_interactive": 0
+  },
+  "score": 88,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "3 input(s) without an accessible label (-12)"
+  ]
+}

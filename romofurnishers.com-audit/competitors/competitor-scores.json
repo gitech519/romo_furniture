@@ -1,0 +1,503 @@
+{
+  "generated_at": "2026-12-23",
+  "subject": "Competitor SEO audit for romofurnishers.com",
+  "audit_scope": {
+    "own_site": "www.romofurnishers.com (official prior audit, same day)",
+    "competitors": [
+      "https://www.sheikhjee.com/",
+      "https://www.k-linen.com/",
+      "https://hbfabrics.pk/",
+      "https://furniturehub.pk/",
+      "https://sheraztextile.com/",
+      "https://ktckhantradingco.com/"
+    ],
+    "unreachable": [
+      "sadatinterior.com (DNS failure)"
+    ],
+    "not_in_priority_set": [
+      "kintex.com.pk",
+      "novrintextiles.com",
+      "therenov.pk",
+      "thefabricwholesale.com",
+      "roco.pk"
+    ],
+    "weights": [
+      {
+        "key": "technical",
+        "name": "Technical SEO",
+        "weight_percent": 22
+      },
+      {
+        "key": "content",
+        "name": "Content Quality",
+        "weight_percent": 23
+      },
+      {
+        "key": "on_page",
+        "name": "On-Page SEO",
+        "weight_percent": 20
+      },
+      {
+        "key": "schema",
+        "name": "Schema / Structured Data",
+        "weight_percent": 10
+      },
+      {
+        "key": "performance_proxy",
+        "name": "Performance (delivery-signal proxy)",
+        "weight_percent": 10
+      },
+      {
+        "key": "ai_search",
+        "name": "AI Search Readiness",
+        "weight_percent": 10
+      },
+      {
+        "key": "images",
+        "name": "Images",
+        "weight_percent": 5
+      }
+    ]
+  },
+  "method": {
+    "name": "Transparent 7-category competitor proxy rubric (Claude SEO audit weights)",
+    "weights_percent": {
+      "technical": 22,
+      "content": 23,
+      "on_page": 20,
+      "schema": 10,
+      "performance_proxy": 10,
+      "ai_search": 10,
+      "images": 5
+    },
+    "scoring": "Each category is scored 0-100, then weighted. Totals are shown to one decimal and rounded to the nearest whole score.",
+    "anchors": {
+      "90-100": "Excellent: no material gaps in observed checks for this category",
+      "80-89": "Good: isolated gaps, strong foundation",
+      "70-79": "Fair: several observable gaps that limit performance",
+      "55-69": "Weak: multiple material gaps; meaningful rework needed",
+      "0-54": "Poor / blocked: critical gaps (e.g. zero schema, active spam, blocked audit fetchers) or category not implementable with available evidence"
+    },
+    "romo_basis": "Official ROMO audit category scores (same 7 categories and weights) from romofurnishers.com-audit/FULL-AUDIT-REPORT.md; kept as benchmark. Weighted total 78.48 -> official 78/100.",
+    "competitor_basis": "Observable-evidence proxy scored by the same category weights from live checks run 2026-12-23. Not an official Claude SEO scored report for the competitors.",
+    "performance_caveat": "The Performance category is a delivery-signal proxy ONLY (HTML weight, script count, preload hints, native lazy loading, image dimensions, local CLS audit when available). It is NOT Core Web Vitals field data; no CrUX, PSI or DataForSEO data was available.",
+    "keyword_caveat": "Keyword lists come from unmeasured on-site n-gram discovery (search_volume, difficulty_score and current_position remain null). No rankings, traffic, click or backlink data were available.",
+    "entity_caveat": "WebSearch entity notes are a proxy check of public listings/search results, not client-verified NAP data."
+  },
+  "limitations": [
+    "No GSC, GA4, Matomo, Bing Webmaster Tools, DataForSEO, CrUX or PageSpeed Insights API access: no traffic, rankings, search volume, backlink or field Core Web Vitals metrics.",
+    "No data is fabricated: unmeasured numeric keyword fields are null throughout competitor-metrics.json and keyword-discovery.json.",
+    "sheikhjee.com crawl was truncated at 25 requested pages (18 x HTTP 200, 6 x HTTP 429, 1 x HTTP 302); page counts are lower bounds.",
+    "k-linen.com crawl was capped at 40 pages (40 x HTTP 200, crawl truncated by page cap); product-level page check hit HTTP 429 and its Product schema was NOT verified.",
+    "hbfabrics.pk and sheraztextile.com returned HTTP 403 to the skill scripts (AI/audit fetchers) and AI tools; offline page_checks.py + a custom browser-UA fallback crawler were used. Agentic checks and Lighthouse therefore show blocked/403 results for these two sites, not necessarily failures in a normal browser.",
+    "furniturehub.pk crawl was capped at 40 pages; its 3,750 product URLs were counted from a direct sitemap re-check, not all sampled.",
+    "Performance scores for all sites are delivery-signal proxies only; hbfabrics.pk and sheraztextile.com have no lab CLS reading (Lighthouse errored 403).",
+    "sadatinterior.com failed DNS resolution and could not be audited; secondary candidates (kintex.com.pk, novrintextiles.com, therenov.pk, thefabricwholesale.com, roco.pk) were out of the 6-site priority set.",
+    "Screenshots are viewport captures (desktop 1440x900, mobile 390x844), not full-page captures. The skill capture_screenshot.py timed out/failed; Playwright and Chrome-headless fallbacks were used.",
+    "WebSearch entity notes are public-web proxies and unverified; the October 2026 consumer-court complaint reference and review ratings must not be copied into ROMO site content without independent verification."
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "slug": "romofurnishers.com",
+      "score": 78,
+      "weighted_total": 78.48,
+      "confidence": "High (official audit reference)"
+    },
+    {
+      "rank": 2,
+      "slug": "k-linen.com",
+      "score": 76,
+      "weighted_total": 76.21,
+      "confidence": "Medium (crawl capped at 40 pages; product schema unverified due 429)"
+    },
+    {
+      "rank": 3,
+      "slug": "sheikhjee.com",
+      "score": 66,
+      "weighted_total": 65.68,
+      "confidence": "Medium (rate-limited truncated crawl + product page check 429)"
+    },
+    {
+      "rank": 4,
+      "slug": "ktckhantradingco.com",
+      "score": 56,
+      "weighted_total": 55.62,
+      "confidence": "High for technical/on-page checks (complete tiny site); entity/NAP low confidence"
+    },
+    {
+      "rank": 5,
+      "slug": "hbfabrics.pk",
+      "score": 54,
+      "weighted_total": 54.05,
+      "confidence": "Medium (WAF blocked skill/AI tools; fallback sample of 35 pages; agentic/Lighthouse unavailable)"
+    },
+    {
+      "rank": 6,
+      "slug": "furniturehub.pk",
+      "score": 46,
+      "weighted_total": 45.9,
+      "confidence": "Medium-High (40-page crawl; 3,750 products counted via sitemap, not all sampled)"
+    },
+    {
+      "rank": 7,
+      "slug": "sheraztextile.com",
+      "score": 39,
+      "weighted_total": 38.58,
+      "confidence": "High for sampled pages (tiny site, complete published-page crawl); Medium overall due WAF blocking agentic/Lighthouse tools"
+    }
+  ],
+  "sites": [
+    {
+      "slug": "romofurnishers.com",
+      "name": "ROMO Furnishers (benchmark)",
+      "url": "https://www.romofurnishers.com/",
+      "role": "Benchmark - own site (official baseline)",
+      "platform": "Next.js (tech-signals hints)",
+      "business_model": "B2B wholesale furnishing fabrics; Lahore & Karachi showrooms; fabrics only",
+      "websearch_entity_proxy": "Official ROMO audit baseline; exact Lahore and Karachi showroom addresses confirmed in prior audit. Legacy Netlify pages still create NAP conflicts.",
+      "sitemap_urls_recheck": 10,
+      "sitemap_composition": "10 URLs (valid urlset; one crawl-only URL outside sitemap)",
+      "catalog_products_sitemap": "2 product pages (one catalog: CAT 105 Mosha Velvet)",
+      "pages_sampled_ok": 11,
+      "crawl_note": "Complete crawl, 11/11 HTTP 200, 0 errors, 0 broken links.",
+      "confidence": "High (official audit reference)",
+      "basis": "Official ROMO audit category scores (same 7 weights)",
+      "scores": {
+        "technical": 84,
+        "content": 75,
+        "on_page": 80,
+        "schema": 82,
+        "performance_proxy": 70,
+        "ai_search": 78,
+        "images": 75
+      },
+      "evidence": {
+        "technical": "Clean crawl (11/11), HTTPS one-hop, www consolidated, valid robots/sitemap, proper 404, self-canonical, 0 broken links; gaps: HSTS lacks includeSubDomains, CSP weak (unsafe-inline/eval), Permissions-Policy missing, orphan /sofa-fabric-lahore live, one canonicalized product URL decision.",
+        "content": "Clear B2B wholesale copy, dual-city showroom NAP, 8+ fabric types promoted; only one catalog/product family (Mosha Velvet, 2 product pages), thin product detail, avg 456 words, no fabric buying guides.",
+        "on_page": "One H1 per page, unique titles/descriptions, clean heading structure; home meta description 166 chars, H1 wording/internal money-page links can improve.",
+        "schema": "11/11 pages valid JSON-LD: Organization, WebSite, BreadcrumbList, FAQPage, CollectionPage, Product, WebPage, AboutPage, ContactPage; no LocalBusiness/FurnitureStore nodes for showrooms.",
+        "performance_proxy": "131 KB HTML, 32 scripts, 3 preload hints, CLS check passes, WebP references present; first content image lazy, 43/43 home image dimensions missing in static HTML. Official performance score 70 (no field CWV).",
+        "ai_search": "Agentic P0 4/4 pass, P1 3 pass + 2 info; llms.txt and llms-full live; 3/3 Lighthouse Agentic; entity grounding weakened by legacy Netlify NAP conflicts.",
+        "images": "0 missing alt across 85 images; WebP available; 43/43 home image dimensions missing and first image lazy-loaded."
+      },
+      "key_strengths": [
+        "Cleanest crawl/index foundation in the comparison: 0 broken links, unique metadata, valid schema on every page.",
+        "Only audited site with B2B wholesale fabric positioning plus exact Lahore AND Karachi showroom NAP.",
+        "Best AI-readiness stack alongside K-Linen: llms.txt, agentic P0 passes, explanation-rich schema."
+      ],
+      "key_weaknesses": [
+        "Catalog depth: 2 product pages for 1 catalog vs 972-3,750 product pages at e-commerce rivals.",
+        "No fabric-specific buying guides or commercial pages for velvet, sheer, net, chenille, jute, organza, suede, georgette.",
+        "Legacy Netlify NAP conflict, orphan /sofa-fabric-lahore route, 166-char home meta description, missing LocalBusiness schema, weak CSP/HSTS includeSubDomains."
+      ],
+      "weighted_total": 78.48,
+      "rounded_score": 78,
+      "weighted_total_display": "78.5",
+      "rank": 1
+    },
+    {
+      "slug": "sheikhjee.com",
+      "name": "Sheikh Jee Home Furnishings",
+      "url": "https://www.sheikhjee.com/",
+      "role": "Direct competitor - furnishing fabrics & home decor",
+      "platform": "Shopify (Impulse theme v7.5.2)",
+      "business_model": "Retail/showroom + made-to-measure curtains, sofa/upholstery/net-sheer fabrics, home decor; samples & sales consultation",
+      "websearch_entity_proxy": "WebSearch proxy: 3 Lahore locations (Gilgit Block Fortress Stadium; 113 Ferozepur Rd; Discount Showroom 14 Gilgit Block Fortress Stadium); phones +92-333-4670888 / +92-322-424-2222 / +92-333-4000-989; emails sales.sheikhjee@gmail.com / info@SheikhJee.com; no Karachi presence found; listings on exa.ai, LinkedIn, Brick Pakistan.",
+      "sitemap_urls_recheck": 1303,
+      "sitemap_composition": "1,144 products, 123 collections, 18 pages, 15 articles, 2 blogs, 1 agentic discovery",
+      "catalog_products_sitemap": "1,144 product URLs / 123 collections",
+      "pages_sampled_ok": 18,
+      "crawl_note": "25 pages requested: 18 x HTTP 200, 6 x HTTP 429, 1 x HTTP 302; truncated + rate limited; counts are lower bounds.",
+      "confidence": "Medium (rate-limited truncated crawl + product page check 429)",
+      "basis": "Observable-evidence proxy",
+      "scores": {
+        "technical": 72,
+        "content": 78,
+        "on_page": 58,
+        "schema": 35,
+        "performance_proxy": 55,
+        "ai_search": 80,
+        "images": 66
+      },
+      "evidence": {
+        "technical": "Shopify HTTPS, one-hop HTTP->HTTPS, www consolidated, valid cross-host sitemap index, self-canonical, proper 404, 0 broken links observed; weak HSTS (91 days, no includeSubDomains), weak CSP, cookies missing Secure/HttpOnly/SameSite, Referrer-Policy and Permissions-Policy missing; 6 x HTTP 429 rate limits truncated the 25-page crawl (lower-bound data).",
+        "content": "Largest direct fabric taxonomy in the set: 1,144 products, 123 collections, 15 articles, avg 1,169 words/page (median 624); 9/18 pages >=600 words, 3 thin; CQ 93 with AI-pattern score 13 ('elevate your') and repetition 25; retail/made-to-measure angle, no wholesale terms.",
+        "on_page": "3 H1s on every sampled page (two modal headings 'Request a Sample' and 'Consult a sales representative' plus the page heading) and 18 multi-H1 pages; 13/18 titles >60 chars (avg 81.1, max 103); 12/18 descriptions >160 chars (avg 220.5, max 320) and 3 missing; 4 home links without text, generic anchor text; title/description-not-reflected checks fired on 2 of 4 extra pages.",
+        "schema": "Only CollectionPage JSON-LD on 13/18 sampled pages; home page has 0 JSON-LD blocks; no Organization, WebSite, BreadcrumbList or Product/Offer schema observed.",
+        "performance_proxy": "282 KB HTML, 71 scripts, 143 KB inline script, 0 preload hints, first image lazy, CLS audit passes; no field CWV.",
+        "ai_search": "Agentic P0 2 pass + 1 info; P1 3 pass + 2 info; llms.txt 200 (5,666 B) + llms-full 200; index.md 200; OAuth/UCP metadata endpoints 200; Lighthouse Agentic 3/4 (agent-accessibility-tree fail); agent UX 71 due to 16 unlabeled inputs and 3 unnamed interactive nodes; Content-Signal not declared.",
+        "images": "Home: 5/16 content images missing alt (11 empty alt), 8/18 missing dimensions, first image lazy; overall 6 missing alt across 1,089 sampled images (2 pages affected)."
+      },
+      "key_strengths": [
+        "Deepest direct furnishing-fabric catalog and taxonomy: 1,144 products, 123 collections, dedicated sofa fabric, upholstery and net/sheer curtain collections.",
+        "Strong local brand entity with 3 Lahore showrooms and long trading history; 15 articles + 2 blogs.",
+        "Strong agentic infrastructure for a Shopify store: llms.txt, llms-full, index.md, OAuth/UCP discovery endpoints, 3/4 Lighthouse Agentic."
+      ],
+      "key_weaknesses": [
+        "Broken heading semantics: 3 H1s on every page from modal headings; duplicate H1s across the whole site.",
+        "On-page metadata bloat: 13/18 titles >60 chars and 12/18 descriptions >160 chars; 3 missing descriptions.",
+        "Missing Organization/WebSite/Product/Breadcrumb schema on sampled pages (CollectionPage only).",
+        "Weak security headers/cookies and rate limiting (6 x 429 in 25 pages) that blocks crawlers/audits.",
+        "Only Lahore presence in WebSearch proxy; no wholesale/online-fabric positioning found."
+      ],
+      "weighted_total": 65.68,
+      "rounded_score": 66,
+      "weighted_total_display": "65.7",
+      "rank": 3
+    },
+    {
+      "slug": "k-linen.com",
+      "name": "K-Linen",
+      "url": "https://www.k-linen.com/",
+      "role": "Direct competitor - home textiles e-commerce",
+      "platform": "Shopify (Vogal theme)",
+      "business_model": "D2C home textiles: sofa covers, chair covers, bedsheets, curtains, bath, blankets; wholesale page exists",
+      "websearch_entity_proxy": "WebSearch proxy: Karachi-based (2nd Floor, L25/A, FB Area Block 22, Karachi); phones 0313-0009065 / 0340-2744098 / 021-36364455; info@k-linen.com; founded 2016; /pages/wholesale page exists; an October 2026 consumer-court complaint about a jacquard sofa cover appears in search results (UNVERIFIED, do not copy).",
+      "sitemap_urls_recheck": 1089,
+      "sitemap_composition": "972 products, 94 collections, 13 pages, 8 articles, 1 blog, 1 agentic discovery",
+      "catalog_products_sitemap": "972 product URLs / 94 collections",
+      "pages_sampled_ok": 40,
+      "crawl_note": "40 pages crawled, 40 x HTTP 200, truncated by 40-page cap; product page check hit HTTP 429 so Product schema was not verified.",
+      "confidence": "Medium (crawl capped at 40 pages; product schema unverified due 429)",
+      "basis": "Observable-evidence proxy",
+      "scores": {
+        "technical": 78,
+        "content": 80,
+        "on_page": 82,
+        "schema": 70,
+        "performance_proxy": 58,
+        "ai_search": 82,
+        "images": 65
+      },
+      "evidence": {
+        "technical": "HTTPS one-hop, www consolidated, self-canonical, proper 404, valid sitemap index, 0 broken links in 40 pages; TLS Google Trust Services WR1 valid 72 days; weak HSTS (91 days, no includeSubDomains), weak CSP, cookies missing Secure/HttpOnly/SameSite, Referrer-Policy and Permissions-Policy missing; crawl clean (40 x 200) but capped at 40 pages.",
+        "content": "972 products, 94 collections, 13 pages, 8 articles; avg 692 words, 0 thin pages; CQ 94 with 'repetitive' flag (repetition 38); strong buying-guide/collection copy; mostly retail sofa covers/bedding rather than wholesale fabric yardage.",
+        "on_page": "One H1 home, 0 multi-H1, 0 duplicate titles/descriptions in 40 pages; 3 missing meta descriptions (blog index, cart, one collection); 4 utility titles <30 chars; title avg 47.1; description avg 120.2 (shorter but within range); minor heading-level skips on collection pages; links without text flagged.",
+        "schema": "39/40 pages have valid JSON-LD; home has 8 blocks including Organization (Karachi address, phone/contactPoint, sameAs socials), WebSite, BreadcrumbList, CollectionPage, VideoObject; no Product schema observed in sampled pages (product page check was rate-limited 429 and unverified).",
+        "performance_proxy": "648 KB HTML, 85 scripts, 177 KB inline script, 13 stylesheets, 6 preload hints, first image lazy, CLS audit passes; heavy page weight; no field CWV.",
+        "ai_search": "Agentic P0 2 pass + 1 info; P1 3 pass + 2 info; llms.txt 200 (5,768 B) + llms-full 200; index.md 200; OAuth/UCP endpoints 200; Lighthouse Agentic 3/4 (agent-accessibility-tree fail); agent UX 86 (2 unlabeled inputs, 2 unnamed interactive); Content-Signal not declared.",
+        "images": "Home: 1/5 content images missing alt, 2/2 control images missing alt, 1/7 missing dimensions, first image lazy; overall 1 missing alt across 227 sampled images."
+      },
+      "key_strengths": [
+        "Strongest overall competitor: 972 products, 94 collections, 8 articles, 0 thin pages, clean unique metadata on 40 sampled pages.",
+        "Best e-commerce structured data in the set: Organization schema with Karachi address/contactPoint/sameAs on 39/40 pages.",
+        "AI/agent stack as good as ROMO's: llms.txt + llms-full + index.md + OAuth/UCP metadata, Lighthouse 3/4.",
+        "Has a /pages/wholesale page and 'unstitched sofa fabric' collection, showing a bridge from retail into fabric buyers."
+      ],
+      "key_weaknesses": [
+        "Weak transport/security posture: HSTS below 1 year, CSP allows unrestricted scripts, cookies without Secure/HttpOnly/SameSite, no Referrer-Policy/Permissions-Policy.",
+        "Heavy delivery payload: 648 KB HTML, 85 scripts, 177 KB inline JS; first image lazy.",
+        "Image/alt gaps on home (2/2 control images, 1/5 content image) and 1/7 missing dimensions.",
+        "Product schema not verified (429 on product check); no LocalBusiness schema; retail covers/bedding focus, not B2B wholesale yardage.",
+        "An unverified October 2026 consumer-court complaint appears in search results; brand-trust risk to monitor but never copy without verification."
+      ],
+      "weighted_total": 76.21,
+      "rounded_score": 76,
+      "weighted_total_display": "76.2",
+      "rank": 2
+    },
+    {
+      "slug": "hbfabrics.pk",
+      "name": "HB Fabrics Pakistan",
+      "url": "https://hbfabrics.pk/",
+      "role": "Direct competitor - sofa covers, curtains, bedding e-commerce",
+      "platform": "WordPress 7.1.5 + WooCommerce (Yoast)",
+      "business_model": "Retail/D2C online store: curtains (incl. net & velvet), sofa covers, bedding, blankets, cushions, dining chair covers",
+      "websearch_entity_proxy": "WebSearch proxy: Faisalabad-based (Shop 54 Raheem Center / 97-98 Alkaram Feroze Center, Factory Area, Faisalabad); phone 0300-9261856; info@hbfabrics.pk; ratings mixed ~2.5-3.0 with quality complaints (UNVERIFIED public listings); no physical Lahore or Karachi store found.",
+      "sitemap_urls_recheck": 1389,
+      "sitemap_composition": "1,211 products (1,001 + 210), 71 product_cat, 25 posts (17 injected casino spam + 8 legitimate guides), 18 pages, 9 featured items, 5 blocks, 4 categories, 12 product_tag, 32 pa_size, 2 featured_item_category",
+      "catalog_products_sitemap": "1,211 product URLs / 71 product categories",
+      "pages_sampled_ok": 35,
+      "crawl_note": "Skill tools received HTTP 403 (WAF). Fallback crawler sampled 35 pages, all HTTP 200; sitemap count re-checked directly (crawler meta recorded 1,333, direct sitemap index exposes 1,389). Page counts are sampled/lower bounds.",
+      "confidence": "Medium (WAF blocked skill/AI tools; fallback sample of 35 pages; agentic/Lighthouse unavailable)",
+      "basis": "Observable-evidence proxy",
+      "scores": {
+        "technical": 45,
+        "content": 55,
+        "on_page": 62,
+        "schema": 85,
+        "performance_proxy": 45,
+        "ai_search": 30,
+        "images": 62
+      },
+      "evidence": {
+        "technical": "WAF returns HTTP 403 to non-browser/AI/audit fetchers (robots 403, llms 403, Lighthouse 403); High: HTTP does not redirect to HTTPS; www not consolidated; HSTS missing; CSP weak; nosniff + clickjacking headers missing; TLS 31 days; 9 missing meta descriptions, 3 duplicate title groups and 3 duplicate description groups; ACTIVE SPAM: 17 of 25 sitemap posts are indexable casino/gambling pages (meta robots index,follow, self-canonical).",
+        "content": "1,211 products, 71 categories, 8 legitimate high-intent guides (sofa cover designs & prices, bed sheet purchase guide, curtain styles/prices), homepage 2,884 words, sampled avg 956 words, CQ 96 but 'repetitive'; 17 injected casino posts severely damage trust/E-E-A-T and create manual-action risk; retail D2C, no wholesale positioning.",
+        "on_page": "Home title 65 chars (too long), description 133 chars; 14/35 titles >60, 3 <30; 9/35 missing descriptions; 3 duplicate title and 3 duplicate description groups (velvet curtain variants); H1 = 0 on every sampled collection/shop page and H1 = 2 on 5 product/blog/spam pages; 4+ links without text.",
+        "schema": "35/35 pages valid JSON-LD: BreadcrumbList, Organization, WebSite, WebPage, CollectionPage, Article, Person, Product, Offer, AggregateOffer, UnitPriceSpecification, EntryPoint/SearchAction/ReadAction, ImageObject, ListItem; strongest schema coverage in the set (but spam posts also carry Article/Person markup).",
+        "performance_proxy": "454 KB HTML, 97 scripts, 52 KB inline, 202 images with 0 native lazy loading, 364 WebP refs, first image not lazy; no lab CWV because Lighthouse got 403.",
+        "ai_search": "Agentic P0: page-reachable fail + robots-reachable warn + llms-txt info; llms/index.md/404 probes return 403; Lighthouse Agentic 0/7 errored 403; WAF blocks agent/crawler infrastructure; agent UX 76 (1 unlabeled input, 12 unnamed interactive nodes); no Content-Signal evidence.",
+        "images": "Home: 200 content images, 0 missing alt, 1 empty alt, 110/202 images missing dimensions, first image not lazy; overall 78 missing alt across 1,110 images on 35 pages (size-chart page 27/31 missing)."
+      },
+      "key_strengths": [
+        "Deepest retail home-textile catalog: 1,211 products and 71 product categories.",
+        "Best JSON-LD coverage and depth in the set (35/35 pages with Product/Offer/Organization/Breadcrumb/SearchAction).",
+        "8 relevant commercial buying guides with prices and how-to content; strong product/category content depth.",
+        "Good image alt coverage on core pages and WebP usage."
+      ],
+      "key_weaknesses": [
+        "CRITICAL: 17 casino/betting spam posts are indexable and in the XML sitemap (68% of posts) - possible hack/parasite SEO; urgent remediation needed.",
+        "High: HTTP does not redirect to HTTPS; no HSTS; weak CSP; missing nosniff/clickjacking; TLS expires in 31 days.",
+        "WAF 403 blocks AI/agent/audit fetchers; no llms.txt; agent readiness not established.",
+        "Zero H1 on sampled collection/shop pages; metadata duplication and 9 missing descriptions.",
+        "No B2B/wholesale positioning; retail D2C."
+      ],
+      "weighted_total": 54.05,
+      "rounded_score": 54,
+      "weighted_total_display": "54.1",
+      "rank": 5
+    },
+    {
+      "slug": "furniturehub.pk",
+      "name": "FurnitureHub.pk",
+      "url": "https://furniturehub.pk/",
+      "role": "Adjacent competitor - furniture with curtain/sofa fabric range",
+      "platform": "WordPress 7.0.7 + WooCommerce",
+      "business_model": "Retail furniture + curtains/sofa fabric designs; Lahore store + online delivery",
+      "websearch_entity_proxy": "WebSearch proxy: Lahore (52 B-1 PIA Society near Wapda Town roundabout; +92-320-1113475; furniturehubpk@gmail.com); Google Maps 4.3 from 153 reviews; founded Sep 2013; ~3,750 products; another listing at 62 Madina Tower, Ferozepur Road + 0323 4876011. UNVERIFIED public listings.",
+      "sitemap_urls_recheck": 3966,
+      "sitemap_composition": "3,750 products (2,000 + 1,750), 62 posts, 19 pages, 95 product_cat, 40 other URLs (taxonomies, portfolio, team, testimonials, promotions)",
+      "catalog_products_sitemap": "3,750 product URLs / 95 product-category URLs",
+      "pages_sampled_ok": 38,
+      "crawl_note": "40 pages requested: 38 x HTTP 200, 2 x HTTP 404; truncated by page cap; sitemap meta recorded 3,862, direct re-check found 3,966 URLs.",
+      "confidence": "Medium-High (40-page crawl; 3,750 products counted via sitemap, not all sampled)",
+      "basis": "Observable-evidence proxy",
+      "scores": {
+        "technical": 46,
+        "content": 66,
+        "on_page": 42,
+        "schema": 0,
+        "performance_proxy": 38,
+        "ai_search": 58,
+        "images": 52
+      },
+      "evidence": {
+        "technical": "No HSTS, no CSP, no nosniff, no clickjacking/frame protection, no Referrer-Policy, no Permissions-Policy; TLS Let's Encrypt valid 46 days; robots.txt points to /sitemap_index.xml which returns 404 while real /wp-sitemap.xml works; 2 crawled URLs (/collections/mattress, /collections/mattress/al-khair) return 404; 72 broken internal links; missing canonical; 37/40 missing descriptions; 0/38 JSON-LD.",
+        "content": "Huge furniture catalog (3,750 products, 62 posts, 19 pages) with 40 sampled pages avg 1,082 words and 22/38 pages >=600 words; CQ 86 (filler 6, AI pattern 7, density 0.665); 6 thin pages; strong price/product coverage but furniture-first, fabric/curtain range small (3 curtain categories + sofa-fabric-designs); 38/38 sampled pages missing meta descriptions.",
+        "on_page": "Home title 75 chars, no meta description, missing canonical; 12/40 titles <30 and 5 >60; 12 pages multi-H1 (category pages have 4-8 H1s, e.g. semi-classic-beds 8, classic-beds 7); 2 pages H1=0; 0/38 JSON-LD; 72 broken internal links; title relevance 1.0 home but boilerplate category templates.",
+        "schema": "0 JSON-LD blocks on 38/40 sampled pages (0% schema coverage).",
+        "performance_proxy": "486 KB HTML, 124 scripts, 54 KB inline JS, 213 images with 0 lazy loading, 170/209 home images missing dimensions, 14/28 control images missing alt; mobile lab CLS 0.83 fails the 0.1 threshold; 1/2 Lighthouse Agentic audits pass.",
+        "ai_search": "Agentic P0 2 pass + 1 info; P1 2 pass + 3 info; llms.txt 404 and index.md 404; no Organization/WebSite schema; Lighthouse Agentic 1/2 (agent-accessibility-tree pass, CLS fail); agent UX 88 (3 unlabeled inputs); no Content-Signal.",
+        "images": "Home: 209 images, 0 content missing alt, 14/28 control images missing alt, 93 decorative empty alt, 170 missing dimensions; first image not lazy; WebP refs 85; no native lazy loading across 213 images."
+      },
+      "key_strengths": [
+        "Largest catalog in the audited set: 3,750 products with visible PKR pricing and 62 blog posts.",
+        "Real Lahore retail footprint and review/location signals via WebSearch proxy; same-day-delivery Lahore category.",
+        "Good ALT coverage on content images; image-heavy retail merchandising."
+      ],
+      "key_weaknesses": [
+        "Zero structured data across 38 sampled pages (no Organization, Product, Breadcrumb, WebSite schema).",
+        "Zero meta descriptions on all 38 sampled pages; missing canonicals; robots.txt sitemap URL is a 404.",
+        "72 broken internal links and 2 sitemap URLs returning 404; 12 pages with multiple H1s (up to 8).",
+        "No HSTS/CSP/framing/nosniff/referrer/permissions headers; TLS 46 days.",
+        "No ai-readiness: llms.txt 404; agentic 58; mobile CLS 0.83 fail; 170/209 home images missing dimensions.",
+        "Not a fabric wholesaler: furniture-first, small curtain/sofa fabric footprint relative to catalog."
+      ],
+      "weighted_total": 45.9,
+      "rounded_score": 46,
+      "weighted_total_display": "45.9",
+      "rank": 6
+    },
+    {
+      "slug": "sheraztextile.com",
+      "name": "Sheraz Textile",
+      "url": "https://sheraztextile.com/",
+      "role": "B2B textile manufacturer (brochure site, no online catalog)",
+      "platform": "WordPress 6.8.13 + Elementor",
+      "business_model": "B2B home-textile fabrics & made-ups manufacturer/weaver: greige, hospitality/healthcare linen, kitchen/table linen, organic bedding; factory in Karachi",
+      "websearch_entity_proxy": "WebSearch proxy / site: Karachi-based weaving unit at Plot C-11, S.I.T.E, Karachi near Habib Bank Chowrangi; info@sheraztextile.com; +923004167147; since 2015; claims Japanese Toyota 810 air-jet looms, 6 million meters/year capacity, 4-point American Fabric Inspection (self-reported on own site, unverified).",
+      "sitemap_urls_recheck": 18,
+      "sitemap_composition": "WordPress sitemap index exposes 18 URLs across 4 child maps: 13 published pages, 2 Elementor header/footer templates (HTTP 200, indexable, duplicate title), 2 MetForm entries (HTTP 200, noindex,nofollow), 1 author archive (HTTP 200, exposes email-style username)",
+      "catalog_products_sitemap": "0 product pages (brochure site; no e-commerce catalog)",
+      "pages_sampled_ok": 14,
+      "crawl_note": "Fallback crawler (skill tools got 403) crawled 14 unique reachable pages (15 records incl. duplicate home), all HTTP 200; direct sitemap re-check found 18 URLs. Tiny site, so coverage is effectively complete for published pages.",
+      "confidence": "High for sampled pages (tiny site, complete published-page crawl); Medium overall due WAF blocking agentic/Lighthouse tools",
+      "basis": "Observable-evidence proxy",
+      "scores": {
+        "technical": 42,
+        "content": 48,
+        "on_page": 40,
+        "schema": 0,
+        "performance_proxy": 55,
+        "ai_search": 28,
+        "images": 40
+      },
+      "evidence": {
+        "technical": "High: HTTP does not redirect to HTTPS; www not consolidated; HSTS missing; CSP weak; nosniff + clickjacking missing; TLS valid 75 days; WAF returns 403 to AI/audit fetchers (robots 403); sitemap exposes low-value/utility URLs (2 Elementor templates, 2 noindex MetForm forms, author archive); author archive HTTP 200 exposes email-style username.",
+        "content": "Clear B2B manufacturer positioning with process pages (weaving, stitching, packaging, quality control) and fabric categories (greige, hospitality/healthcare, kitchen/table, organic bedding); only 12 inner published pages + home (14 unique sampled incl. author archive), 12/15 sampled records thin (<300 words, avg 249), no product data/spec sheets/certifications/prices; home title 31 chars brand-stutter; all 14 unique sampled pages missing meta descriptions (15/15 records).",
+        "on_page": "All 12 inner published pages have H1 = 0 (home and the author archive each have 1 H1); titles avg 31.7 chars (5 <30), home title 'Sheraz Textile – Sheraz Textile'; heading-level skip 3 on home; 14/14 unique pages missing meta descriptions (15/15 records); missing OG; link without text (LinkedIn) on 4/4 extra pages.",
+        "schema": "0 JSON-LD blocks on all 14 unique sampled pages (Organization, WebSite, Breadcrumb, Product/Service, LocalBusiness all absent).",
+        "performance_proxy": "141 KB HTML, 39 scripts, 43 stylesheets, 7/13 home images lazy, no WebP, first image not lazy, 2/13 images missing dimensions; no lab CWV because Lighthouse got 403.",
+        "ai_search": "Agentic P0: page-reachable fail + robots-reachable warn; llms.txt/index.md/404 probes return 403; Lighthouse Agentic 0/7 errored 403; WAF blocks agents; no JSON-LD/OG; agent UX 97 (only 1 unnamed interactive); clean readable text.",
+        "images": "69 images total, 52 missing alt across 15 pages (8/13 empty alt on home); 2/13 home images missing dimensions; no WebP; no OG image."
+      },
+      "key_strengths": [
+        "Genuine B2B manufacturer niche with credible process narrative and factory contact details.",
+        "Own-site proof points (looms, capacity, inspection system) give E-E-A-T raw material if properly marked up and sourced.",
+        "Clean, light pages and strong UX/accessibility semantics (agent UX 97, CQ 92)."
+      ],
+      "key_weaknesses": [
+        "All 12 inner published pages lack H1; all 14 unique sampled pages missing meta descriptions (15/15 records); 0 JSON-LD; 0 OG tags; no schema at all.",
+        "12/15 sampled records are thin (<300 words); no catalog/products/prices/spec sheets/blog.",
+        "High HTTP->HTTPS redirect failure; no HSTS; weak CSP; www not consolidated; WAF 403 blocks AI/Lighthouse.",
+        "Sitemap/index pollution: 2 indexable Elementor templates with duplicate title, 2 noindex form URLs, 1 author archive exposing an email-style username.",
+        "Zero direct overlap with ROMO's sofa/curtain fabric wholesale search terms today."
+      ],
+      "weighted_total": 38.58,
+      "rounded_score": 39,
+      "weighted_total_display": "38.6",
+      "rank": 7
+    },
+    {
+      "slug": "ktckhantradingco.com",
+      "name": "KTC Khan Trading Co",
+      "url": "https://ktckhantradingco.com/",
+      "role": "Emerging B2B upholstery/sofa cover storefront (catalog in preparation)",
+      "platform": "Next.js-style headless storefront (tech-signals hints Next.js)",
+      "business_model": "B2B-leaning catalog: upholstery fabric, sofa covers, cushion covers, foam & cushioning, fabric samples, accessories, made-to-measure, project quote",
+      "websearch_entity_proxy": "Not reliably verified via WebSearch proxy: results mixed with unrelated China/Pakistan 'Khan Trading Company' entities; no verified NAP for this exact domain should be assumed.",
+      "sitemap_urls_recheck": 7,
+      "sitemap_composition": "7 URLs: home, /shop, /custom, /measurement-guide, /fabric-calculator, /reach-us, /about-us (urlset, not declared in robots.txt; robots allows all, disallows account/cart/checkout/admin)",
+      "catalog_products_sitemap": "0 product URLs; /shop states 'Our collection is being prepared'",
+      "pages_sampled_ok": 14,
+      "crawl_note": "Complete crawl: 14 URLs (7 sitemap statics + /account (robots-disallowed) + 6 /shop?category= variants), all HTTP 200, 0 errors, 0 broken links.",
+      "confidence": "High for technical/on-page checks (complete tiny site); entity/NAP low confidence",
+      "basis": "Observable-evidence proxy",
+      "scores": {
+        "technical": 76,
+        "content": 40,
+        "on_page": 62,
+        "schema": 0,
+        "performance_proxy": 72,
+        "ai_search": 62,
+        "images": 78
+      },
+      "evidence": {
+        "technical": "Best security headers in the set: HSTS max-age=31536000 + includeSubDomains, clean CSP with no issues, nosniff, X-Frame-Options DENY, Referrer-Policy no-referrer, Permissions-Policy present; HTTPS one-hop; only redirect gap: www host resolves 200 without consolidating to non-www; 0 broken links; 0 crawl errors; canonical absent on home and 11 other URLs (only /about-us and /reach-us self-canonical); robots.txt allows all but does not declare its sitemap; /shop?category= variants are indexable without canonicals.",
+        "content": "Storefront shell with polished B2B copy and helpful planning tools (fabric calculator, measurement guide, custom quote flow); catalog is empty ('Our collection is being prepared'), 12/14 pages are <300 words (avg 170), no products, prices, proof, testimonials or NAP; CQ 90/UX 100 on thin content.",
+        "on_page": "Home title 32 chars 'KTC Khan Trading Co · Storefront'; meta description 129 chars on 12 URLs and 200 chars on /about-us; 1 H1 on 13/14 pages (/account H1=0, 33 words); 4 URLs share the title 'KTC Khan Trading Co · Storefront' and 7 URLs (/shop + 6 category variants) share 'The collection · KTC Khan Trading Co' and one meta description (2 duplicate title groups, 1 description group); canonical missing on home + 11 URLs; missing OG.",
+        "schema": "0 JSON-LD blocks on all 14 pages (no Organization, WebSite, Product, Breadcrumb schema).",
+        "performance_proxy": "48 KB HTML, 13 scripts, 24 KB inline, 1 stylesheet, 10 images with 7 lazy, 20 WebP refs, 2 preload hints, CLS audit passes; lightweight shell but no field CWV.",
+        "ai_search": "Agentic P0 2 pass + 1 info; P1 2 pass + 3 info; llms.txt 404 and index.md 404; no JSON-LD/Organization; Lighthouse Agentic 2/2; agent UX 100; server-rendered 501 words; robots has appropriate private-path disallows but no AI groups.",
+        "images": "0 missing alt and 0 missing dimensions across 39 images on 14 pages; 7/10 home images lazy, first not lazy; 20 WebP refs; no OG image."
+      },
+      "key_strengths": [
+        "Best technical/security/accessibility baseline of the six competitors: clean CSP/HSTS, Lighthouse 2/2, UX 100, 0 missing alt/dimensions.",
+        "Smart B2B utility content ideas: fabric calculator, measurement guide, custom/quote flow.",
+        "Lightweight Next.js shell (48 KB HTML) and clean crawl."
+      ],
+      "key_weaknesses": [
+        "Catalog is empty: 0 product URLs, 'Our collection is being prepared' - no commercial content to rank.",
+        "12/14 pages thin (<300 words); tiny 7-URL sitemap.",
+        "0 structured data; canonical missing on 12/14 URLs; missing OG tags; duplicated titles/meta across core pages and 7 shop/category URLs.",
+        "No llms.txt/index.md; no reviews, NAP, prices, proof or location signals; entity verification low.",
+        "www not consolidated."
+      ],
+      "weighted_total": 55.62,
+      "rounded_score": 56,
+      "weighted_total_display": "55.6",
+      "rank": 4
+    }
+  ]
+}

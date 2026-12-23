@@ -1,0 +1,1339 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC or DataForSEO for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "online in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 16,
+      "relevance_score": 250.13,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bath",
+        "https://k-linen.com/collections/bath-bathmat",
+        "https://k-linen.com/collections/bath-bathrobe",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-blanket",
+        "https://k-linen.com/collections/bedding-comforters-amp-fillings",
+        "https://k-linen.com/collections/bedsheet-set",
+        "https://k-linen.com/collections/children",
+        "https://k-linen.com/collections/clothing",
+        "https://k-linen.com/collections/curtain",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/jacquard-bedsheet"
+      ]
+    },
+    {
+      "keyword": "across pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 17,
+      "doc_frequency": 17,
+      "relevance_score": 133.88,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/cotton-bedsheet",
+        "https://k-linen.com/collections/curtain",
+        "https://k-linen.com/collections/fitted-sheets",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "chair covers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 6,
+      "relevance_score": 82.5,
+      "cluster": "covers",
+      "urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/buy5get20off",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "sofa covers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 7,
+      "relevance_score": 78.38,
+      "cluster": "covers",
+      "urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/buy5get20off",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "covers in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 66.41,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "delivered across pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 41.4,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "delivered across",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 36.0,
+      "cluster": "across",
+      "urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "sofa cover",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 32.0,
+      "cluster": "cover",
+      "urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "sets online",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 30.38,
+      "cluster": "online",
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-wedding-bells",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/hotel-collection",
+        "https://k-linen.com/collections/jacquard-bedsheet"
+      ]
+    },
+    {
+      "keyword": "chair cover",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 24.5,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/curved-chair-cover",
+        "https://k-linen.com/collections/jacquard-chair-cover"
+      ]
+    },
+    {
+      "keyword": "bedsheet sets",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "sets",
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedsheet-set",
+        "https://k-linen.com/collections/cotton-bedsheet",
+        "https://k-linen.com/collections/hotel-collection"
+      ]
+    },
+    {
+      "keyword": "bedsheets in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 18.11,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/cotton-bedsheet",
+        "https://k-linen.com/collections/fitted-sheets"
+      ]
+    },
+    {
+      "keyword": "accessories online",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "online",
+      "urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/bath",
+        "https://k-linen.com/collections/children"
+      ]
+    },
+    {
+      "keyword": "chair pads",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/accessories-chair-pads"
+      ]
+    },
+    {
+      "keyword": "flora jacquard",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "jacquard",
+      "urls": [
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "fitted bedsheets",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.0,
+      "cluster": "bedsheets",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/fitted-sheets"
+      ]
+    },
+    {
+      "keyword": "textiles in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 14.66,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/all"
+      ]
+    },
+    {
+      "keyword": "shop bohemian print",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "shop",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "dining chair covers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "covers",
+      "urls": [
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "flora jacquard sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "jacquard",
+      "urls": [
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "floral jacquard dining",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "jacquard",
+      "urls": [
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "jacquard dining chair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "bohemian print",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "bohemian",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "boho patterns",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "patterns",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "shop bohemian",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "shop",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "shop premium",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "shop",
+      "urls": [
+        "https://k-linen.com/collections/accessories-chair-pads",
+        "https://k-linen.com/collections/bath-bathmat",
+        "https://k-linen.com/collections/bath-towels",
+        "https://k-linen.com/collections/bedsheet-set"
+      ]
+    },
+    {
+      "keyword": "bedding sets",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 11.25,
+      "cluster": "sets",
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-wedding-bells"
+      ]
+    },
+    {
+      "keyword": "bed skirts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "bed",
+      "urls": [
+        "https://k-linen.com/collections/bed-skirts"
+      ]
+    },
+    {
+      "keyword": "dining chair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "floral jacquard",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "jacquard",
+      "urls": [
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "hotel collection",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "hotel",
+      "urls": [
+        "https://k-linen.com/collections/hotel-collection"
+      ]
+    },
+    {
+      "keyword": "jacquard dining",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "jacquard",
+      "urls": [
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "keyword": "jacquard sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "jacquard",
+      "urls": [
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "bohemian turkish chair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "curved chair cover",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/curved-chair-cover"
+      ]
+    },
+    {
+      "keyword": "flora shape sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "sofa",
+      "urls": [
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "turkish chair covers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "covers",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "covers online",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 10.5,
+      "cluster": "online",
+      "urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/cushion-cover"
+      ]
+    },
+    {
+      "keyword": "bedding sets online",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "online",
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-wedding-bells"
+      ]
+    },
+    {
+      "keyword": "blankets in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/collections/bedding-blanket",
+        "https://k-linen.com/collections/fleece-blanket"
+      ]
+    },
+    {
+      "keyword": "store in pakistan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "pakistan",
+      "urls": [
+        "https://k-linen.com/collections/bath-towels",
+        "https://k-linen.com/collections/cushion-cover"
+      ]
+    },
+    {
+      "keyword": "bath sheets",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "bath",
+      "urls": [
+        "https://k-linen.com/collections/bath-sheet"
+      ]
+    },
+    {
+      "keyword": "bohemian chair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover"
+      ]
+    },
+    {
+      "keyword": "bohemian fitted",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "bohemian",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-fitted-sheet"
+      ]
+    },
+    {
+      "keyword": "bohemian sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "sofa",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "bohemian turkish",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "bohemian",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    },
+    {
+      "keyword": "curved chair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/curved-chair-cover"
+      ]
+    },
+    {
+      "keyword": "flora shape",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "shape",
+      "urls": [
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "shape sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "sofa",
+      "urls": [
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "keyword": "turkish chair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "chair",
+      "urls": [
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does across pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/cotton-bedsheet",
+        "https://k-linen.com/collections/curtain",
+        "https://k-linen.com/collections/fitted-sheets",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "What is across pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/cotton-bedsheet",
+        "https://k-linen.com/collections/curtain",
+        "https://k-linen.com/collections/fitted-sheets",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "How does online in pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bath",
+        "https://k-linen.com/collections/bath-bathmat",
+        "https://k-linen.com/collections/bath-bathrobe",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-blanket",
+        "https://k-linen.com/collections/bedding-comforters-amp-fillings",
+        "https://k-linen.com/collections/bedsheet-set",
+        "https://k-linen.com/collections/children",
+        "https://k-linen.com/collections/clothing",
+        "https://k-linen.com/collections/curtain",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/jacquard-bedsheet"
+      ]
+    },
+    {
+      "question": "What is online in pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bath",
+        "https://k-linen.com/collections/bath-bathmat",
+        "https://k-linen.com/collections/bath-bathrobe",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-blanket",
+        "https://k-linen.com/collections/bedding-comforters-amp-fillings",
+        "https://k-linen.com/collections/bedsheet-set",
+        "https://k-linen.com/collections/children",
+        "https://k-linen.com/collections/clothing",
+        "https://k-linen.com/collections/curtain",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/jacquard-bedsheet"
+      ]
+    },
+    {
+      "question": "How does delivered across pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "How does delivered across work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "What is delivered across pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "What is delivered across?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/fleece-blanket",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "How does covers in pakistan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "question": "How does sofa covers work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/buy5get20off",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "question": "What is covers in pakistan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "question": "What is sofa covers?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/buy5get20off",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "question": "How does chair covers work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/buy5get20off",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "What is chair covers?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all",
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/buy5get20off",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ]
+    },
+    {
+      "question": "How does sofa cover work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    },
+    {
+      "question": "What is sofa cover?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "online in pakistan",
+      "page_count": 11,
+      "urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/bath",
+        "https://k-linen.com/collections/bath-bathmat",
+        "https://k-linen.com/collections/bath-sheet",
+        "https://k-linen.com/collections/bed-skirts",
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-comforters-amp-fillings",
+        "https://k-linen.com/collections/bedsheet-set",
+        "https://k-linen.com/collections/children",
+        "https://k-linen.com/collections/clothing",
+        "https://k-linen.com/collections/jacquard-bedsheet"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "covers in pakistan",
+      "page_count": 7,
+      "urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/duvet-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "sofa covers",
+      "page_count": 5,
+      "urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "chair covers",
+      "page_count": 4,
+      "urls": [
+        "https://k-linen.com/collections/all-chair-covers",
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/bohemian-turkish-chair-covers",
+        "https://k-linen.com/collections/floral-jacquard-dining-chair-covers"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sets online",
+      "page_count": 4,
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-wedding-bells",
+        "https://k-linen.com/collections/hotel-collection",
+        "https://k-linen.com/collections/jacquard-bedsheet"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "sofa cover",
+      "page_count": 4,
+      "urls": [
+        "https://k-linen.com/collections/all-sofa-covers",
+        "https://k-linen.com/collections/bohemian-sofa-cover",
+        "https://k-linen.com/collections/flora-jacquard-sofa-cover",
+        "https://k-linen.com/collections/flora-l-shape-sofa-cover"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "accessories online",
+      "page_count": 3,
+      "urls": [
+        "https://k-linen.com/collections/accessories",
+        "https://k-linen.com/collections/bath",
+        "https://k-linen.com/collections/children"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bedsheets in pakistan",
+      "page_count": 3,
+      "urls": [
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/cotton-bedsheet",
+        "https://k-linen.com/collections/fitted-sheets"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bedding sets",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-wedding-bells"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bedding sets online",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bedding",
+        "https://k-linen.com/collections/bedding-wedding-bells"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bedsheet sets",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bedsheet-set",
+        "https://k-linen.com/collections/hotel-collection"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "blankets in pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bedding-blanket",
+        "https://k-linen.com/collections/fleece-blanket"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "chair cover",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bohemian-chair-cover",
+        "https://k-linen.com/collections/curved-chair-cover"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "fitted bedsheets",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bohemian-fitted-sheet",
+        "https://k-linen.com/collections/fitted-sheets"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "online store",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bath-towels",
+        "https://k-linen.com/collections/cushion-cover"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "store in pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/collections/bath-towels",
+        "https://k-linen.com/collections/cushion-cover"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "textiles in pakistan",
+      "page_count": 2,
+      "urls": [
+        "https://k-linen.com/",
+        "https://k-linen.com/collections/all"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

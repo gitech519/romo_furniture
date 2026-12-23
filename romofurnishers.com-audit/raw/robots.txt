@@ -1,0 +1,14 @@
+User-Agent: *
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: Claude-SearchBot
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+Host: https://www.romofurnishers.com
+Sitemap: https://www.romofurnishers.com/sitemap.xml

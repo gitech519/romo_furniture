@@ -1,0 +1,19 @@
+{
+  "filler_score": 6,
+  "ai_pattern_score": 7,
+  "information_density": 0.665,
+  "repetition_score": 18,
+  "overall_quality": 86,
+  "flags": [],
+  "matches": {
+    "filler": [
+      "when it comes to"
+    ],
+    "ai_patterns": [
+      "moreover,",
+      "furthermore,"
+    ]
+  },
+  "tokens": 4284,
+  "unique_tokens": 1025
+}

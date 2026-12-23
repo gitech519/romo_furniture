@@ -1,0 +1,29 @@
+{
+  "url": "https://www.romofurnishers.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 18,
+    "real_anchors": 52,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 11,
+    "inputs_without_aria": 1,
+    "inputs_without_label": 1
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 992,
+    "interactive_nodes": 67,
+    "role_button": 17,
+    "role_link": 49,
+    "role_generic": 44,
+    "unnamed_interactive": 0
+  },
+  "score": 96,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": [
+    "1 input(s) without an accessible label (-4)"
+  ]
+}

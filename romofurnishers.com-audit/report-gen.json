@@ -1,0 +1,20 @@
+{
+  "report_type": "full",
+  "domain": "romofurnishers.com",
+  "files": [
+    "SEO-Audit-Report-romofurnishers.com-full.html",
+    "SEO-Audit-Report-romofurnishers.com-20261223-2142.xlsx"
+  ],
+  "error": "weasyprint is required for PDF generation. WeasyPrint is installed but could not load its system libraries (Pango, GObject). Install GTK/Pango with MSYS2: `pacman -S mingw-w64-ucrt-x86_64-pango`. Details: cannot load library 'libgobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'libgobject-2.0-0'",
+  "validation": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "checks_run": 7
+  },
+  "review": {
+    "issues": [],
+    "notes": [],
+    "status": "PASS"
+  }
+}

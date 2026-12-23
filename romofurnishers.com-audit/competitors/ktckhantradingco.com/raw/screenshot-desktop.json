@@ -1,0 +1,18 @@
+{
+  "captures": [
+    {
+      "url": "https://ktckhantradingco.com/",
+      "output": "C:\\romo-furnishers\\romofurnishers.com-audit\\competitors\\ktckhantradingco.com\\screenshots\\ktckhantradingco_com_desktop.png",
+      "viewport": "desktop",
+      "success": true,
+      "sandbox": true,
+      "error": null,
+      "full_page": false,
+      "scroll_through": null,
+      "scroll_timed_out": false,
+      "settle": null,
+      "hide_overlays": false,
+      "overlays_hidden": null
+    }
+  ]
+}

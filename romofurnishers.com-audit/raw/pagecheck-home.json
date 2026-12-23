@@ -1,0 +1,130 @@
+{
+  "url": "https://www.romofurnishers.com/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Wholesale Sofa and Curtain Fabric in Pakistan by ROMO",
+    "title_length": 53,
+    "title_count": 1,
+    "meta_description": "Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi.",
+    "meta_description_length": 166,
+    "h1": [
+      "Wholesale Sofa Fabric and Curtain Fabric for Every Business Need."
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://www.romofurnishers.com",
+    "canonical_status": "self",
+    "canonical_note": "differs from the page URL only by a trailing slash, treated as self-referencing",
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 43,
+      "content_total": 18,
+      "control_total": 25,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 43,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 51,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 31,
+      "query_params": []
+    },
+    "html_bytes": 130882,
+    "dom": {
+      "nodes": 598,
+      "max_depth": 12,
+      "max_children": 36,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Wholesale Sofa and Curtain Fabric in Pakistan by ROMO",
+      "og:description": "Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi.",
+      "og:url": "https://www.romofurnishers.com",
+      "og:site_name": "ROMO Furnishers",
+      "og:locale": "en_PK",
+      "og:image": "https://www.romofurnishers.com/Gallery/Romo%20Sofa.webp",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "ROMO Furnishers wholesale furnishing fabric collection",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 2,
+    "jsonld_invalid": 0,
+    "word_count": 9,
+    "words_measured": true,
+    "title_relevance": 0.33,
+    "description_relevance": 0.05
+  },
+  "findings": [
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "166 characters: Wholesale sofa & curtain fabric in Pakistan. Mosha Velvet CAT 105, 220 GSM in 36 shades. Velvet, Sheer, Chenille, Jute, Organza & Suede. Ready stock Lahore & Karachi."
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "43 of 43 images: /_next/image?url=%2Flogo.webp&w=1600&q=75, /_next/image?url=%2Ffabrics%2Fvelvet.webp&w=1600&q=75, /_next/image?url=%2Ffabrics%2Fsheer.webp&w=1600&q=75, /_next/image?url=%2Ffabrics%...",
+      "count": 43
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on /_next/image?url=%2Ffabrics%2Fvelvet.webp&w=1600&q=75"
+    },
+    {
+      "id": "thin-content",
+      "severity": "Medium",
+      "message": "The page has fewer than 200 words of visible body text. Google has no minimum word count, so this is not a ranking rule. Check that the page fully answers what a visitor came for.",
+      "evidence": "9 words of visible body text"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 4,
+    "Low": 0,
+    "total": 4,
+    "checks_run": 49
+  }
+}

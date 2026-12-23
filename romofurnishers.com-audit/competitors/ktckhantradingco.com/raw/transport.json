@@ -1,0 +1,126 @@
+{
+  "url": "https://ktckhantradingco.com/",
+  "host": "ktckhantradingco.com",
+  "tls": {
+    "host": "ktckhantradingco.com",
+    "port": 443,
+    "connected_ip": "66.29.148.111",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "ktckhantradingco.com",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "YR2",
+      "organization": "Let's Encrypt"
+    },
+    "not_before": "2026-12-08T10:55:02Z",
+    "not_after": "2027-03-08T10:55:01Z",
+    "days_until_expiry": 74,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "ktckhantradingco.com",
+      "www.ktckhantradingco.com"
+    ],
+    "san_count": 2,
+    "covers_host": true,
+    "sibling_host": "www.ktckhantradingco.com",
+    "covers_sibling": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256
+  },
+  "headers": {
+    "url": "https://ktckhantradingco.com/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=31536000; includeSubDomains",
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "The preload directive is missing."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": []
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": []
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": "DENY",
+      "frame_ancestors": true,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": true,
+      "value": "no-referrer",
+      "ok": true
+    },
+    "permissions_policy": {
+      "present": true,
+      "feature_policy_present": false
+    },
+    "cookies": []
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://ktckhantradingco.com/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://ktckhantradingco.com/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://ktckhantradingco.com/",
+      "error": null
+    },
+    "www": {
+      "host": "ktckhantradingco.com",
+      "sibling_host": "www.ktckhantradingco.com",
+      "host_final_url": "https://ktckhantradingco.com/",
+      "sibling_final_url": "https://www.ktckhantradingco.com/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": false,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "www-not-consolidated",
+      "severity": "Medium",
+      "message": "The www and non-www hosts end on different URLs.",
+      "evidence": {
+        "host": "ktckhantradingco.com",
+        "sibling_host": "www.ktckhantradingco.com",
+        "host_final_url": "https://ktckhantradingco.com/",
+        "sibling_final_url": "https://www.ktckhantradingco.com/"
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 0,
+    "Info": 0,
+    "total": 1
+  }
+}

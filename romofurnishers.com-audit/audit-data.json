@@ -1,0 +1,584 @@
+{
+  "meta": {
+    "domain": "www.romofurnishers.com",
+    "url": "https://www.romofurnishers.com/",
+    "audit_date": "2026-12-23",
+    "pages_crawled": 11,
+    "html_pages": 11,
+    "sitemap_urls": 10,
+    "data_sources": [
+      "render_page",
+      "crawl_site",
+      "sitemap_discovery",
+      "page_checks",
+      "transport_check",
+      "content_quality",
+      "agentic_check",
+      "agent_ux_check",
+      "lighthouse_agentic (local, mobile, Agentic Browsing category)",
+      "preload_check",
+      "metadata_template",
+      "keyword_discover",
+      "capture_screenshot",
+      "WebSearch"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PageSpeed Insights API",
+      "DataForSEO",
+      "Bing Webmaster API",
+      "Matomo",
+      "Common Crawl web graph (timeout)",
+      "Live Google PAA box"
+    ]
+  },
+  "summary": {
+    "health_score": 78,
+    "business_type": "B2B wholesale furnishing fabric supplier (local trade showroom + nationwide wholesale)",
+    "top_findings": [
+      "Legacy Netlify pages still indexed with conflicting phone, email and address (brand entity inconsistency)",
+      "Only 11 pages and one catalog; two product detail pages are under 300 words and the other promoted fabrics have no dedicated pages",
+      "Live, indexable orphan /sofa-fabric-lahore route is absent from the sitemap and internal links",
+      "/products/curtains/mosha-velvet canonicalizes to /products/sofa/mosha-velvet and is excluded from the sitemap, so it cannot rank separately",
+      "Homepage meta description is 166 characters and most pages lack an og:image"
+    ],
+    "quick_wins": [
+      "Shorten homepage meta description to 158 characters and expand the showroom description to 147 characters",
+      "Add LocalBusiness/FurnitureStore JSON-LD for the exact Lahore and Karachi showroom addresses",
+      "Add a default og:image to all page metadata",
+      "Resolve or remove the /sofa-fabric-lahore orphan route",
+      "Add 301 redirects from the legacy Netlify URLs to the live site and request removal from search indexes"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 84,
+      "weight": 22,
+      "what_works": [
+        "HTTPS is enforced: http-to-https 308 in one hop and non-www redirects to www",
+        "TLS certificate valid (Let's Encrypt, 63 days remaining), HSTS present with max-age=63072000",
+        "robots.txt returns 200, allows all crawlers, declares explicit groups for OAI-SearchBot, Claude-SearchBot and PerplexityBot and references the sitemap",
+        "XML sitemap is a valid urlset returning 200",
+        "Unknown URLs return HTTP 404 rather than a soft 200",
+        "Crawl of 11 pages found 0 broken internal links, 0 redirect chains, 0 duplicate titles, descriptions or H1s"
+      ],
+      "findings": [
+        {
+          "title": "Legacy /sofa-fabric-lahore route is live, indexable and orphaned",
+          "severity": "Medium",
+          "description": "https://www.romofurnishers.com/sofa-fabric-lahore returns HTTP 200 with a self-referencing canonical and meta robots index, follow. It is absent from sitemap.xml and has no internal links in src/, so no visitor or crawler can discover it from the site. It conflicts with the previously stated no-city-pages policy.",
+          "recommendation": "Decide the strategy: either remove the route and 301 it to /products/sofa with a noindex response, or if it is wanted, add it to src/app/sitemap.ts and link it from relevant pages. Do not leave it orphaned and indexable.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "After the change, curl -I https://www.romofurnishers.com/sofa-fabric-lahore returns 301/308/410 or the page appears in sitemap.xml and internal links; confirm with a fresh crawl."
+        },
+        {
+          "title": "Curtain product page canonicalizes to the sofa product page and is excluded from the sitemap",
+          "severity": "Medium",
+          "description": "/products/curtains/mosha-velvet sets rel=canonical to /products/sofa/mosha-velvet and is intentionally omitted from sitemap.ts (comment in src/app/sitemap.ts). The page has a curtain-specific title, H1 and metadata but cannot rank on its own while canonicalized away.",
+          "recommendation": "Confirm this consolidation is intended. If curtain fabric queries are a business priority, make the page self-canonical, add it to the sitemap, expand it beyond 300 words with unique curtain copy and link to it from /products/curtains. Otherwise replace the duplicate page with a 301 redirect to the sofa page.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Inspect the rendered canonical tag and sitemap.xml after the change; check in Search Console URL Inspection that the chosen canonical is Google-selected after re-crawl."
+        },
+        {
+          "title": "Three pages have heading-level skips",
+          "severity": "Low",
+          "description": "page_checks.py flagged heading-level skips in the main content on /digital-catalog/105, /products/curtains and /products/sofa (for example H2 to H4).",
+          "recommendation": "Re-level headings sequentially inside those pages (H1 to H2 to H3 to H4) without changing visual styling.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run page_checks.py on the three URLs and confirm heading_level_skips is 0."
+        },
+        {
+          "title": "Security headers could be tightened",
+          "severity": "Low",
+          "description": "HSTS lacks includeSubDomains and preload; CSP uses 'unsafe-inline' and 'unsafe-eval' in script-src and sets no object-src restriction; Permissions-Policy is absent.",
+          "recommendation": "Add includeSubDomains to Strict-Transport-Security and consider a Permissions-Policy and an object-src 'none' CSP directive. Remove unsafe-eval/inline only with Next.js nonce-based CSP testing.",
+          "effort": "Medium",
+          "surface": "Hosting/DNS",
+          "verify_check": "Re-run transport_check.py and confirm hsts.issues and csp.issues are reduced without breaking scripts."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 75,
+      "weight": 23,
+      "what_works": [
+        "Homepage content_quality.py score 94 with 0 filler score, 0 AI-pattern score, 1.0 information density and 235 unique tokens out of 778",
+        "Crawl word counts are healthy on core pages: home 680, about 317, contact 512, digital-catalog 458, digital-catalog/105 375, products/curtains 389, products/sofa 384, showroom 502, privacy-policy 906",
+        "Clear B2B trade positioning, verified product facts (CAT No. 105, 220 GSM, 36 shades) and exact showroom addresses are published",
+        "Eight-plus fabric types are named across home, about and showroom content"
+      ],
+      "findings": [
+        {
+          "title": "Both Mosha Velvet product detail pages are thin",
+          "severity": "Medium",
+          "description": "Crawl word counts are 247 on /products/curtains/mosha-velvet and 251 on /products/sofa/mosha-velvet, below the 300-word crawl thin-page threshold and well below competing product pages. Unique fabric advice, use cases and FAQs are limited.",
+          "recommendation": "Expand each page to at least 350 to 500 words of unique, use-case-specific copy (GSM and drape explanation, care and durability, shade pairing for sofas or curtains, wholesale order process, FAQs). Do not duplicate text between the two pages.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-crawl the two URLs and confirm word counts exceed 300 and the two pages have distinct content."
+        },
+        {
+          "title": "Promoted fabrics lack dedicated content",
+          "severity": "High",
+          "description": "The site promotes Mosha Velvet plus Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede, Double Mosha, Special Collection and Self Printed Mosha, but only Mosha Velvet has product and catalog pages. No pages or sections explain these fabrics or answer related buyer questions.",
+          "recommendation": "Create a fabric guide section or individual pages for the highest-demand fabrics with verified specs only. Do not publish product pages for fabrics that cannot be supplied with confirmed facts.",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Check for new indexable URLs or sections and confirm each has unique content, correct schema and internal links."
+        },
+        {
+          "title": "No pricing guidance, MOQ or delivery terms published",
+          "severity": "Medium",
+          "description": "The site says wholesale rates are shared on WhatsApp but does not explain what affects pricing, minimum order, dispatch or delivery across Pakistan. Competitor pages publish per-yard or per-meter pricing and fuller product specs.",
+          "recommendation": "Add a short wholesale pricing and ordering guide covering what determines price, how quotes work and dispatch from Lahore and Karachi, using only owner-confirmed terms. Do not invent prices or MOQs.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm the published terms match owner policy and appear in the rendered HTML of the home or contact page."
+        },
+        {
+          "title": "Limited trust and proof signals",
+          "severity": "Medium",
+          "description": "About provides company and sourcing information but the site has no verified testimonials, client types served, years in business, certifications or team details. E-E-A-T signals are thin for a B2B supplier.",
+          "recommendation": "Add only verifiable trust content: years established, trade customer types, showroom photos, certifications or test reports if held, and named testimonials with permission.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Every new claim can be matched to an owner-supplied fact or document."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 80,
+      "weight": 20,
+      "what_works": [
+        "All 11 crawled pages return HTTP 200 and have unique titles and meta descriptions",
+        "Titles are 50 to 59 characters and lead with keywords",
+        "Each page has exactly one H1 and a self-referencing canonical (except the intentionally canonicalized curtain product page)",
+        "Zero links without anchor text, zero generic anchors and zero http links on HTTPS pages",
+        "metadata_template.py found 0 templated pages out of 11 (templated ratio 0.0, site risk low)"
+      ],
+      "findings": [
+        {
+          "title": "Homepage meta description is longer than 160 characters",
+          "severity": "Medium",
+          "description": "page_checks.py measured 166 characters for the homepage meta description, above the 160-character display heuristic.",
+          "recommendation": "Use the 158-character description in fixes/04-titles-and-descriptions.csv that keeps all fabric keywords and both cities.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch the homepage and confirm meta_description_length is 158 or below."
+        },
+        {
+          "title": "Showroom meta description is slightly short",
+          "severity": "Low",
+          "description": "The showroom meta description is 136 characters, just below the 140 to 160 target range the site has used elsewhere.",
+          "recommendation": "Use the 147-character replacement in fixes/04-titles-and-descriptions.csv.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch /showroom and confirm meta_description_length is 147."
+        },
+        {
+          "title": "H1 wording on three pages lacks descriptive keywords",
+          "severity": "Medium",
+          "description": "H1 text is 'The Fabric Behind Beautiful Interiors.' on /about, 'The ROMO Flagship.' on /showroom and 'Contact ROMO' on /contact. Brand-led H1s leave keyword signals to the title tags.",
+          "recommendation": "Keep the existing eyebrow copy and visual style, and move the brand phrases into eyebrows while making H1s descriptive as proposed in fixes/05-copy-and-offsite.md.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-fetch the three pages and confirm one descriptive H1 each, rendered in the same visual position."
+        },
+        {
+          "title": "Money pages are the least internally linked",
+          "severity": "Medium",
+          "description": "Crawl inlink counts show /products/curtains/mosha-velvet has 1 inlink, /digital-catalog/105 has 2, /products/curtains has 2 and /products/sofa has 3, versus 10 inlinks for the homepage, about, contact, digital-catalog, showroom and privacy-policy.",
+          "recommendation": "Add contextual internal links from the homepage wholesale guide, price section and FAQ, and from about and digital-catalog pages to the product and catalog pages.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run crawl_site.py and confirm inlinks increase for the four money pages."
+        },
+        {
+          "title": "Open Graph image missing on most pages",
+          "severity": "Low",
+          "description": "Only the homepage defines og:image. The other 10 pages including /showroom, /products/sofa and /digital-catalog/105 lack og:image, so shared links have no preview image.",
+          "recommendation": "Set a default og:image (1200x630) in the root layout metadata so every page inherits it, and override where appropriate.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch 3 non-home pages and confirm an og:image meta tag is present and returns HTTP 200."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 82,
+      "weight": 10,
+      "what_works": [
+        "All JSON-LD parsed cleanly: 0 invalid blocks across all 11 pages",
+        "Organization and WebSite schema are present site-wide with verified phone, email, social sameAs links, areaServed, knowsAbout and contactPoint",
+        "BreadcrumbList is present on all inner pages",
+        "FAQPage schema is present on home, digital-catalog, both product category pages and product detail pages",
+        "Product schema is present on /products/sofa/mosha-velvet, /products/curtains/mosha-velvet and /digital-catalog/105 with verified CAT 105, 220 GSM and 36-shade facts",
+        "Page-type schema matches pages: AboutPage, ContactPage, CollectionPage, WebPage"
+      ],
+      "findings": [
+        {
+          "title": "No LocalBusiness or FurnitureStore schema for the two showrooms",
+          "severity": "Medium",
+          "description": "Organization schema includes telephone, email and areaServed but no address, department, or LocalBusiness/FurnitureStore nodes for the Lahore and Karachi showrooms. Both exact addresses are already published on the site.",
+          "recommendation": "Deploy the verified Organization plus two FurnitureStore nodes in fixes/01-organization-localbusiness-schema.jsonld. Add opening hours and geo only once confirmed.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Run the Rich Results Test on the homepage and showroom page; confirm both FurnitureStore nodes parse and addresses match the page copy character for character."
+        },
+        {
+          "title": "Product schema has no offers or availability information",
+          "severity": "Low",
+          "description": "Product JSON-LD omits offers because no price is published, which is honest and valid but means the site is not eligible for merchant listing rich results.",
+          "recommendation": "If the business decides to publish a wholesale price, MOQ or availability status, add a verified Offer with priceCurrency PKR. Until then keep offers omitted.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Validate the Product schema in Rich Results Test and confirm every price or availability value matches a published page fact."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 70,
+      "weight": 10,
+      "what_works": [
+        "preload_check.py score 75: LCP preload candidate detected with fetchpriority high and 3 preload hints",
+        "Hero poster and key gallery images are preloaded in HTTP Link headers",
+        "Lighthouse agentic local mobile run measured cumulative layout shift 0",
+        "No bfcache blockers: no unload or beforeunload listeners and no cache-control no-store"
+      ],
+      "findings": [
+        {
+          "title": "No field Core Web Vitals data available",
+          "severity": "Medium",
+          "description": "CrUX, Search Console, GA4 and PageSpeed Insights API are not configured, so real-user LCP, INP and CLS cannot be measured in this audit. Only a local mobile Lighthouse run for the Agentic Browsing category and a CLS value were captured.",
+          "recommendation": "Connect PageSpeed Insights API key and Google Search Console, or install the CrUX dashboard, and re-audit field CWV after 28 days of data.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "pagespeed_check.py and CrUX report return field data for the homepage and showroom page."
+        },
+        {
+          "title": "No speculation rules or prerendering for top navigation paths",
+          "severity": "Low",
+          "description": "preload_check.py found 0 speculation rules and 0 prerender links; score is 75 with the recommendation to add speculationrules for prefetch and prerender on top user paths.",
+          "recommendation": "Add a conservative speculationrules script for high-intent routes such as /products/sofa, /products/curtains and /digital-catalog, then measure.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run preload_check.py and confirm speculation rules are detected and score rises."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 78,
+      "weight": 10,
+      "what_works": [
+        "agentic_check.py passes all 4 P0 checks: server-rendered content (871 words without JS), robots reachable, deliberate AI robot groups, and identical HTTP 200 responses to browser, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot and Perplexity-User",
+        "llms.txt (2516 bytes) and llms-full.txt (3847 bytes) return HTTP 200 and pass the Lighthouse llms.txt check",
+        "Local Lighthouse Agentic Browsing category scored 3/3 (100%) on mobile: accessibility tree passed all 33 axe rules, CLS 0, llms.txt present",
+        "agent_ux_check.py score 96/100: 18 real buttons, 52 real anchors, 0 div-onclick widgets, 11 semantic landmarks, 0 unnamed interactive nodes"
+      ],
+      "findings": [
+        {
+          "title": "Legacy Netlify pages with conflicting NAP remain indexed and outrank the live domain in search observations",
+          "severity": "High",
+          "description": "WebSearch for 'ROMO Furnishers wholesale fabric Lahore Karachi', 'ROMO Furnishers' and 'Sheikh Jee fabric Lahore wholesale sofa curtain fabric' returned pages on romo-furnishers.netlify.app showing +92 333 5597495, sales@romofurnishers.com and Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore. These conflict with the live site's 0313 5288233, info@romofurnishers.com and 143 main Ferozpur road Opp Wapda Hospital Lahore. Direct requests to the Netlify URLs now return HTTP 404, but the indexed snippets persist and the live domain did not appear in the returned WebSearch results for the brand query.",
+          "recommendation": "Add 301 redirects on the Netlify project to the live site, request removal of the legacy URLs in Search Console and Bing Webmaster Tools, request indexing of the live pages, and update every social bio and Google Business Profile to the exact live NAP.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Search for 'ROMO Furnishers' in 30 days and confirm the live domain appears and legacy netlify URLs are gone or redirect; confirm no page shows the old phone, email or Haram Center address."
+        },
+        {
+          "title": "Search input on the homepage lacks an accessible label",
+          "severity": "Low",
+          "description": "agent_ux_check.py found 1 input without aria attributes and without an accessible label on the homepage.",
+          "recommendation": "Add an aria-label or visually hidden label to the search input.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run agent_ux_check.py and confirm inputs_without_label is 0."
+        },
+        {
+          "title": "Optional agent features are not declared",
+          "severity": "Info",
+          "description": "agentic_check.py reports info-level gaps: no Content-Signal preference in robots.txt, no Markdown content negotiation or .md alternate, and no WebMCP tool registration for the quote form.",
+          "recommendation": "Treat as optional roadmap items. If desired, declare a Content-Signal policy, add Markdown alternates, and expose the quote form as a WebMCP tool after confirming backend handling.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run agentic_check.py and confirm the chosen checks move from info to pass."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 75,
+      "weight": 5,
+      "what_works": [
+        "0 missing alt attributes on content images across all 11 pages",
+        "0 control or interactive images missing alt text",
+        "All images are served through Next.js image optimization with WebP sources"
+      ],
+      "findings": [
+        {
+          "title": "Static HTML images lack width and height attributes",
+          "severity": "Medium",
+          "description": "page_checks.py reports missing width and height attributes on all images on every page (43 of 43 on the homepage, 14 on /about, 11 on /showroom). Despite this, the local mobile Lighthouse run measured CLS 0, so the practical risk may be limited by CSS sizing.",
+          "recommendation": "Review Next.js Image usage and ensure width, height or explicit aspect-ratio containers are set on content images, especially hero and gallery images, to protect against future layout shifts.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run page_checks.py and confirm missing_dimensions drops; re-check CLS in a full Lighthouse performance run."
+        },
+        {
+          "title": "First content image is lazy-loaded on the homepage",
+          "severity": "Medium",
+          "description": "page_checks.py flagged the first image in main content on the homepage as loading=lazy. The hero preload with fetchpriority high mitigates this for the main visual.",
+          "recommendation": "Ensure the true LCP image is not lazy-loaded. Keep preload and fetchpriority high on the hero and set priority on the first content image.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch the rendered homepage HTML and confirm the LCP image has fetchpriority high and no loading=lazy."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback) + onsite n-gram discovery from keyword_discover.py (unmeasured)",
+    "note": "No DataForSEO, GSC, Google Ads or other measured keyword source is configured. Search volume, difficulty score, position and current ranking are unmeasured and left null. est_difficulty and opportunity are qualitative inferences from observed top-10 SERP competition and onsite relevance.",
+    "items": [
+      {"keyword": "wholesale fabric suppliers in pakistan", "cluster": "wholesale fabric", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "business listings"], "recommended_action": "Optimize existing URL: strengthen the About and homepage wholesale sections with trade-focused copy and LocalBusiness schema", "target_url": "https://www.romofurnishers.com/about"},
+      {"keyword": "wholesale fabric online pakistan", "cluster": "wholesale fabric", "intent": "Transactional", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack", "AI Overview"], "recommended_action": "Optimize existing URL: digital catalog guide and catalog cards with clear online ordering and WhatsApp quote steps", "target_url": "https://www.romofurnishers.com/digital-catalog"},
+      {"keyword": "wholesale fabric market in lahore", "cluster": "local wholesale", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["local pack", "maps"], "recommended_action": "Optimize existing URL: showroom page with exact Lahore address, LocalBusiness schema and trade-buyer directions content", "target_url": "https://www.romofurnishers.com/showroom"},
+      {"keyword": "mosha velvet", "cluster": "velvet", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "image pack"], "recommended_action": "Optimize existing URL: expand both Mosha Velvet product pages with unique specifications and use-case answers", "target_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet"},
+      {"keyword": "mosha velvet cat 105", "cluster": "velvet", "intent": "Transactional", "est_difficulty": "Low", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack"], "recommended_action": "Optimize existing URL: keep CAT 105 facts consistent across catalog, product and home pages", "target_url": "https://www.romofurnishers.com/digital-catalog/105"},
+      {"keyword": "velvet fabric wholesale pakistan", "cluster": "velvet", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "image pack"], "recommended_action": "Optimize existing URL: add velvet wholesale section and internal links to product and catalog pages", "target_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet"},
+      {"keyword": "sofa fabric", "cluster": "sofa", "intent": "Commercial", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["local pack", "image pack", "AI Overview"], "recommended_action": "Optimize existing URL: category page title and H1 already target this; add FAQs and fabric guidance", "target_url": "https://www.romofurnishers.com/products/sofa"},
+      {"keyword": "sofa cloth designs", "cluster": "sofa", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack", "AI Overview"], "recommended_action": "Create dedicated section or page: shade and design guide with image alt text and internal links", "target_url": "https://www.romofurnishers.com/products/sofa"},
+      {"keyword": "sofa upholstery fabric", "cluster": "sofa", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "image pack"], "recommended_action": "Optimize existing URL: strengthen the product page with GSM, durability and care details", "target_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet"},
+      {"keyword": "upholstery fabric", "cluster": "upholstery", "intent": "Commercial", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "image pack"], "recommended_action": "Optimize existing URL: use the term naturally in sofa category and product copy and headings", "target_url": "https://www.romofurnishers.com/products/sofa"},
+      {"keyword": "curtain fabric", "cluster": "curtain", "intent": "Commercial", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack", "AI Overview"], "recommended_action": "Optimize existing URL: curtain category page has the right title and H1; add FAQs and fabric comparisons", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "wholesale curtain fabric", "cluster": "curtain", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "image pack"], "recommended_action": "Optimize existing URL: add wholesale trade framing and drapery use cases", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "sheer curtains", "cluster": "curtain", "intent": "Informational", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["AI Overview", "image pack"], "recommended_action": "Create guide section: explain sheer fabric for curtains and link to relevant products once stocked", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "net curtains", "cluster": "curtain", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack"], "recommended_action": "Create guide section: cover net curtain fabric applications and wholesale supply", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "curtain cloth market", "cluster": "curtain", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["local pack", "AI Overview"], "recommended_action": "Optimize existing URL: add a buyer guide section about choosing curtain cloth in Pakistan markets", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "chenille fabric pakistan", "cluster": "fabric types", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack"], "recommended_action": "Create fabric guide page or section after confirming stocked specs", "target_url": "https://www.romofurnishers.com/products/sofa"},
+      {"keyword": "jute fabric pakistan", "cluster": "fabric types", "intent": "Commercial", "est_difficulty": "Low", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack"], "recommended_action": "Create fabric guide page or section with verified product facts", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "organza fabric wholesale", "cluster": "fabric types", "intent": "Commercial", "est_difficulty": "Low", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack"], "recommended_action": "Create fabric guide page or section with verified product facts", "target_url": "https://www.romofurnishers.com/products/curtains"},
+      {"keyword": "suede upholstery fabric", "cluster": "fabric types", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack", "AI Overview"], "recommended_action": "Create fabric guide page or section with verified product facts", "target_url": "https://www.romofurnishers.com/products/sofa"},
+      {"keyword": "double mosha velvet", "cluster": "velvet", "intent": "Commercial", "est_difficulty": "Low", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": null, "serp_features": ["image pack"], "recommended_action": "Create catalog entry only after product facts, GSM and shades are confirmed", "target_url": "https://www.romofurnishers.com/digital-catalog"}
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch; questions inferred from site content and search observations)",
+    "items": [
+      {"question": "What is Mosha Velvet fabric?", "source_type": "inferred_question", "intent": "Informational", "funnel_stage": "TOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet", "serp_format": "Direct answer block"},
+      {"question": "What GSM is Mosha Velvet CAT No. 105?", "source_type": "inferred_question", "intent": "Informational", "funnel_stage": "MOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/digital-catalog/105", "serp_format": "Direct answer block"},
+      {"question": "How many shades are available in Mosha Velvet CAT 105?", "source_type": "inferred_question", "intent": "Informational", "funnel_stage": "MOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/digital-catalog/105", "serp_format": "Direct answer block"},
+      {"question": "Is Mosha Velvet suitable for both sofas and curtains?", "source_type": "inferred_question", "intent": "Informational", "funnel_stage": "MOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet", "serp_format": "Direct answer block"},
+      {"question": "Where can I buy wholesale sofa fabric in Lahore?", "source_type": "inferred_question", "intent": "Commercial", "funnel_stage": "BOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/showroom", "serp_format": "Local business listing with address"},
+      {"question": "Who supplies wholesale curtain fabric in Karachi?", "source_type": "inferred_question", "intent": "Commercial", "funnel_stage": "BOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/contact", "serp_format": "Direct answer block"},
+      {"question": "What is the wholesale price of sofa fabric in Pakistan?", "source_type": "inferred_question", "intent": "Commercial", "funnel_stage": "BOFU", "answered_on_site": false, "target_url": "https://www.romofurnishers.com/contact", "serp_format": "Direct answer block with quote guidance"},
+      {"question": "What is the minimum order quantity for wholesale furnishing fabric?", "source_type": "inferred_question", "intent": "Commercial", "funnel_stage": "BOFU", "answered_on_site": false, "target_url": "https://www.romofurnishers.com/contact", "serp_format": "Direct answer block"},
+      {"question": "Do you deliver wholesale fabric across Pakistan?", "source_type": "inferred_question", "intent": "Commercial", "funnel_stage": "BOFU", "answered_on_site": false, "target_url": "https://www.romofurnishers.com/contact", "serp_format": "How-to steps with coverage list"},
+      {"question": "What is the difference between sofa fabric and curtain fabric?", "source_type": "inferred_question", "intent": "Informational", "funnel_stage": "TOFU", "answered_on_site": false, "target_url": "https://www.romofurnishers.com/products/sofa", "serp_format": "Comparison table"},
+      {"question": "How do I choose the right GSM for sofa upholstery?", "source_type": "inferred_question", "intent": "Informational", "funnel_stage": "MOFU", "answered_on_site": false, "target_url": "https://www.romofurnishers.com/products/sofa/mosha-velvet", "serp_format": "How-to steps"},
+      {"question": "Which furnishing fabrics does ROMO Furnishers supply?", "source_type": "inferred_question", "intent": "Commercial", "funnel_stage": "MOFU", "answered_on_site": true, "target_url": "https://www.romofurnishers.com/", "serp_format": "Direct answer block"}
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "Top organic results returned by WebSearch on 2026-12-23 for category and competitor queries: 'Sheikh Jee fabric Lahore wholesale sofa curtain fabric', 'wholesale curtain fabric Lahore price per meter sofa fabric' and 'mosha velvet fabric wholesale price Pakistan'",
+    "competitors": ["sheikhjee.com", "furniturehub.pk", "sadatinterior.com"],
+    "dimensions": [
+      {"dimension": "Product page depth", "your_site": "2 product detail pages for one catalog (CAT 105) with about 250 words each", "competitors": "Product-level pages with design codes, fabric composition, width, usage, pricing and delivery notes (sheikhjee.com, furniturehub.pk, sadatinterior.com)", "winner": "Competitors"},
+      {"dimension": "Price transparency", "your_site": "Wholesale rates on request via WhatsApp and contact form", "competitors": "Per-yard or per-meter prices published on product pages (observed PKR prices on sheikhjee.com and furniturehub.pk)", "winner": "Competitors"},
+      {"dimension": "Fabric range coverage", "your_site": "8+ fabric types promoted in copy but only Mosha Velvet has product and catalog pages", "competitors": "Browsable collections across velvet, linen, chenille, jacquard, sheer and net fabrics", "winner": "Competitors"},
+      {"dimension": "Technical SEO and AI readiness", "your_site": "Organization, WebSite, Product, FAQPage and BreadcrumbList JSON-LD, llms.txt and llms-full.txt, explicit AI crawler groups, one H1 per page, clean crawl with zero broken links", "competitors": "Retail e-commerce sites with standard storefront markup observed through search listings; not fully crawled in this audit", "winner": "Your site"},
+      {"dimension": "Local presence and contact clarity", "your_site": "Exact Lahore and Karachi showroom addresses published in footer, contact and showroom pages with WhatsApp number", "competitors": "Lahore store addresses and long brand history (sheikhjee.com since the 1960s); furniturehub.pk and sadatinterior.com operate online storefronts", "winner": "Tie"},
+      {"dimension": "Brand entity consistency", "your_site": "Live domain plus legacy Netlify pages indexed with conflicting phone, email and address", "competitors": "Single domain per competing brand with consistent contact details", "winner": "Competitors"}
+    ]
+  },
+  "content_gaps": [
+    {"topic": "Fabric-specific buying guides (velvet, suede, chenille, jute, organza, sheer, net)", "gap_type": "Missing page", "funnel_stage": "TOFU", "why_it_matters": "Competitor and supplier results satisfy informational fabric queries; ROMO has only Mosha Velvet product pages.", "recommended_format": "Guide", "priority": "High", "effort": "Medium"},
+    {"topic": "Wholesale pricing, MOQ and delivery process", "gap_type": "Thin coverage", "funnel_stage": "BOFU", "why_it_matters": "Buyers comparing suppliers look for minimum order, pricing factors and dispatch terms; competitors publish prices.", "recommended_format": "Direct answer block with process steps", "priority": "High", "effort": "Low"},
+    {"topic": "Product and catalog pages for other promoted fabrics", "gap_type": "Missing page", "funnel_stage": "MOFU", "why_it_matters": "Commercial queries for chenille, jute, organza, suede and double mosha have no landing page on the site.", "recommended_format": "Product collection pages", "priority": "High", "effort": "High"},
+    {"topic": "Sofa fabric versus curtain fabric comparison", "gap_type": "Missing comparison", "funnel_stage": "MOFU", "why_it_matters": "Comparison content earns AI Overview and PAA citations and helps trade buyers choose weights.", "recommended_format": "Comparison table", "priority": "Medium", "effort": "Low"},
+    {"topic": "GSM and durability guidance for upholstery fabric", "gap_type": "Thin coverage", "funnel_stage": "MOFU", "why_it_matters": "Explains why 220 GSM Mosha Velvet suits sofas and curtains and supports product differentiation.", "recommended_format": "How-to steps", "priority": "Medium", "effort": "Low"},
+    {"topic": "Verified customer proof and trade references", "gap_type": "Missing proof", "funnel_stage": "MOFU", "why_it_matters": "Trust signals are thin relative to established competitors; only verified testimonials should be added.", "recommended_format": "Case study or testimonial section", "priority": "Medium", "effort": "Medium"},
+    {"topic": "Local showroom experience content for Lahore and Karachi", "gap_type": "Thin coverage", "funnel_stage": "BOFU", "why_it_matters": "Local queries convert through showroom trust, directions and stock inspection details; city content should live on existing pages rather than new city pages.", "recommended_format": "Showroom guide section", "priority": "Medium", "effort": "Low"}
+  ],
+  "ai_readiness": {
+    "summary": "Strong technical AI readiness: all agentic P0 checks pass, llms.txt and llms-full.txt are live, AI crawler user agents receive identical 200 responses, server-rendered HTML contains 871 homepage words without JS, and local Lighthouse Agentic Browsing scored 3/3 on mobile. The main weakness is entity grounding: legacy Netlify pages with conflicting NAP appear in WebSearch results while the live domain did not surface for brand queries.",
+    "score": 82,
+    "citability_score": 76,
+    "agentic_fraction": "3/3 (100%, Lighthouse Agentic Browsing, mobile, local run)",
+    "llms_txt": "Present (llms.txt 2516 bytes and llms-full.txt 3847 bytes, HTTP 200, Lighthouse check pass)",
+    "crawlers": {
+      "GPTBot": "200, no challenge",
+      "OAI-SearchBot": "200, allowed group in robots.txt",
+      "ChatGPT-User": "200, no challenge",
+      "ClaudeBot": "200, no challenge",
+      "Claude-SearchBot": "200, allowed group in robots.txt",
+      "Claude-User": "200, no challenge",
+      "PerplexityBot": "200, allowed group in robots.txt",
+      "Perplexity-User": "200, no challenge",
+      "Google-Extended": "Allowed via User-Agent * group",
+      "Google-Agent": "Allowed via User-Agent * group",
+      "Applebot-Extended": "Allowed via User-Agent * group",
+      "CCBot": "Allowed via User-Agent * group"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-23",
+    "recheck_date": "2027-01-22",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "disclaimer": "Point-in-time directional snapshot; results vary by model, search engine, session and location. No live AI assistant scraper was used.",
+    "visibility_score": null,
+    "queries": [
+      {"query": "ROMO Furnishers wholesale fabric Lahore Karachi", "query_type": "Brand", "appeared": true, "domain_cited": false, "sources_cited": ["romo-furnishers.netlify.app"], "factual_errors": "Returned legacy Netlify pages showing +92 333 5597495, sales@romofurnishers.com and Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore, which conflict with the live site NAP. Live www.romofurnishers.com did not appear."},
+      {"query": "wholesale sofa fabric Pakistan curtain fabric supplier Lahore Karachi", "query_type": "Category", "appeared": false, "domain_cited": false, "sources_cited": ["sheikhjee.com", "sheraztextile.com", "kintex.com.pk", "novrintextiles.com"], "factual_errors": "None observed; ROMO absent from returned results."},
+      {"query": "mosha velvet fabric wholesale price Pakistan", "query_type": "Category", "appeared": false, "domain_cited": false, "sources_cited": ["ranavelvett.com", "divinostudios.pk", "wcfabrics.com", "indiamart.com", "suppliervelvet.com"], "factual_errors": "None observed; ROMO absent from returned results."},
+      {"query": "Sheikh Jee fabric Lahore wholesale sofa curtain fabric", "query_type": "Brand", "appeared": true, "domain_cited": false, "sources_cited": ["sheikhjee.com", "romo-furnishers.netlify.app"], "factual_errors": "Legacy Netlify pages surfaced with outdated phone, email and address."},
+      {"query": "wholesale curtain fabric Lahore price per meter sofa fabric", "query_type": "Category", "appeared": false, "domain_cited": false, "sources_cited": ["furniturehub.pk", "sadatinterior.com", "sheikhjee.com", "ichrabazarlahore.pk"], "factual_errors": "None observed; ROMO absent from returned results."},
+      {"query": "what is Mosha velvet fabric used for GSM upholstery curtain", "query_type": "Use-Case", "appeared": false, "domain_cited": false, "sources_cited": ["suppliervelvet.com", "haoyangfabric.com", "everintex.com", "velenatex.com"], "factual_errors": "None observed; ROMO absent from returned results."}
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "ROMO Furnishers",
+    "alternate_names": ["ROMO Furnishings (seen in one WhatsApp inquiry string)", "ROMO Furnishers (used in Organization schema)"],
+    "profiles": [
+      {"platform": "Website", "url": "https://www.romofurnishers.com/", "links_to_site": true, "name_match": "Exact", "facts_status": "Aligned", "notes": "Live site with canonical NAP: 0313 5288233, info@romofurnishers.com, 143 main Ferozpur road Opp Wapda Hospital Lahore and the Karachi Block-7 address."},
+      {"platform": "Facebook", "url": "https://www.facebook.com/romofurnishers", "links_to_site": null, "name_match": "Exact", "facts_status": "Unverified", "notes": "Profile returned HTTP 200 with title ROMO Furnishers; bio phone, email and address were not verified in this audit."},
+      {"platform": "Instagram", "url": "https://www.instagram.com/romofurnishers/", "links_to_site": null, "name_match": "Exact", "facts_status": "Unverified", "notes": "Profile returned HTTP 200 as ROMO Furnishers Fabric Supplier (@romofurnishers); bio NAP was not verified."},
+      {"platform": "TikTok", "url": "https://www.tiktok.com/@romo.furnishers", "links_to_site": null, "name_match": "Unverified", "facts_status": "Unverified", "notes": "URL returned HTTP 200 with a generic TikTok page title; profile details were not verified."},
+      {"platform": "Legacy website", "url": "https://romo-furnishers.netlify.app/", "links_to_site": false, "name_match": "Exact", "facts_status": "Contradicts site", "notes": "Returned HTTP 404 to direct requests on 2026-12-23, but legacy pages remain indexed in search results with +92 333 5597495, sales@romofurnishers.com and Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore."},
+      {"platform": "Google Business Profile", "url": "not verified", "links_to_site": null, "name_match": "Unverified", "facts_status": "Unverified", "notes": "No GBP credentials configured; presence and NAP were not verified. Claim and verify both showroom listings with exact addresses."}
+    ],
+    "fact_contradictions": [
+      "Live site phone 0313 5288233 vs legacy Netlify pages +92 333 5597495",
+      "Live site email info@romofurnishers.com vs legacy Netlify pages sales@romofurnishers.com",
+      "Live site Lahore address 143 main Ferozpur road Opp Wapda Hospital Lahore vs legacy Netlify pages Shop # 11B-12B, Haram Center, Ferozepur Road, Lahore"
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "Opening hours for Lahore and Karachi showrooms",
+      "Geographic coordinates for both showrooms",
+      "Whether social profiles (Facebook, Instagram, TikTok) currently display the live phone, email and addresses",
+      "Ownership and login access for the legacy Netlify project and both Google Business Profiles",
+      "Whether wholesale prices, MOQ or availability status may be published for Product Offer schema",
+      "Decision on /products/curtains/mosha-velvet canonical strategy",
+      "Decision on legacy /sofa-fabric-lahore route",
+      "Content-Signal, Markdown delivery and WebMCP policy choices"
+    ],
+    "files": [
+      {"filename": "01-organization-localbusiness-schema.jsonld", "type": "jsonld", "title": "Organization plus two FurnitureStore nodes with exact showroom addresses", "target": "Site-wide JSON-LD (src/app/layout.tsx or src/components/JsonLd.tsx)", "impact": "High", "effort": "Low", "ready_to_paste": true},
+      {"filename": "02-product-schema.jsonld", "type": "jsonld", "title": "Verified Product JSON-LD for Mosha Velvet CAT 105", "target": "src/lib/seo.ts (MOSHA_VELVET_PRODUCT)", "impact": "Low", "effort": "Low", "ready_to_paste": true},
+      {"filename": "03-llms.txt", "type": "txt", "title": "Revised llms.txt with facts before first H2 and linked list items", "target": "public/llms.txt", "impact": "Low", "effort": "Low", "ready_to_paste": true},
+      {"filename": "04-titles-and-descriptions.csv", "type": "csv", "title": "Title and meta description decisions for all crawled pages", "target": "Page metadata in src/app/**/layout.tsx and page.tsx", "impact": "Medium", "effort": "Low", "ready_to_paste": true},
+      {"filename": "05-copy-and-offsite.md", "type": "md", "title": "H1 copy, internal links, legacy Netlify cleanup and social/GBP bio text", "target": "Page content and off-site profiles", "impact": "High", "effort": "Low", "ready_to_paste": true},
+      {"filename": "README.md", "type": "md", "title": "Deployment checklist and TO CONFIRM facts", "target": "Operator checklist", "impact": "High", "effort": "Low", "ready_to_paste": false}
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "status": "Not measured",
+      "note": "Backlink Tier 0 only. No Bing Webmaster API key configured and the Common Crawl web graph lookup timed out; referring domains, anchors and toxicity are unmeasured."
+    },
+    "sxo": {
+      "summary": "Search intent is split between commercial sourcing queries (wholesale sofa/curtain fabric Pakistan) and local supplier discovery (Lahore/Karachi showroom). Category, showroom and contact pages match intent, but product detail pages are thinner than competitor listings and pricing queries are answered only by a WhatsApp instruction."
+    },
+    "visual_mobile": {
+      "screenshots_dir": "screenshots/",
+      "above_fold": "Desktop shows logo, navigation, search box, WhatsApp button and a full-width hero image of a sofa above the fold; the H1 sits below the fold. Mobile shows logo, hamburger menu and the hero image; no headline, value proposition or CTA is visible above the fold.",
+      "issues": [
+        "No above-the-fold H1 or CTA on mobile",
+        "1 input without an accessible label on the homepage (agent_ux_check.py)",
+        "Lab mobile CLS measured 0 in the local Lighthouse agentic run"
+      ]
+    }
+  },
+  "limitations": [
+    "No Google Search Console, GA4, CrUX or PageSpeed Insights API credentials configured; real query volumes, indexation status and field Core Web Vitals are unavailable.",
+    "No DataForSEO or other paid SERP/keyword API configured; keyword opportunities come from unmeasured onsite n-gram discovery and WebSearch observations, so search volume, difficulty score and position are null.",
+    "WebSearch does not expose the live Google People Also Ask box; questions are inferred from site content and search observations.",
+    "No Bing Webmaster API key is configured and the Common Crawl web graph lookup timed out; backlink profile was not measured.",
+    "page_checks.py reported 9 visible body words on every page; crawl word counts (247 to 906 words) were used for content-length findings and the 9-word count is treated as an extraction limitation.",
+    "Lighthouse was run locally for the Agentic Browsing category only (mobile); full Lighthouse performance, accessibility and SEO category scores were not collected.",
+    "WebSearch results reflect a point-in-time snapshot on 2026-12-23 and may vary by engine, location and personalization.",
+    "Legacy Netlify URLs returned HTTP 404 to direct requests on the audit date while still appearing in WebSearch results; indexing status was not verified in Search Console.",
+    "The two product images and some gallery images were not visually inspected individually beyond the live screenshots captured for desktop and mobile."
+  ],
+  "recheck": {
+    "target_date": "2027-01-22",
+    "checks": [
+      "Re-run the 6 assistant visibility queries in audit-data.json and confirm the live domain appears and legacy Netlify results are gone",
+      "Re-run crawl_site.py and confirm /sofa-fabric-lahore and /products/curtains/mosha-velvet status, sitemap contents and inlink counts",
+      "Validate LocalBusiness JSON-LD in Rich Results Test on homepage and showroom page",
+      "Re-run page_checks.py on home and showroom and confirm meta description lengths are 158 and 147",
+      "Re-run transport_check.py and confirm HSTS/CSP changes if made",
+      "Check field CWV in CrUX or Search Console after connecting API credentials",
+      "Re-run agent_ux_check.py and confirm inputs_without_label is 0"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes and Quick Wins",
+        "timeframe": "Days 1-7",
+        "items": [
+          "Add 301 redirects on the legacy Netlify project to the live site and request removal of legacy URLs in Search Console and Bing Webmaster Tools (Priority: High; Surface: Off-Site Accounts; Effort: Low)",
+          "Update Facebook, Instagram and TikTok bios and claim/verify both Google Business Profiles with exact NAP (Priority: High; Surface: Off-Site Accounts; Effort: Low)",
+          "Apply the homepage 158-character and showroom 147-character meta descriptions (Priority: Medium; Surface: Codebase/CMS; Effort: Low)",
+          "Deploy Organization plus two FurnitureStore JSON-LD nodes with exact addresses (Priority: High; Surface: Codebase/CMS; Effort: Low)",
+          "Decide and implement the /sofa-fabric-lahore route cleanup (Priority: Medium; Surface: Codebase/CMS; Effort: Low)",
+          "Add a default og:image across all pages (Priority: Low; Surface: Codebase/CMS; Effort: Low)"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Expand /products/sofa/mosha-velvet and /products/curtains/mosha-velvet to 350-500 unique words each (Priority: High; Surface: Codebase/CMS; Effort: Medium)",
+          "Decide the canonical strategy for /products/curtains/mosha-velvet and update sitemap and internal links accordingly (Priority: Medium; Surface: Codebase/CMS; Effort: Low)",
+          "Make about, showroom and contact H1s descriptive while keeping existing eyebrow copy and layout (Priority: Medium; Surface: Codebase/CMS; Effort: Low)",
+          "Add contextual internal links to the four least-linked money pages (Priority: Medium; Surface: Codebase/CMS; Effort: Low)",
+          "Fix heading-level skips on /digital-catalog/105, /products/curtains and /products/sofa (Priority: Low; Surface: Codebase/CMS; Effort: Low)",
+          "Add accessible label to homepage search input and fix LCP image priority or dimensions (Priority: Low; Surface: Codebase/CMS; Effort: Low)"
+        ]
+      },
+      {
+        "name": "Phase 3: Content and Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Publish verified fabric guides for velvet, suede, chenille, jute, organza, sheer and net fabrics (Priority: High; Surface: Codebase/CMS; Effort: High)",
+          "Add wholesale pricing factors, MOQ and delivery guide using owner-confirmed terms (Priority: High; Surface: Codebase/CMS; Effort: Low)",
+          "Create product or catalog pages for other supplied fabrics only when specs are confirmed (Priority: High; Surface: Codebase/CMS; Effort: High)",
+          "Add verified testimonials or trade proof with permission (Priority: Medium; Surface: Codebase/CMS; Effort: Medium)",
+          "Evaluate optional Content-Signal declaration, Markdown delivery and WebMCP tool exposure (Priority: Low; Surface: Codebase/CMS; Effort: Medium)"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring and Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Connect page and search analytics credentials to replace unmeasured keyword and CWV data with field data",
+          "Run the 30-day recheck protocol on 2027-01-22 and compare scores, inlinks, rich results and assistant query visibility",
+          "Monitor legacy Netlify URL removal and brand query results monthly",
+          "Re-audit after major content or template changes using seo-drift baselines"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

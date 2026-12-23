@@ -1,0 +1,146 @@
+{
+  "url": "https://k-linen.com/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "K-Linen: Sofa Covers, Bed Sheets & Home Textiles in Pakistan",
+    "title_length": 60,
+    "title_count": 1,
+    "meta_description": "Shop sofa covers, bed sheets, curtains, bathrobes and more from K-Linen, a Karachi home textile brand since 2016. Order online across Pakistan.",
+    "meta_description_length": 143,
+    "h1": [
+      "K-Linen: Sofa Covers, Bed Sheets & Home Textiles in Pakistan"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 1,
+    "canonical": "https://k-linen.com/",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": null,
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 7,
+      "content_total": 5,
+      "control_total": 2,
+      "decorative_total": 0,
+      "missing_alt": 1,
+      "control_missing_alt": 2,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 1,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 382,
+      "without_text": 4,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 20,
+      "query_params": []
+    },
+    "html_bytes": 648117,
+    "dom": {
+      "nodes": 3486,
+      "max_depth": 18,
+      "max_children": 112,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:site_name": "K-Linen Home Textile Store",
+      "og:url": "https://k-linen.com/",
+      "og:title": "K-Linen: Sofa Covers, Bed Sheets & Home Textiles in Pakistan",
+      "og:type": "website",
+      "og:description": "Shop sofa covers, bed sheets, curtains, bathrobes and more from K-Linen, a Karachi home textile brand since 2016. Order online across Pakistan.",
+      "og:image": "https://k-linen.com/cdn/shop/files/K_Linen_Logo.webp?v=1786626902",
+      "og:image:secure_url": "https://k-linen.com/cdn/shop/files/K_Linen_Logo.webp?v=1786626902",
+      "og:image:width": "1770",
+      "og:image:height": "1056"
+    },
+    "jsonld_blocks": 8,
+    "jsonld_invalid": 0,
+    "word_count": 1312,
+    "words_measured": true,
+    "title_relevance": 0.88,
+    "description_relevance": 0.47,
+    "requested_url": "https://www.k-linen.com/",
+    "redirects": 1
+  },
+  "findings": [
+    {
+      "id": "images-missing-alt",
+      "severity": "Medium",
+      "message": "Some content images have no alt attribute. Screen readers and image search rely on alt text. An empty alt is correct for decorative images.",
+      "evidence": "1 of 5 content images: //k-linen.com/cdn/shop/files/video.png?v=1714677522&width...",
+      "count": 1
+    },
+    {
+      "id": "control-images-missing-alt",
+      "severity": "Medium",
+      "message": "Some interactive images or images inside buttons, links or other controls provide no accessible name or alt text. A control image is functional, not decorative, unless an enclosing control already has its own accessible label and the image sets alt=\"\".",
+      "evidence": "2 control image(s): //k-linen.com/cdn/shop/files/B3G15_K-Linen_Desktop_Banner..., //k-linen.com/cdn/shop/files/B3G15_K-Linen_Mobile_Banner....",
+      "count": 2
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "1 of 7 images: //k-linen.com/cdn/shop/files/video.png?v=1714677522&width...",
+      "count": 1
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on //k-linen.com/cdn/shop/files/B3G15_K-Linen_Desktop_Banner.jpg?v=1796813984"
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "4 link(s): https://k-linen.com/collections/buy5get20off, /collections/cotton-bedsheet, #cartNote, #cartCoupon",
+      "count": 4
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 112 direct children"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 5,
+    "Low": 1,
+    "total": 6,
+    "checks_run": 49
+  }
+}

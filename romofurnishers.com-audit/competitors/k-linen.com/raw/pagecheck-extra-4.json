@@ -1,0 +1,130 @@
+{
+  "url": "https://k-linen.com/collections/floor-cushion",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Floor Cushions in Pakistan: Round & Square | K-Linen",
+    "title_length": 52,
+    "title_count": 1,
+    "meta_description": "Buy velvet floor cushions in Pakistan. Round and square cushions, sold in packs of two, in many colors.",
+    "meta_description_length": 103,
+    "h1": [
+      "Floor Cushion"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 1,
+    "canonical": "https://k-linen.com/collections/floor-cushion",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": null,
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 6,
+      "content_total": 4,
+      "control_total": 1,
+      "decorative_total": 1,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 1,
+      "missing_dimensions": 2,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 247,
+      "without_text": 2,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 45,
+      "query_params": []
+    },
+    "html_bytes": 450950,
+    "dom": {
+      "nodes": 1712,
+      "max_depth": 20,
+      "max_children": 116,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:site_name": "K-Linen Home Textile Store",
+      "og:url": "https://k-linen.com/collections/floor-cushion",
+      "og:title": "Floor Cushions in Pakistan: Round & Square | K-Linen",
+      "og:type": "product.group",
+      "og:description": "Buy velvet floor cushions in Pakistan. Round and square cushions, sold in packs of two, in many colors.",
+      "og:image": "https://k-linen.com/cdn/shop/files/K_Linen_Logo.webp?v=1786626902",
+      "og:image:secure_url": "https://k-linen.com/cdn/shop/files/K_Linen_Logo.webp?v=1786626902",
+      "og:image:width": "1770",
+      "og:image:height": "1056"
+    },
+    "jsonld_blocks": 3,
+    "jsonld_invalid": 0,
+    "word_count": 789,
+    "words_measured": true,
+    "title_relevance": 0.83,
+    "description_relevance": 0.64
+  },
+  "findings": [
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "2 of 6 images: //k-linen.com/cdn/shop/files/download_1.svg?v=1776263056&..., //k-linen.com/cdn/shop/t/25/assets/ajax-loader.gif?v=4135...",
+      "count": 2
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on //k-linen.com/cdn/shop/files/download_1.svg?v=1776263056&width=60"
+    },
+    {
+      "id": "links-without-text",
+      "severity": "Medium",
+      "message": "Some links have no accessible text: no link text, no label and no image alt text.",
+      "evidence": "2 link(s): #cartNote, #cartCoupon",
+      "count": 2
+    },
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 116 direct children"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 3,
+    "Low": 1,
+    "total": 4,
+    "checks_run": 49
+  }
+}

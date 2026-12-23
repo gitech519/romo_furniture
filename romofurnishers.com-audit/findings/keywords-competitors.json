@@ -1,0 +1,567 @@
+﻿{
+    "keyword_opportunities":  {
+                                  "data_source":  "WebSearch (zero-paid-tool fallback) + onsite n-gram discovery from keyword_discover.py (unmeasured)",
+                                  "note":  "No DataForSEO, GSC, Google Ads or other measured keyword source is configured. Search volume, difficulty score, position and current ranking are unmeasured and left null. est_difficulty and opportunity are qualitative inferences from observed top-10 SERP competition and onsite relevance.",
+                                  "items":  [
+                                                {
+                                                    "keyword":  "wholesale fabric suppliers in pakistan",
+                                                    "cluster":  "wholesale fabric",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "business listings"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: strengthen the About and homepage wholesale sections with trade-focused copy and LocalBusiness schema",
+                                                    "target_url":  "https://www.romofurnishers.com/about"
+                                                },
+                                                {
+                                                    "keyword":  "wholesale fabric online pakistan",
+                                                    "cluster":  "wholesale fabric",
+                                                    "intent":  "Transactional",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack",
+                                                                          "AI Overview"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: digital catalog guide and catalog cards with clear online ordering and WhatsApp quote steps",
+                                                    "target_url":  "https://www.romofurnishers.com/digital-catalog"
+                                                },
+                                                {
+                                                    "keyword":  "wholesale fabric market in lahore",
+                                                    "cluster":  "local wholesale",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "local pack",
+                                                                          "maps"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: showroom page with exact Lahore address, LocalBusiness schema and trade-buyer directions content",
+                                                    "target_url":  "https://www.romofurnishers.com/showroom"
+                                                },
+                                                {
+                                                    "keyword":  "mosha velvet",
+                                                    "cluster":  "velvet",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: expand both Mosha Velvet product pages with unique specifications and use-case answers",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+                                                },
+                                                {
+                                                    "keyword":  "mosha velvet cat 105",
+                                                    "cluster":  "velvet",
+                                                    "intent":  "Transactional",
+                                                    "est_difficulty":  "Low",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: keep CAT 105 facts consistent across catalog, product and home pages",
+                                                    "target_url":  "https://www.romofurnishers.com/digital-catalog/105"
+                                                },
+                                                {
+                                                    "keyword":  "velvet fabric wholesale pakistan",
+                                                    "cluster":  "velvet",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: add velvet wholesale section and internal links to product and catalog pages",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+                                                },
+                                                {
+                                                    "keyword":  "sofa fabric",
+                                                    "cluster":  "sofa",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "High",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "local pack",
+                                                                          "image pack",
+                                                                          "AI Overview"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: category page title and H1 already target this; add FAQs and fabric guidance",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa"
+                                                },
+                                                {
+                                                    "keyword":  "sofa cloth designs",
+                                                    "cluster":  "sofa",
+                                                    "intent":  "Informational",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack",
+                                                                          "AI Overview"
+                                                                      ],
+                                                    "recommended_action":  "Create dedicated section or page: shade and design guide with image alt text and internal links",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa"
+                                                },
+                                                {
+                                                    "keyword":  "sofa upholstery fabric",
+                                                    "cluster":  "sofa",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: strengthen the product page with GSM, durability and care details",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa/mosha-velvet"
+                                                },
+                                                {
+                                                    "keyword":  "upholstery fabric",
+                                                    "cluster":  "upholstery",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "High",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: use the term naturally in sofa category and product copy and headings",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa"
+                                                },
+                                                {
+                                                    "keyword":  "curtain fabric",
+                                                    "cluster":  "curtain",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "High",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack",
+                                                                          "AI Overview"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: curtain category page has the right title and H1; add FAQs and fabric comparisons",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "wholesale curtain fabric",
+                                                    "cluster":  "curtain",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "High",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: add wholesale trade framing and drapery use cases",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "sheer curtains",
+                                                    "cluster":  "curtain",
+                                                    "intent":  "Informational",
+                                                    "est_difficulty":  "High",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "AI Overview",
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Create guide section: explain sheer fabric for curtains and link to relevant products once stocked",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "net curtains",
+                                                    "cluster":  "curtain",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Create guide section: cover net curtain fabric applications and wholesale supply",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "curtain cloth market",
+                                                    "cluster":  "curtain",
+                                                    "intent":  "Informational",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "local pack",
+                                                                          "AI Overview"
+                                                                      ],
+                                                    "recommended_action":  "Optimize existing URL: add a buyer guide section about choosing curtain cloth in Pakistan markets",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "chenille fabric pakistan",
+                                                    "cluster":  "fabric types",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Create fabric guide page or section after confirming stocked specs",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa"
+                                                },
+                                                {
+                                                    "keyword":  "jute fabric pakistan",
+                                                    "cluster":  "fabric types",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Low",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Create fabric guide page or section with verified product facts",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "organza fabric wholesale",
+                                                    "cluster":  "fabric types",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Low",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Create fabric guide page or section with verified product facts",
+                                                    "target_url":  "https://www.romofurnishers.com/products/curtains"
+                                                },
+                                                {
+                                                    "keyword":  "suede upholstery fabric",
+                                                    "cluster":  "fabric types",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Medium",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack",
+                                                                          "AI Overview"
+                                                                      ],
+                                                    "recommended_action":  "Create fabric guide page or section with verified product facts",
+                                                    "target_url":  "https://www.romofurnishers.com/products/sofa"
+                                                },
+                                                {
+                                                    "keyword":  "double mosha velvet",
+                                                    "cluster":  "velvet",
+                                                    "intent":  "Commercial",
+                                                    "est_difficulty":  "Low",
+                                                    "opportunity":  "Medium",
+                                                    "search_volume":  null,
+                                                    "difficulty_score":  null,
+                                                    "current_position":  null,
+                                                    "current_ranking":  null,
+                                                    "serp_features":  [
+                                                                          "image pack"
+                                                                      ],
+                                                    "recommended_action":  "Create catalog entry only after product facts, GSM and shades are confirmed",
+                                                    "target_url":  "https://www.romofurnishers.com/digital-catalog"
+                                                }
+                                            ]
+                              },
+    "paa_and_questions":  {
+                              "data_source":  "Question-mining fallback (live Google PAA box hidden in WebSearch; questions inferred from site content and search observations)",
+                              "items":  [
+                                            {
+                                                "question":  "What is Mosha Velvet fabric?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Informational",
+                                                "funnel_stage":  "TOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+                                                "serp_format":  "Direct answer block"
+                                            },
+                                            {
+                                                "question":  "What GSM is Mosha Velvet CAT No. 105?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Informational",
+                                                "funnel_stage":  "MOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/digital-catalog/105",
+                                                "serp_format":  "Direct answer block"
+                                            },
+                                            {
+                                                "question":  "How many shades are available in Mosha Velvet CAT 105?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Informational",
+                                                "funnel_stage":  "MOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/digital-catalog/105",
+                                                "serp_format":  "Direct answer block"
+                                            },
+                                            {
+                                                "question":  "Is Mosha Velvet suitable for both sofas and curtains?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Informational",
+                                                "funnel_stage":  "MOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+                                                "serp_format":  "Direct answer block"
+                                            },
+                                            {
+                                                "question":  "Where can I buy wholesale sofa fabric in Lahore?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Commercial",
+                                                "funnel_stage":  "BOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/showroom",
+                                                "serp_format":  "Local business listing with address"
+                                            },
+                                            {
+                                                "question":  "Who supplies wholesale curtain fabric in Karachi?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Commercial",
+                                                "funnel_stage":  "BOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/contact",
+                                                "serp_format":  "Direct answer block"
+                                            },
+                                            {
+                                                "question":  "What is the wholesale price of sofa fabric in Pakistan?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Commercial",
+                                                "funnel_stage":  "BOFU",
+                                                "answered_on_site":  false,
+                                                "target_url":  "https://www.romofurnishers.com/contact",
+                                                "serp_format":  "Direct answer block with quote guidance"
+                                            },
+                                            {
+                                                "question":  "What is the minimum order quantity for wholesale furnishing fabric?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Commercial",
+                                                "funnel_stage":  "BOFU",
+                                                "answered_on_site":  false,
+                                                "target_url":  "https://www.romofurnishers.com/contact",
+                                                "serp_format":  "Direct answer block"
+                                            },
+                                            {
+                                                "question":  "Do you deliver wholesale fabric across Pakistan?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Commercial",
+                                                "funnel_stage":  "BOFU",
+                                                "answered_on_site":  false,
+                                                "target_url":  "https://www.romofurnishers.com/contact",
+                                                "serp_format":  "How-to steps with coverage list"
+                                            },
+                                            {
+                                                "question":  "What is the difference between sofa fabric and curtain fabric?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Informational",
+                                                "funnel_stage":  "TOFU",
+                                                "answered_on_site":  false,
+                                                "target_url":  "https://www.romofurnishers.com/products/sofa",
+                                                "serp_format":  "Comparison table"
+                                            },
+                                            {
+                                                "question":  "How do I choose the right GSM for sofa upholstery?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Informational",
+                                                "funnel_stage":  "MOFU",
+                                                "answered_on_site":  false,
+                                                "target_url":  "https://www.romofurnishers.com/products/sofa/mosha-velvet",
+                                                "serp_format":  "How-to steps"
+                                            },
+                                            {
+                                                "question":  "Which furnishing fabrics does ROMO Furnishers supply?",
+                                                "source_type":  "inferred_question",
+                                                "intent":  "Commercial",
+                                                "funnel_stage":  "MOFU",
+                                                "answered_on_site":  true,
+                                                "target_url":  "https://www.romofurnishers.com/",
+                                                "serp_format":  "Direct answer block"
+                                            }
+                                        ]
+                          },
+    "competitor_comparison":  {
+                                  "selection_method":  "Top organic results returned by WebSearch on 2026-12-23 for category and competitor queries: \u0027Sheikh Jee fabric Lahore wholesale sofa curtain fabric\u0027, \u0027wholesale curtain fabric Lahore price per meter sofa fabric\u0027 and \u0027mosha velvet fabric wholesale price Pakistan\u0027",
+                                  "competitors":  [
+                                                      "sheikhjee.com",
+                                                      "furniturehub.pk",
+                                                      "sadatinterior.com"
+                                                  ],
+                                  "dimensions":  [
+                                                     {
+                                                         "dimension":  "Product page depth",
+                                                         "your_site":  "2 product detail pages for one catalog (CAT 105) with about 250 words each",
+                                                         "competitors":  "Product-level pages with design codes, fabric composition, width, usage, pricing and delivery notes (sheikhjee.com, furniturehub.pk, sadatinterior.com)",
+                                                         "winner":  "Competitors"
+                                                     },
+                                                     {
+                                                         "dimension":  "Price transparency",
+                                                         "your_site":  "Wholesale rates on request via WhatsApp and contact form",
+                                                         "competitors":  "Per-yard or per-meter prices published on product pages (observed PKR prices on sheikhjee.com and furniturehub.pk)",
+                                                         "winner":  "Competitors"
+                                                     },
+                                                     {
+                                                         "dimension":  "Fabric range coverage",
+                                                         "your_site":  "8+ fabric types promoted in copy but only Mosha Velvet has product and catalog pages",
+                                                         "competitors":  "Browsable collections across velvet, linen, chenille, jacquard, sheer and net fabrics",
+                                                         "winner":  "Competitors"
+                                                     },
+                                                     {
+                                                         "dimension":  "Technical SEO and AI readiness",
+                                                         "your_site":  "Organization, WebSite, Product, FAQPage and BreadcrumbList JSON-LD, llms.txt and llms-full.txt, explicit AI crawler groups, one H1 per page, clean crawl with zero broken links",
+                                                         "competitors":  "Retail e-commerce sites with standard storefront markup observed through search listings; not fully crawled in this audit",
+                                                         "winner":  "Your site"
+                                                     },
+                                                     {
+                                                         "dimension":  "Local presence and contact clarity",
+                                                         "your_site":  "Exact Lahore and Karachi showroom addresses published in footer, contact and showroom pages with WhatsApp number",
+                                                         "competitors":  "Lahore store addresses and long brand history (sheikhjee.com since the 1960s); furniturehub.pk and sadatinterior.com operate online storefronts",
+                                                         "winner":  "Tie"
+                                                     },
+                                                     {
+                                                         "dimension":  "Brand entity consistency",
+                                                         "your_site":  "Live domain plus legacy Netlify pages indexed with conflicting phone, email and address",
+                                                         "competitors":  "Single domain per competing brand with consistent contact details",
+                                                         "winner":  "Competitors"
+                                                     }
+                                                 ]
+                              },
+    "content_gaps":  [
+                         {
+                             "topic":  "Fabric-specific buying guides (velvet, suede, chenille, jute, organza, sheer, net)",
+                             "gap_type":  "Missing page",
+                             "funnel_stage":  "TOFU",
+                             "why_it_matters":  "Competitor and supplier results satisfy informational fabric queries; ROMO has only Mosha Velvet product pages.",
+                             "recommended_format":  "Guide",
+                             "priority":  "High",
+                             "effort":  "Medium"
+                         },
+                         {
+                             "topic":  "Wholesale pricing, MOQ and delivery process",
+                             "gap_type":  "Thin coverage",
+                             "funnel_stage":  "BOFU",
+                             "why_it_matters":  "Buyers comparing suppliers look for minimum order, pricing factors and dispatch terms; competitors publish prices.",
+                             "recommended_format":  "Direct answer block with process steps",
+                             "priority":  "High",
+                             "effort":  "Low"
+                         },
+                         {
+                             "topic":  "Product and catalog pages for other promoted fabrics",
+                             "gap_type":  "Missing page",
+                             "funnel_stage":  "MOFU",
+                             "why_it_matters":  "Commercial queries for chenille, jute, organza, suede and double mosha have no landing page on the site.",
+                             "recommended_format":  "Product collection pages",
+                             "priority":  "High",
+                             "effort":  "High"
+                         },
+                         {
+                             "topic":  "Sofa fabric versus curtain fabric comparison",
+                             "gap_type":  "Missing comparison",
+                             "funnel_stage":  "MOFU",
+                             "why_it_matters":  "Comparison content earns AI Overview and PAA citations and helps trade buyers choose weights.",
+                             "recommended_format":  "Comparison table",
+                             "priority":  "Medium",
+                             "effort":  "Low"
+                         },
+                         {
+                             "topic":  "GSM and durability guidance for upholstery fabric",
+                             "gap_type":  "Thin coverage",
+                             "funnel_stage":  "MOFU",
+                             "why_it_matters":  "Explains why 220 GSM Mosha Velvet suits sofas and curtains and supports product differentiation.",
+                             "recommended_format":  "How-to steps",
+                             "priority":  "Medium",
+                             "effort":  "Low"
+                         },
+                         {
+                             "topic":  "Verified customer proof and trade references",
+                             "gap_type":  "Missing proof",
+                             "funnel_stage":  "MOFU",
+                             "why_it_matters":  "Trust signals are thin relative to established competitors; only verified testimonials should be added.",
+                             "recommended_format":  "Case study or testimonial section",
+                             "priority":  "Medium",
+                             "effort":  "Medium"
+                         },
+                         {
+                             "topic":  "Local showroom experience content for Lahore and Karachi",
+                             "gap_type":  "Thin coverage",
+                             "funnel_stage":  "BOFU",
+                             "why_it_matters":  "Local queries convert through showroom trust, directions and stock inspection details; city content should live on existing pages rather than new city pages.",
+                             "recommended_format":  "Showroom guide section",
+                             "priority":  "Medium",
+                             "effort":  "Low"
+                         }
+                     ]
+}

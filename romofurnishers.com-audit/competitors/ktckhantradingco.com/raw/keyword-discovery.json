@@ -1,0 +1,1464 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC or DataForSEO for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "khan trading co",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 29,
+      "doc_frequency": 14,
+      "relevance_score": 338.96,
+      "cluster": "trading",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "ktc khan trading",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 14,
+      "relevance_score": 318.26,
+      "cluster": "trading",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "khan trading",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 29,
+      "doc_frequency": 14,
+      "relevance_score": 294.75,
+      "cluster": "trading",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "trading co",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 29,
+      "doc_frequency": 14,
+      "relevance_score": 294.75,
+      "cluster": "trading",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "ktc khan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 14,
+      "relevance_score": 276.75,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "covers and cushioning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 95.31,
+      "cluster": "cushioning",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "sofa covers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 13,
+      "relevance_score": 93.5,
+      "cluster": "sofa",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "cushioning materials",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 82.88,
+      "cluster": "materials",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "upholstery fabrics",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 82.88,
+      "cluster": "fabrics",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "browse the catalog",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 82.8,
+      "cluster": "catalog",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "catalog or request",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 82.8,
+      "cluster": "request",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "materials from ktc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 82.8,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "request project quote",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 82.8,
+      "cluster": "request",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "project quote",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 72.0,
+      "cluster": "quote",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "request project",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 72.0,
+      "cluster": "request",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "collection ktc khan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 66.41,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "collection ktc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 57.75,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "trading co storefront",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "trading",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator"
+      ]
+    },
+    {
+      "keyword": "co storefront",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "co",
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator"
+      ]
+    },
+    {
+      "keyword": "since 1995",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 5.62,
+      "cluster": "since",
+      "urls": [
+        "https://ktckhantradingco.com/about-us"
+      ]
+    },
+    {
+      "keyword": "1995 ktc khan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/about-us"
+      ]
+    },
+    {
+      "keyword": "measure your sofa",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "sofa",
+      "urls": [
+        "https://ktckhantradingco.com/measurement-guide"
+      ]
+    },
+    {
+      "keyword": "reach us ktc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/reach-us"
+      ]
+    },
+    {
+      "keyword": "since 1995 ktc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/about-us"
+      ]
+    },
+    {
+      "keyword": "sofa ktc khan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/measurement-guide"
+      ]
+    },
+    {
+      "keyword": "1995 ktc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.75,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/about-us"
+      ]
+    },
+    {
+      "keyword": "sofa ktc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.75,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/measurement-guide"
+      ]
+    },
+    {
+      "keyword": "great spaces start",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "start",
+      "urls": [
+        "https://ktckhantradingco.com/"
+      ]
+    },
+    {
+      "keyword": "let talk materials",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "materials",
+      "urls": [
+        "https://ktckhantradingco.com/reach-us"
+      ]
+    },
+    {
+      "keyword": "make yourself comfortable",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "make",
+      "urls": [
+        "https://ktckhantradingco.com/measurement-guide"
+      ]
+    },
+    {
+      "keyword": "perfect fit starts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "starts",
+      "urls": [
+        "https://ktckhantradingco.com/custom"
+      ]
+    },
+    {
+      "keyword": "shop our collection",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "shop",
+      "urls": [
+        "https://ktckhantradingco.com/shop"
+      ]
+    },
+    {
+      "keyword": "start with great",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "start",
+      "urls": [
+        "https://ktckhantradingco.com/"
+      ]
+    },
+    {
+      "keyword": "check twice",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "twice",
+      "urls": [
+        "https://ktckhantradingco.com/measurement-guide"
+      ]
+    },
+    {
+      "keyword": "cushion covers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "covers",
+      "urls": [
+        "https://ktckhantradingco.com/shop?category=cushion-covers"
+      ]
+    },
+    {
+      "keyword": "fabric samples",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "fabric",
+      "urls": [
+        "https://ktckhantradingco.com/shop?category=samples"
+      ]
+    },
+    {
+      "keyword": "fit starts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "starts",
+      "urls": [
+        "https://ktckhantradingco.com/custom"
+      ]
+    },
+    {
+      "keyword": "foam cushioning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "cushioning",
+      "urls": [
+        "https://ktckhantradingco.com/shop?category=foam"
+      ]
+    },
+    {
+      "keyword": "great materials",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "materials",
+      "urls": [
+        "https://ktckhantradingco.com/"
+      ]
+    },
+    {
+      "keyword": "great spaces",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "spaces",
+      "urls": [
+        "https://ktckhantradingco.com/"
+      ]
+    },
+    {
+      "keyword": "let talk",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "talk",
+      "urls": [
+        "https://ktckhantradingco.com/reach-us"
+      ]
+    },
+    {
+      "keyword": "little help",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "little",
+      "urls": [
+        "https://ktckhantradingco.com/fabric-calculator"
+      ]
+    },
+    {
+      "keyword": "perfect fit",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "perfect",
+      "urls": [
+        "https://ktckhantradingco.com/custom"
+      ]
+    },
+    {
+      "keyword": "spaces start",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "start",
+      "urls": [
+        "https://ktckhantradingco.com/"
+      ]
+    },
+    {
+      "keyword": "talk materials",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "materials",
+      "urls": [
+        "https://ktckhantradingco.com/reach-us"
+      ]
+    },
+    {
+      "keyword": "upholstery fabric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "upholstery",
+      "urls": [
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "keyword": "fabric calculator",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.5,
+      "cluster": "fabric",
+      "urls": [
+        "https://ktckhantradingco.com/fabric-calculator"
+      ]
+    },
+    {
+      "keyword": "measurement guide",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.5,
+      "cluster": "measurement",
+      "urls": [
+        "https://ktckhantradingco.com/measurement-guide"
+      ]
+    },
+    {
+      "keyword": "co for upholstery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "co",
+      "urls": [
+        "https://ktckhantradingco.com/reach-us"
+      ]
+    },
+    {
+      "keyword": "contact ktc khan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "ktc",
+      "urls": [
+        "https://ktckhantradingco.com/reach-us"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does khan trading co work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does khan trading work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does ktc khan trading work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does ktc khan work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does trading co work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is khan trading co?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is khan trading?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is ktc khan trading?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is ktc khan?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is trading co?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does covers and cushioning work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does cushioning materials work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "How does sofa covers work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is covers and cushioning?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is cushioning materials?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    },
+    {
+      "question": "What is sofa covers?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "khan trading",
+      "page_count": 14,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "khan trading co",
+      "page_count": 14,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ktc khan",
+      "page_count": 14,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ktc khan trading",
+      "page_count": 14,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "trading co",
+      "page_count": 14,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/about-us",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator",
+        "https://ktckhantradingco.com/measurement-guide",
+        "https://ktckhantradingco.com/reach-us",
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "collection ktc",
+      "page_count": 7,
+      "urls": [
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "collection ktc khan",
+      "page_count": 7,
+      "urls": [
+        "https://ktckhantradingco.com/shop",
+        "https://ktckhantradingco.com/shop?category=accessories",
+        "https://ktckhantradingco.com/shop?category=cushion-covers",
+        "https://ktckhantradingco.com/shop?category=foam",
+        "https://ktckhantradingco.com/shop?category=samples",
+        "https://ktckhantradingco.com/shop?category=sofa-covers",
+        "https://ktckhantradingco.com/shop?category=upholstery-fabric"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "co storefront",
+      "page_count": 4,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "trading co storefront",
+      "page_count": 4,
+      "urls": [
+        "https://ktckhantradingco.com/",
+        "https://ktckhantradingco.com/account",
+        "https://ktckhantradingco.com/custom",
+        "https://ktckhantradingco.com/fabric-calculator"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

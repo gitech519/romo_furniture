@@ -1,0 +1,19 @@
+User-agent: *
+
+Disallow: /*cache*
+Disallow: /*plugins*
+Disallow: /wp-login.php
+Disallow: /cgi-bin
+Disallow: /my-account/
+Disallow: */comments/
+Disallow: /wp-register.php
+Disallow: /readme.html
+Disallow: *?s=
+Disallow: *&s=
+
+Allow: /wp-content/themes/
+Allow: /wp-content/uploads/
+Allow: /wp-includes/images/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://furniturehub.pk/sitemap_index.xml

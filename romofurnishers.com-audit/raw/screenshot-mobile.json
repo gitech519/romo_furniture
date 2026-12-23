@@ -1,0 +1,18 @@
+{
+  "captures": [
+    {
+      "url": "https://www.romofurnishers.com/",
+      "output": "C:\\romo-furnishers\\romofurnishers.com-audit\\screenshots\\www_romofurnishers_com_mobile.png",
+      "viewport": "mobile",
+      "success": true,
+      "sandbox": true,
+      "error": null,
+      "full_page": false,
+      "scroll_through": null,
+      "scroll_timed_out": false,
+      "settle": null,
+      "hide_overlays": false,
+      "overlays_hidden": null
+    }
+  ]
+}
