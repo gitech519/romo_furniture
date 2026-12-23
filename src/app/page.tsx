@@ -25,7 +25,7 @@ const FAQ_JSON_LD = {
       name: "What does ROMO Furnishers sell?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ROMO Furnishers sells wholesale furnishing fabric, including sofa upholstery fabric, curtain and drapery fabric and cushion fabric, to trade buyers across Pakistan.",
+        text: "ROMO Furnishers sells wholesale furnishing fabric, including sofa fabric, curtain fabric, upholstery fabric and cushion fabric, to B2B buyers across Pakistan.",
       },
     },
     {
@@ -33,15 +33,15 @@ const FAQ_JSON_LD = {
       name: "Where can I buy wholesale sofa fabric in Pakistan?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "You can order wholesale sofa fabric directly from ROMO Furnishers on WhatsApp at 0313 5288233. We supply furnishing fabrics all over Pakistan.",
+        text: "You can order wholesale sofa fabric, curtain fabric and upholstery fabric directly from ROMO Furnishers on WhatsApp at 0313 5288233. We supply all furnishing fabrics all over Pakistan.",
       },
     },
     {
       "@type": "Question",
-      name: "What is the price of Mosha Velvet sofa fabric?",
+      name: "What is the wholesale fabric price in Pakistan?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mosha Velvet is a 220 GSM velvet fabric available in 36 shades. Wholesale pricing depends on shade and order quantity, so message us for a current quote.",
+        text: "Wholesale fabric pricing depends on fabric type, GSM, shade and order quantity. For sofa fabric, curtain fabric, upholstery fabric and all other furnishing fabrics, contact ROMO Furnishers on WhatsApp at 0313 5288233 for current rates.",
       },
     },
     {
@@ -49,7 +49,7 @@ const FAQ_JSON_LD = {
       name: "Can I order matching sofa fabric and curtain fabric?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Mosha Velvet is suitable for both sofa upholstery and curtains, so you can order matching fabric for sofas, cushions and drapery from the same shade.",
+        text: "Yes. You can order matching sofa fabric, curtain fabric and cushion fabric from ROMO Furnishers. All furnishing fabrics are available for wholesale B2B orders across Pakistan.",
       },
     },
   ],
@@ -123,16 +123,16 @@ export default function Home() {
               Sofa Fabric, Curtain Fabric and Upholstery Fabric Wholesale in Pakistan
             </h2>
             <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-              ROMO Furnishers is a wholesale furnishing fabric supplier in Pakistan. All fabrics are available for furniture makers, sofa manufacturers, curtain makers, upholstery workshops, furnishing stores, interior designers and fabric dealers. Our fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede Velvet.
+              ROMO Furnishers is a wholesale furnishing fabric supplier in Pakistan. We supply sofa fabric, curtain fabric, upholstery fabric and cushion fabric to furniture makers, sofa manufacturers, curtain makers, upholstery workshops, furnishing stores, interior designers and fabric dealers. All furnishing fabrics are available for B2B buyers.
             </p>
             <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-              Our current catalog, Mosha Velvet CAT No. 105, is a 220 GSM velvet fabric in 36 shades, from Pearl Cream and Ivory Cream to Burgundy, Deep Teal, Midnight Navy and Jet Black. It is used for sofa upholstery, sofa covers, cushions, headboards, curtains and drapery. We supply wholesale furnishing fabrics all over Pakistan.
+              Our fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede Velvet. From sofa upholstery and sofa covers to curtains, drapery, cushions and headboards, ROMO Furnishers provides wholesale furnishing fabrics for every business need. We supply all over Pakistan.
             </p>
             <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
               Wholesale Fabric Price in Pakistan
             </h3>
             <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-              Wholesale pricing depends on fabric type, weight (GSM), shade and order quantity. For Mosha Velvet CAT 105 (220 GSM, 36 shades) and all other furnishing fabrics, contact us on WhatsApp at 0313 5288233 for current rates, stock availability and delivery details. We supply all over Pakistan.
+              Wholesale fabric pricing depends on fabric type, GSM, shade and order quantity. For wholesale sofa fabric, curtain fabric, upholstery fabric and all other furnishing fabrics, contact us on WhatsApp at 0313 5288233 for current rates, stock availability and delivery details. We supply all over Pakistan.
             </p>
             <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3">
               Frequently Asked Questions
@@ -143,7 +143,7 @@ export default function Home() {
                   What does ROMO Furnishers sell?
                 </h4>
                 <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                  ROMO Furnishers sells wholesale furnishing fabric, including sofa upholstery fabric, curtain and drapery fabric and cushion fabric, to trade buyers across Pakistan.
+                  ROMO Furnishers sells wholesale furnishing fabric, including sofa fabric, curtain fabric, upholstery fabric and cushion fabric, to B2B buyers across Pakistan.
                 </p>
               </div>
               <div>
@@ -151,15 +151,15 @@ export default function Home() {
                   Where can I buy wholesale sofa fabric in Pakistan?
                 </h4>
                 <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                  You can order wholesale sofa fabric directly from ROMO Furnishers on WhatsApp at 0313 5288233. We supply furnishing fabrics all over Pakistan.
+                  You can order wholesale sofa fabric, curtain fabric and upholstery fabric directly from ROMO Furnishers on WhatsApp at 0313 5288233. We supply all furnishing fabrics all over Pakistan.
                 </p>
               </div>
               <div>
                 <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                  What is the price of Mosha Velvet sofa fabric?
+                  What is the wholesale fabric price in Pakistan?
                 </h4>
                 <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                  Mosha Velvet is a 220 GSM velvet fabric available in 36 shades. Wholesale pricing depends on shade and order quantity, so message us for a current quote.
+                  Wholesale fabric pricing depends on fabric type, GSM, shade and order quantity. For sofa fabric, curtain fabric, upholstery fabric and all other furnishing fabrics, contact ROMO Furnishers on WhatsApp at 0313 5288233 for current rates.
                 </p>
               </div>
               <div>
@@ -167,7 +167,7 @@ export default function Home() {
                   Can I order matching sofa fabric and curtain fabric?
                 </h4>
                 <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                  Yes. Mosha Velvet is suitable for both sofa upholstery and curtains, so you can order matching fabric for sofas, cushions and drapery from the same shade.
+                  Yes. You can order matching sofa fabric, curtain fabric and cushion fabric from ROMO Furnishers. All furnishing fabrics are available for wholesale B2B orders across Pakistan.
                 </p>
               </div>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
