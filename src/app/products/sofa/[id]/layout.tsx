@@ -25,22 +25,32 @@ export async function generateMetadata({
 
   const canonical = `${siteUrl}/products/sofa/${id}`;
 
-  const title = `${productName} Sofa Upholstery Fabric Wholesale by ROMO`;
+  const title =
+    id === "mosha-velvet"
+      ? "Mosha Velvet Sofa Fabric CAT 105 | ROMO Furnishers"
+      : `${productName} Sofa Upholstery Fabric | ROMO Furnishers`;
 
-  const description = `Buy ${productName} sofa upholstery fabric wholesale from ROMO Furnishers. View shades, GSM and stock details for furnishing businesses in Pakistan.`;
+  const description =
+    id === "mosha-velvet"
+      ? "Mosha Velvet sofa upholstery fabric CAT 105, 220 GSM, 36 shades. Wholesale sofa fabric in Pakistan. Lahore & Karachi showrooms, supply all over Pakistan."
+      : `Buy ${productName} sofa upholstery fabric from ROMO Furnishers. All furnishing fabrics available. Lahore and Karachi showrooms, supply all over Pakistan.`;
 
   return {
     title,
     description,
-
     alternates: {
       canonical,
     },
-
     openGraph: {
       type: "website",
       url: canonical,
       siteName: "ROMO Furnishers",
+      title,
+      description,
+      locale: "en_PK",
+    },
+    twitter: {
+      card: "summary_large_image",
       title,
       description,
     },
