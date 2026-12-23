@@ -55,7 +55,7 @@ export default function BrandPromise() {
             </h2>
 
             <p className="text-xs sm:text-[13px] font-medium text-[#2B2C2A]/85 leading-relaxed pt-0.5">
-             All furnishing fabrics available with repeat stock and reliable wholesale supply all over Pakistan.
+             Wholesale sofa fabric, curtain fabric and upholstery fabric for B2B buyers. All furnishing fabrics available with repeat stock and supply all over Pakistan.
             </p>
           </div>
 
