@@ -91,8 +91,11 @@ export default function PrivacyPolicyPage() {
                 <h2 className="font-serif text-xl sm:text-2xl text-[#2B2C2A] mb-2">
                   Data retention & security
                 </h2>
+                <p className="mb-3">
+                  We keep your inquiry details only for as long as needed to reply, complete your order, or handle support.
+                </p>
                 <p>
-                  We keep inquiry/order details only as long as needed for business, support or legal records. We use reasonable security measures, but no internet transfer is 100% secure.
+                  We take reasonable steps to keep your information safe. No third-party analytics or tracking tools are integrated on this website.
                 </p>
               </section>
 
