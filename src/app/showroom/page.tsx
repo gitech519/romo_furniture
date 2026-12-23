@@ -114,7 +114,7 @@ export default function ShowroomPage() {
                 id="showroom-title"
                 className="animate-logo-pulse font-serif text-5xl leading-none font-bold tracking-tight text-[#2B2C2A] uppercase sm:text-7xl lg:text-[100px]"
               >
-                Wholesale Fabric Showroom
+                ROMO Fabric Showroom
               </h1>
 
               <span className="block pt-2 font-sans text-xs font-semibold tracking-[0.4em] text-[#484F39] uppercase sm:text-sm">
@@ -123,7 +123,7 @@ export default function ShowroomPage() {
             </div>
 
             <p className="mx-auto max-w-2xl pt-2 font-sans text-xs leading-relaxed font-light text-[#2B2C2A]/80 sm:text-base">
-              Visit ROMO Furnishers showrooms in Lahore and Karachi to see wholesale sofa fabric, curtain fabric and upholstery fabric in person. All furnishing fabrics available with supply all over Pakistan.
+              Visit our Lahore and Karachi showrooms to see sofa fabric, curtain fabric and upholstery fabric in person. All furnishing fabrics available with supply all over Pakistan.
             </p>
           </div>
         </section>
@@ -351,7 +351,7 @@ export default function ShowroomPage() {
           <div className="mx-auto max-w-7xl space-y-14">
             <div className="max-w-3xl space-y-3">
               <span className="block text-[15px] font-bold tracking-[0.25em] text-[#484F39] uppercase">
-                B2B WHOLESALE SHOWROOM ARCHITECTURE
+                THE SHOWROOM EXPERIENCE
               </span>
 
               <h2
@@ -365,7 +365,7 @@ export default function ShowroomPage() {
               </h2>
 
               <p className="pt-1 font-sans text-xs tracking-wide text-[#2B2C2A]/70 sm:text-sm">
-                Wholesale fabric supply for furniture makers, interior designers and B2B buyers across Pakistan.
+                Fabric supply for furniture makers, interior designers and B2B buyers across Pakistan.
               </p>
             </div>
 
@@ -673,7 +673,7 @@ export default function ShowroomPage() {
           <div className="mx-auto max-w-7xl space-y-12">
             <div className="max-w-3xl space-y-2">
               <span className="block text-[15px] font-bold tracking-[0.25em] text-[#484F39] uppercase">
-                B2B WHOLESALE
+                VISIT OUR SHOWROOMS
               </span>
 
               <h2
