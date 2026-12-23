@@ -82,89 +82,69 @@ export default function ContactPage() {
               </span>
             </div>
 
-            <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center relative z-10">
+            <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-start relative z-10">
               {/* LEFT COLUMN: CONTACT DETAILS */}
-              <div className="lg:col-span-6 space-y-6">
+              <div className="lg:col-span-6 space-y-6 order-2 lg:order-1">
                 <div className="space-y-2">
                   <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] font-bold text-[#C75A28] block">
-                    B2B TRADE DIRECTORY
+                    CONTACT & QUOTES
                   </span>
 
                   <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-[#2B2C2A] tracking-tight leading-[1.08] font-bold">
-                    Contact ROMO
+                    Get Fabric Rates
                   </h1>
 
                   <p className="text-xs sm:text-sm text-[#2B2C2A]/75 font-sans leading-relaxed max-w-md pt-1">
-                    Connect with our central textile desks in Lahore & Karachi,
-                    or send your trade query directly to our mill team. We
-                    respond promptly.
+                    WhatsApp us for wholesale sofa fabric, curtain fabric and upholstery fabric rates. Showrooms in Lahore and Karachi. Supply all over Pakistan.
                   </p>
                 </div>
 
                 {/* CONTACT INFORMATION */}
                 <div className="space-y-5 pt-1">
-                  {/* Trade Hubs */}
-                  <div className="space-y-2 font-sans">
+                  <div className="space-y-1">
                     <h2 className="text-[10px] uppercase tracking-wider font-bold text-[#484F39]">
-                      Trade Hubs & Availability
+                      WhatsApp & Call
                     </h2>
-
-                    <div className="space-y-1.5 pt-0.5">
-                      <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#2B2C2A]">
-                        Lahore Hub
-                      </h3>
-                      <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
-                        143 main Ferozpur road Opp Wapda Hospital Lahore
-                        <br />
-                        24/7 B2B Trade & Dispatch Desk Available
-                      </p>
-
-                      <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#C75A28]">
-                        Karachi Hub
-                      </h3>
-                      <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
-                        Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
-                        <br />
-                        Commercial distribution & live fabric inspection desk open for bulk orders
-                      </p>
-                    </div>
-
-                    <div className="pt-2">
-                      <span className="inline-block bg-[#484F39]/10 text-[#484F39] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-mono font-semibold tracking-wider">
-                        <span aria-hidden="true"></span>
-                        24/7 B2B Trade & Dispatch Desk Available
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* WhatsApp and Calls */}
-                  <div className="space-y-1 pt-1">
-                    <h2 className="text-[10px] uppercase tracking-wider font-bold text-[#484F39]">
-                      Direct WhatsApp & Calls
-                    </h2>
-
                     <a
                       href="https://wa.me/923135288233"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-sans text-lg sm:text-2xl font-normal text-[#2B2C2A] hover:text-[#C75A28] transition-colors block tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
+                      className="font-sans text-2xl sm:text-3xl font-normal text-[#2B2C2A] hover:text-[#C75A28] transition-colors block tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
                       0313 5288233
                     </a>
+                    <p className="text-xs text-[#2B2C2A]/70">Fastest way to get rates, stock and catalog details.</p>
                   </div>
 
-                  {/* Email */}
                   <div className="space-y-1">
                     <h2 className="text-[10px] uppercase tracking-wider font-bold text-[#484F39]">
-                      Official Email
+                      Email
                     </h2>
-
                     <a
                       href="mailto:info@romofurnishers.com"
                       className="font-sans text-xs sm:text-sm text-[#2B2C2A] hover:text-[#C75A28] transition-colors font-medium underline underline-offset-4 break-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
                       info@romofurnishers.com
                     </a>
+                  </div>
+
+                  <div className="space-y-3 font-sans border-t border-[#C7B89A]/30 pt-4">
+                    <h2 className="text-[10px] uppercase tracking-wider font-bold text-[#484F39]">
+                      Showrooms
+                    </h2>
+                    <div>
+                      <h3 className="font-serif text-xl font-bold text-[#2B2C2A]">Lahore</h3>
+                      <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
+                        143 main Ferozpur road Opp Wapda Hospital Lahore
+                      </p>
+                    </div>
+                    <div>
+                      <h3 className="font-serif text-xl font-bold text-[#C75A28]">Karachi</h3>
+                      <p className="font-sans text-xs leading-relaxed text-[#2B2C2A]/75">
+                        Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan
+                      </p>
+                    </div>
+                    <p className="text-xs text-[#2B2C2A]/70">Showrooms in Lahore & Karachi. Supply all over Pakistan.</p>
                   </div>
 
                   {/* Social Media */}
@@ -241,14 +221,14 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="inline-block bg-[#484F39] hover:bg-[#C75A28] text-white text-xs uppercase tracking-widest font-bold px-6 sm:px-8 py-3.5 rounded-full transition-all shadow-md hover:shadow-lg text-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
-                      WHATSAPP US NOW â+'
+                      WHATSAPP US NOW
                     </a>
                   </div>
                 </div>
               </div>
 
               {/* RIGHT COLUMN: FORM */}
-              <div className="lg:col-span-6 flex justify-center w-full">
+              <div className="lg:col-span-6 flex justify-center w-full order-1 lg:order-2">
                 <div className="w-full max-w-lg bg-white rounded-3xl p-5 sm:p-9 shadow-md space-y-6">
                   <div>
                     <h2
@@ -259,8 +239,7 @@ export default function ContactPage() {
                     </h2>
 
                     <p className="text-xs text-[#2B2C2A]/70 font-sans mt-0.5">
-                      Share your requirements â?" our team responds promptly with
-                      mill wholesale pricing.
+                      Share your fabric, quantity and city. We’ll reply with the latest rate and stock.
                     </p>
                   </div>
 
@@ -276,7 +255,7 @@ export default function ContactPage() {
                         aria-hidden="true"
                         className="text-emerald-600 font-bold text-base"
                       >
-                        âo"
+                        ✓
                       </span>
 
                       <div className="leading-relaxed space-y-1.5">
@@ -298,8 +277,7 @@ export default function ContactPage() {
                               rel="noopener noreferrer"
                               className="font-bold underline underline-offset-2 hover:text-emerald-950"
                             >
-                              WhatsApp did not open? Tap here to open the chat
-                              again â+'
+                              WhatsApp did not open? Tap here to open the chat again
                             </a>
                           </p>
                         )}
@@ -440,7 +418,7 @@ export default function ContactPage() {
                       type="submit"
                       className="w-full bg-[#2B2C2A] hover:bg-[#C75A28] text-white text-xs uppercase tracking-widest font-bold py-3.5 rounded-xl transition-all shadow-sm hover:shadow cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C75A28]"
                     >
-                      SEND QUERY ON WHATSAPP â+'
+                      SEND QUERY ON WHATSAPP
                     </button>
 
                     <p className="text-[11px] text-[#2B2C2A]/60 font-sans leading-relaxed text-center">
@@ -469,53 +447,39 @@ export default function ContactPage() {
             </h2>
 
             <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Physical Sample Books */}
               <div className="space-y-2 pl-4 border-l-2 border-[#484F39]">
                 <span className="text-[10px] font-mono font-bold text-[#484F39] uppercase tracking-wider block">
-                  01 A· PHYSICAL ATELIER
+                  01 · SAMPLE BOOKS
                 </span>
-
                 <h3 className="font-serif text-lg font-bold text-[#2B2C2A]">
-                  Hardbound Sample Books
+                  Fabric Swatches
                 </h3>
-
                 <p className="text-xs text-[#2B2C2A]/75 font-sans leading-relaxed">
-                  We dispatch physical swatch books and color cards directly
-                  to registered studios, architects, and showroom retailers
-                  nationwide.
+                  See shades and fabric feel before bulk order. Ask for catalog and swatch details on WhatsApp.
                 </p>
               </div>
 
-              {/* Ready Warehouse Stock */}
               <div className="space-y-2 pl-4 border-l-2 border-[#484F39]">
                 <span className="text-[10px] font-mono font-bold text-[#484F39] uppercase tracking-wider block">
-                  02 A· REAL INVENTORY
+                  02 · READY STOCK
                 </span>
-
                 <h3 className="font-serif text-lg font-bold text-[#2B2C2A]">
-                  2 Lac+ Meters Ready Stock
+                  All Fabrics Available
                 </h3>
-
                 <p className="text-xs text-[#2B2C2A]/75 font-sans leading-relaxed">
-                  Large volumes physically stocked in central depots.
-                  Immediate roll reservations with guaranteed zero dye-lot
-                  shade variance.
+                  Sofa fabric, curtain fabric and upholstery fabric available for B2B orders.
                 </p>
               </div>
 
-              {/* Direct Mill Wholesale */}
               <div className="space-y-2 pl-4 border-l-2 border-[#C75A28]">
                 <span className="text-[10px] font-mono font-bold text-[#C75A28] uppercase tracking-wider block">
-                  03 A· TRADE ADVANTAGE
+                  03 · PAKISTAN SUPPLY
                 </span>
-
                 <h3 className="font-serif text-lg font-bold text-[#2B2C2A]">
-                  Direct Mill Wholesale Rates
+                  Lahore & Karachi Showrooms
                 </h3>
-
                 <p className="text-xs text-[#2B2C2A]/75 font-sans leading-relaxed">
-                  Transparent factory-direct pricing with no middleman markup.
-                  Fast nationwide cargo freight directly to your doorstep.
+                  Visit our showrooms in Lahore and Karachi. We supply all over Pakistan.
                 </p>
               </div>
             </div>
@@ -528,71 +492,35 @@ export default function ContactPage() {
           >
             <div className="max-w-3xl mx-auto">
               <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
-                WHOLESALE FABRIC INQUIRY GUIDE
+                QUICK ORDER GUIDE
               </span>
 
               <h2
                 id="contact-order-guide-heading"
                 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4"
               >
-                How to Order Wholesale Fabric from ROMO Furnishers
+                Order Wholesale Sofa, Curtain and Upholstery Fabric
               </h2>
 
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-                ROMO Furnishers supplies wholesale sofa fabric, curtain fabric
-                and cushion fabric to furniture makers, upholstery workshops,
-                curtain makers, furnishing stores and fabric dealers across
-                Pakistan. As leading wholesale fabric suppliers in Pakistan\, our current published catalog is Mosha Velvet CAT No.
-                105, a 220 GSM velvet fabric in 36 shades for sofa upholstery,
-                sofa covers, cushions, headboards, curtains and drapery. Our
-                fabric collections also include Velvet, Sheer, Chenille,
-                Georgette, Jute, Organza, Self Textured Velvet, Suede, Double Mosha, Special Collection and Self Printed Mosha.
+                ROMO Furnishers supplies sofa fabric, curtain fabric, upholstery fabric and cushion fabric for furniture makers, upholstery workshops, curtain makers and fabric dealers. All furnishing fabrics are available.
               </p>
 
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-                Send your inquiry using the quote form on this page or message
-                us directly on WhatsApp at 0313 5288233. Include the fabric or
-                shade you need, the approximate quantity in meters or rolls,
-                and your city so our team can confirm the current wholesale
-                rate, stock availability and delivery details.
+                For rates and stock, WhatsApp your fabric name, shade, quantity and city at 0313 5288233. Showrooms in Lahore and Karachi. Supply all over Pakistan.
               </p>
 
-              <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
-                Wholesale Fabric Delivery Across Pakistan
-              </h3>
-
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-                Orders are dispatched from Lahore and Karachi to Islamabad,
-                all other cities across Pakistan
-                and Sindh. Whether you need sofa fabric for a furniture
-                workshop, curtain fabric for a furnishing store or velvet
-                fabric by the roll for resale, share your requirement on
-                WhatsApp for the latest wholesale price per yard or meter.
-              </p>
-
-              <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
-                Fabrics Available for Wholesale Inquiry
-              </h3>
-
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-                Select your fabric interest in the quote form above. For the
-                published Mosha Velvet collection, you can view the full shade
-                range in the{" "}
-                <Link
-                  href="/digital-catalog/105"
-                  className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-                >
-                  Mosha Velvet CAT No. 105 digital catalog
-                </Link>{" "}
-                or see specifications on the{" "}
-                <Link
-                  href="/products/sofa/mosha-velvet"
-                  className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-                >
-                  Mosha Velvet sofa upholstery fabric
-                </Link>{" "}
-                page.
-              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link href="/digital-catalog" className="underline underline-offset-2 text-xs sm:text-sm text-[#484F39] hover:text-[#C75A28] transition-colors">
+                  Browse Digital Catalog
+                </Link>
+                <Link href="/products/sofa" className="underline underline-offset-2 text-xs sm:text-sm text-[#484F39] hover:text-[#C75A28] transition-colors">
+                  Sofa Fabrics
+                </Link>
+                <Link href="/products/curtains" className="underline underline-offset-2 text-xs sm:text-sm text-[#484F39] hover:text-[#C75A28] transition-colors">
+                  Curtain Fabrics
+                </Link>
+              </div>
             </div>
           </section>
         </main>

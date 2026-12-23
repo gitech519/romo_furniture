@@ -4,11 +4,10 @@ import { ORG_ID, SITE_URL, breadcrumbList } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
 
-const pageTitle =
-  "Contact ROMO Furnishers for Wholesale Fabrics in Pakistan";
+const pageTitle = "Contact ROMO Furnishers | Wholesale Fabric Rates & Quotes";
 
 const pageDescription =
-  "Contact ROMO Furnishers for wholesale furnishing fabric inquiries, mill pricing and bulk orders. Get in touch with our team in Lahore and Karachi.";
+  "Contact ROMO Furnishers for wholesale sofa, curtain and upholstery fabric rates. WhatsApp for quotes. Showrooms in Lahore and Karachi, supply all over Pakistan.";
 
 export const metadata: Metadata = {
   title: pageTitle,
