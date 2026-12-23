@@ -7,7 +7,7 @@ const siteUrl = SITE_URL;
 const pageTitle = "About ROMO Furnishers Wholesale Fabric Supplier in Pakistan";
 
 const pageDescription =
-  "Know ROMO Furnishers, a wholesale supplier of sofa, curtain and velvet furnishing fabrics for furniture stores and fabric dealers across Pakistan.";
+  "About ROMO Furnishers, wholesale sofa fabric, curtain fabric and upholstery fabric supplier in Pakistan. All furnishing fabrics available for B2B buyers.";
 
 export const metadata: Metadata = {
   title: pageTitle,

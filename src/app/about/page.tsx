@@ -78,7 +78,7 @@ const BOTTOM_TICKER_ITEMS = [
   "Curtains Drapery",
   "Cushion Upholstery",
   "Repeat Stock Availability",
-  "B2B Support",
+  "All Fabrics Available",
   "All Over Pakistan",
   "Premium Fabrics",
   "Sofa Fabrics",
@@ -141,15 +141,14 @@ export default function AboutPage() {
             </span>
 
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-light leading-[1.12] mb-3 text-[#2B2C2A] drop-shadow-sm">
-              The Fabric Behind
+              Wholesale Furnishing Fabrics for
               <span className="italic text-[#C75A28]">
                 Beautiful Interiors.
               </span>
             </h1>
 
             <p className="text-xs sm:text-sm text-[#3d4331] font-medium leading-relaxed mb-6 max-w-sm mx-auto lg:mx-0 drop-shadow-sm">
-              Premium upholstery and furnishing fabrics for businesses,
-              designers and interior professionals.
+              ROMO Furnishers supplies wholesale sofa fabric, curtain fabric and upholstery fabric for businesses, designers and interior professionals all over Pakistan.
             </p>
 
             <div>
@@ -180,8 +179,8 @@ export default function AboutPage() {
                     Our Mission
                   </h2>
                   <p className="text-sm sm:text-base text-[#2B2C2A]/90 leading-relaxed font-light">
-                    To meet evolving market needs through quality fabrics,
-                    dependable supply and lasting business relationships.
+                    To meet evolving market needs through quality wholesale furnishing fabrics,
+                    dependable supply and lasting B2B relationships all over Pakistan.
                   </p>
                 </div>
               </div>
@@ -200,8 +199,7 @@ export default function AboutPage() {
                     Our Vision
                   </h2>
                   <p className="text-sm sm:text-base text-[#2B2C2A]/90 leading-relaxed font-light">
-                    To grow as a trusted <u>upholstery</u> fabric brand, expanding our range of Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede and Special Collection fabrics and
-                    reaching new markets through quality and consistency.
+                    To grow as a trusted <u>upholstery</u> fabric brand, offering all furnishing fabrics including Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede and Special Collection fabrics with quality and consistency.
                   </p>
                 </div>
               </div>
@@ -240,7 +238,7 @@ export default function AboutPage() {
                 </p>
                 <p className="text-[11px] text-[#2B2C2A]/90 leading-relaxed font-light">
                   To fulfill the evolving needs of Pakistan&apos;s furnishing
-                  industry through quality products and efficient sourcing.
+                  industry through quality wholesale fabrics and dependable supply.
                 </p>
               </div>
             </div>
@@ -254,8 +252,8 @@ export default function AboutPage() {
                   Our Vision
                 </p>
                 <p className="text-[11px] text-[#2B2C2A]/90 leading-relaxed font-light">
-                  To become a leading furnishing solutions brand with
-                  uncompromised design and dependable inventory.
+                  To become a trusted wholesale furnishing fabric brand with
+                  all fabrics available and dependable stock.
                 </p>
               </div>
             </div>
@@ -291,11 +289,11 @@ export default function AboutPage() {
             </h2>
             <p className="text-xs sm:text-sm text-[#F5F2EB]/70 mt-1">
               <span className="hidden sm:inline">
-                Take a closer look at our fabric collections, featuring
-                distinctive textures and versatile designs.
+                Take a closer look at our wholesale fabric collections, featuring
+                sofa fabric, curtain fabric and upholstery fabric in versatile designs.
               </span>
               <span className="sm:hidden">
-                Tap across our core fabric volumes to inspect texture profiles.
+                Explore our wholesale sofa, curtain and upholstery fabric collections.
               </span>
             </p>
           </div>
@@ -427,7 +425,7 @@ export default function AboutPage() {
                   {item}
                 </span>
                 <span className="text-[#C75A28] text-xs font-serif opacity-90">
-                  ✦
+                  
                 </span>
               </div>
             ))}
