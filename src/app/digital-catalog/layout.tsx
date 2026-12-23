@@ -58,18 +58,18 @@ const PAGE_JSON_LD = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "How do I get the wholesale price of a fabric from the catalog?",
+          name: "How do I get the wholesale price?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Share the catalog number, article number, required meters or rolls and your city on WhatsApp at 0313 5288233. ROMO Furnishers confirms current wholesale rates, stock availability and delivery details for all furnishing fabrics across Pakistan.",
+            text: "Share the catalog number, article number and quantity on WhatsApp at 0313 5288233. ROMO Furnishers confirms the latest wholesale rate and stock.",
           },
         },
         {
           "@type": "Question",
-          name: "Which fabric catalogs are available at ROMO Furnishers?",
+          name: "Are all catalogs available?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "ROMO Furnishers offers all furnishing fabric catalogs and fabric collections, including sofa fabric, curtain fabric, upholstery fabric, velvet, sheer, chenille, jute, organza and more. Contact us on WhatsApp at 0313 5288233 for any catalog or fabric requirement.",
+            text: "Yes. All furnishing fabric catalogs and collections are available. Contact ROMO Furnishers on WhatsApp for any fabric requirement.",
           },
         },
       ],

@@ -215,60 +215,42 @@ export default function DigitalCatalogHub() {
             WHOLESALE FABRIC CATALOG GUIDE
           </span>
           <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
-            Digital Fabric Catalogs for Wholesale Sofa, Curtain and Upholstery Fabric
+            Wholesale Sofa, Curtain and Upholstery Fabric Catalogs
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            ROMO Furnishers digital fabric catalogs help furniture makers, sofa manufacturers, curtain makers, upholstery workshops and furnishing stores browse fabric shades before ordering. We have all furnishing fabrics and catalogs available for B2B buyers, including sofa fabric, curtain fabric, upholstery fabric, cushion fabric, velvet, sheer, chenille, jute, organza, self textured velvet, suede, double mosha and special collection fabrics.
+            Browse ROMO Furnishers digital catalogs to choose sofa fabric, curtain fabric, upholstery fabric and cushion fabric before ordering. All furnishing fabrics and catalogs are available for B2B buyers, including Velvet, Sheer, Chenille, Jute, Organza, Self Textured Velvet, Suede and more.
           </p>
-          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            Open any catalog book to explore shades and fabric options. For wholesale fabric rates, stock availability and bulk orders, share the catalog number and required shades on WhatsApp at 0313 5288233. We supply all over Pakistan.
-          </p>
-
-          <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2 mt-8">
-            All Fabric Catalogs Available
-          </h3>
-          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            ROMO Furnishers offers all fabric catalogs for wholesale furnishing needs. Browse available catalog books for velvet fabrics, sofa upholstery fabrics, curtain fabrics and more. For any catalog, article number or shade requirement, our team will share details, wholesale price and availability on WhatsApp.
-          </p>
-          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            You can also visit our{" "}
-            <Link
-              href="/products/sofa/mosha-velvet"
-              className="underline underline-offset-2 hover:text-[#C75A28] transition-colors"
-            >
-              Mosha Velvet sofa upholstery fabric
-            </Link>{" "}
-            page for product details, or contact us for any other fabric catalog.
+          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
+            Need rates or stock? Send the catalog number and shade on WhatsApp at 0313 5288233. We supply all over Pakistan.
           </p>
 
-          <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2 mt-8">
-            How to Order Wholesale Fabric from the Catalog
+          <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
+            How to Order
           </h3>
           <ol className="list-decimal pl-5 space-y-2 text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-            <li>Open a catalog book and note the catalog number, article number and shade name you want.</li>
-            <li>Message us on WhatsApp at 0313 5288233 with the article number, required meters or rolls and your city.</li>
-            <li>Our team confirms the current wholesale rate, stock availability and delivery details.</li>
-            <li>We supply wholesale furnishing fabrics all over Pakistan.</li>
+            <li>Select the catalog, article number and shade.</li>
+            <li>WhatsApp your required meters or rolls at 0313 5288233.</li>
+            <li>Get current wholesale rate, stock and delivery details.</li>
           </ol>
 
-          <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3 mt-8">
-            Frequently Asked Questions
+          <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3">
+            Quick FAQs
           </h3>
           <div className="space-y-4">
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                How do I get the wholesale price of a fabric from the catalog?
+                How do I get the wholesale price?
               </h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Share the catalog number, article number, required meters or rolls and your city on WhatsApp at 0313 5288233. ROMO Furnishers confirms current wholesale rates, stock availability and delivery details for all furnishing fabrics across Pakistan.
+                Share catalog number, article number and quantity on WhatsApp. We confirm the latest wholesale rate and stock.
               </p>
             </div>
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                Which fabric catalogs are available at ROMO Furnishers?
+                Are all catalogs available?
               </h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                ROMO Furnishers offers all furnishing fabric catalogs and fabric collections, including sofa fabric, curtain fabric, upholstery fabric, velvet, sheer, chenille, jute, organza and more. Contact us on WhatsApp at 0313 5288233 for any catalog or fabric requirement.
+                Yes. All furnishing fabric catalogs and collections are available. Contact us on WhatsApp for any fabric requirement.
               </p>
             </div>
           </div>
