@@ -58,18 +58,26 @@ const PAGE_JSON_LD = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "How do I get the wholesale price?",
+          name: "What is the wholesale sofa fabric price in Pakistan?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Share the catalog number, article number and quantity on WhatsApp at 0313 5288233. ROMO Furnishers confirms the latest wholesale rate and stock.",
+            text: "Price depends on fabric type, GSM, shade and quantity. WhatsApp the catalog number and required meters to ROMO Furnishers at 0313 5288233 for the latest rate.",
           },
         },
         {
           "@type": "Question",
-          name: "Are all catalogs available?",
+          name: "Do you have all fabric catalogs available?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. All furnishing fabric catalogs and collections are available. Contact ROMO Furnishers on WhatsApp for any fabric requirement.",
+            text: "Yes. All furnishing fabric catalogs are available, including sofa, curtain and upholstery fabrics.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do you deliver all over Pakistan?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. ROMO Furnishers supplies wholesale fabrics all over Pakistan. Showrooms are in Lahore and Karachi.",
           },
         },
       ],

@@ -77,12 +77,12 @@ function BookCardContent({ book }: { book: CatalogBook }) {
         )}
 
         <h2 className="sr-only sm:not-sr-only font-serif sm:text-xl lg:text-2xl text-[#2B2C2A] group-hover:text-[#C75A28] transition-colors leading-tight">
-          {book.name ? `${book.catNo} â?" ${book.name}` : book.catNo}
+          {book.name ? `${book.catNo}" ${book.name}` : book.catNo}
         </h2>
 
         {!isReady && (
           <span className="text-[11px] sm:text-xs text-[#C75A28] font-semibold">
-            Available on Request
+            Comming Soon
           </span>
         )}
       </div>
@@ -234,23 +234,31 @@ export default function DigitalCatalogHub() {
           </ol>
 
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3">
-            Quick FAQs
+            FAQs
           </h3>
           <div className="space-y-4">
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                How do I get the wholesale price?
+                What is the wholesale sofa fabric price in Pakistan?
               </h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Share catalog number, article number and quantity on WhatsApp. We confirm the latest wholesale rate and stock.
+                Price depends on fabric type, GSM, shade and quantity. WhatsApp catalog number and required meters for the latest rate.
               </p>
             </div>
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                Are all catalogs available?
+                Do you have all fabric catalogs available?
               </h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Yes. All furnishing fabric catalogs and collections are available. Contact us on WhatsApp for any fabric requirement.
+                Yes. All furnishing fabric catalogs are available, including sofa, curtain and upholstery fabrics.
+              </p>
+            </div>
+            <div>
+              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
+                Do you deliver all over Pakistan?
+              </h4>
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                Yes. We supply wholesale fabrics all over Pakistan. Showrooms are in Lahore and Karachi.
               </p>
             </div>
           </div>
