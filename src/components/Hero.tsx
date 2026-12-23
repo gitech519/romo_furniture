@@ -216,7 +216,7 @@ export default function Hero() {
           id="hero-heading"
           className="
             font-serif
-            text-[27px] min-[380px]:text-[30px] sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl
+            text-[32px] min-[380px]:text-[35px] sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl
             leading-[1.08] tracking-[-0.02em]
             drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]
           "
