@@ -136,7 +136,7 @@ export default function CurtainsHubPage() {
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
               <h3 className="font-serif text-lg text-[#2B2C2A] mb-2">Drapery Fabric Supply Across Pakistan</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Wholesale rolls are dispatched from Lahore and Karachi to Islamabad, Rawalpindi, Faisalabad, Multan and other cities across Punjab and Sindh. Buy curtain fabric by the roll or by the meter for your furnishing business.
+                Wholesale rolls are supplied from our Lahore and Karachi showrooms to customers all over Pakistan. Buy curtain fabric by the roll or by the meter for your furnishing business.
               </p>
             </div>
           </div>

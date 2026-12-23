@@ -470,7 +470,7 @@ function CatalogDetailContent() {
             {catalog.name} is a {catalog.gsm} velvet fabric supplied wholesale by ROMO Furnishers for {catalog.application.toLowerCase()}. This digital fabric catalog shows the full shade range so you can select colors for sofa upholstery, sofa covers, cushions, curtains and drapery before ordering.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
-            Wholesale fabric price in Pakistan depends on shade and order quantity. Share the article number and required meters on WhatsApp at 0313 5288233 for current rates, stock availability and delivery to Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad and Multan.
+            Wholesale fabric price in Pakistan depends on shade and order quantity. Share the article number and required meters on WhatsApp at 0313 5288233 for current rates, stock availability and delivery all over Pakistan.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
             Browse the full catalog above or open the {catalog.name} product page to view available shades.

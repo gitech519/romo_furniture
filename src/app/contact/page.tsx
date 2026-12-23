@@ -563,7 +563,7 @@ export default function ContactPage() {
 
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
                 Orders are dispatched from Lahore and Karachi to Islamabad,
-                Rawalpindi, Faisalabad, Multan and other cities across Punjab
+                all other cities across Pakistan
                 and Sindh. Whether you need sofa fabric for a furniture
                 workshop, curtain fabric for a furnishing store or velvet
                 fabric by the roll for resale, share your requirement on

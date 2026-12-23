@@ -136,7 +136,7 @@ export default function SofaHubPage() {
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
               <h3 className="font-serif text-lg text-[#2B2C2A] mb-2">Sofa Fabric Supply Across Pakistan</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Wholesale rolls are dispatched from Lahore and Karachi to Islamabad, Rawalpindi, Faisalabad, Multan and other cities across Punjab and Sindh. Buy sofa upholstery fabric by the roll or by the meter for your business.
+                Wholesale rolls are supplied from our Lahore and Karachi showrooms to customers all over Pakistan. Buy sofa upholstery fabric by the roll or by the meter for your business.
               </p>
             </div>
           </div>

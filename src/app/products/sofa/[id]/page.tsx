@@ -465,7 +465,7 @@ function SofaDetailContent() {
                 Wholesale sofa fabric rates depend on shade, GSM and order quantity. Share the shade number and required meters on WhatsApp at 0313 5288233 to get the current price and stock update.
               </p>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Delivery is available in Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Multan and other cities across Punjab and Sindh.
+                Delivery is available all over Pakistan.
               </p>
             </div>
           </div>
