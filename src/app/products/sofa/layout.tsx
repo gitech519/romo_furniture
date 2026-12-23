@@ -38,23 +38,23 @@ const FAQ_JSON_LD = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Which fabric is best for sofa upholstery?",
+      name: "Best fabric for sofa?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Velvet, chenille and suede are popular for sofas. The best choice depends on use, color and budget. ROMO Furnishers can help you pick the right option.",
+        text: "Velvet, chenille and suede are common choices. Pick based on use and color.",
       },
     },
     {
       "@type": "Question",
-      name: "What is the sofa fabric price in Pakistan?",
+      name: "Sofa fabric price in Pakistan?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sofa fabric price depends on fabric type, GSM, shade and order quantity. WhatsApp ROMO Furnishers at 0313 5288233 for the latest wholesale rate.",
+        text: "Depends on fabric, GSM, shade and quantity. WhatsApp ROMO Furnishers at 0313 5288233 for the latest rate.",
       },
     },
     {
       "@type": "Question",
-      name: "Do you deliver sofa fabric all over Pakistan?",
+      name: "Do you deliver all over Pakistan?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. ROMO Furnishers has showrooms in Lahore and Karachi and supplies sofa fabric all over Pakistan.",

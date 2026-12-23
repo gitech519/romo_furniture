@@ -120,24 +120,21 @@ export default function SofaHubPage() {
           <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
             Wholesale Sofa Fabric in Pakistan
           </h2>
-          <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            ROMO Furnishers supplies wholesale sofa fabric and sofa upholstery fabric for furniture makers, sofa manufacturers, upholstery workshops and fabric dealers. All furnishing fabrics are available, including Velvet, Chenille, Jute, Suede, Organza, Self Textured Velvet and more.
-          </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-            Looking for sofa cloth, sofa cover fabric or velvet sofa fabric? Choose your shade and order by roll or meter. Showrooms in Lahore and Karachi, supply all over Pakistan.
+            Wholesale sofa fabric, sofa cloth and upholstery fabric for sofas, cushions and covers. All fabrics available, including Velvet, Chenille, Jute and Suede. Showrooms in Lahore & Karachi. Supply all over Pakistan.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-2">Sofa Fabric Price in Pakistan</h3>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-2">Price</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Price depends on fabric type, GSM, shade and quantity. WhatsApp your required meters for the latest rate.
+                Rate depends on fabric, GSM, shade and quantity. WhatsApp 0313 5288233 for today’s rate.
               </p>
             </div>
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-2">Order from Anywhere in Pakistan</h3>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-2">Order</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Visit our Lahore or Karachi showroom, or order on WhatsApp. We supply sofa fabric all over Pakistan.
+                Visit Lahore/Karachi showroom or order on WhatsApp. Delivery all over Pakistan.
               </p>
             </div>
           </div>
@@ -145,21 +142,21 @@ export default function SofaHubPage() {
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3">FAQs</h3>
           <div className="space-y-4">
             <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Which fabric is best for sofa upholstery?</h4>
+              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Best fabric for sofa?</h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Velvet, chenille and suede are popular for sofas. The best choice depends on use, color and budget. We can help you pick the right option.
+                Velvet, chenille and suede are common choices. Pick based on use and color.
               </p>
             </div>
             <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">What is the sofa fabric price in Pakistan?</h4>
+              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Sofa fabric price in Pakistan?</h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Sofa fabric price depends on fabric type, GSM, shade and order quantity. WhatsApp 0313 5288233 for the latest wholesale rate.
+                Depends on fabric, GSM, shade and quantity. WhatsApp 0313 5288233 for latest rate.
               </p>
             </div>
             <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Do you deliver sofa fabric all over Pakistan?</h4>
+              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Do you deliver all over Pakistan?</h4>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Yes. ROMO Furnishers has showrooms in Lahore and Karachi and supplies sofa fabric all over Pakistan.
+                Yes. Showrooms in Lahore & Karachi, supply all over Pakistan.
               </p>
             </div>
           </div>
