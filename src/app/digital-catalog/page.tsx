@@ -77,7 +77,7 @@ function BookCardContent({ book }: { book: CatalogBook }) {
         )}
 
         <h2 className="sr-only sm:not-sr-only font-serif sm:text-xl lg:text-2xl text-[#2B2C2A] group-hover:text-[#C75A28] transition-colors leading-tight">
-          {book.name ? `${book.catNo}" ${book.name}` : book.catNo}
+          {book.name ? `${book.catNo} ${book.name}` : book.catNo}
         </h2>
 
         {!isReady && (

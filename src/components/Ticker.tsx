@@ -44,7 +44,7 @@ export default function Ticker() {
               {item}
             </span>
             <span className="text-[#C75A28] text-xs font-serif opacity-90">
-              ✦
+              
             </span>
           </div>
         ))}
