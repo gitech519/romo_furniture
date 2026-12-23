@@ -30,11 +30,11 @@ export default function ColorVibrancy() {
           </span>
 
           <h2 className="font-serif text-2xl sm:text-4xl xl:text-5xl font-medium leading-[1.12] text-[#F5F2EB] mb-3 lg:mb-4">
-            A Trusted Fabric Supplier for the Furnishing Industry.
+            Trusted Wholesale Fabric Supplier for Furnishing Businesses.
           </h2>
 
           <p className="text-xs sm:text-base leading-relaxed text-[#F5F2EB]/75 max-w-xl mx-auto lg:mx-0 mb-4 lg:mb-6">
-            We supply all furnishing fabrics to showrooms, interior designers and businesses across the furnishing industry all over Pakistan.
+            ROMO Furnishers supplies sofa fabric, curtain fabric and upholstery fabric to showrooms, interior designers and furnishing businesses all over Pakistan.
           </p>
 
           <Link
