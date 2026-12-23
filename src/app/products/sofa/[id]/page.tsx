@@ -439,33 +439,29 @@ function SofaDetailContent() {
             WHOLESALE SOFA FABRIC GUIDE
           </span>
           <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
-            {product.name} Sofa Fabric and Sofa Upholstery Fabric Details
+            {product.name} Sofa Fabric for Upholstery
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            {product.name} is a premium sofa upholstery fabric from ROMO Furnishers, supplied wholesale in {product.catNo} with {product.gsm} weight and {product.shadesCount.toLowerCase()}. Its soft velvet surface and rich color depth make it a practical choice for sofa fabric, sofa covers, cushions, headboards and curtain panels.
+            {product.name} ({product.catNo}) is a {product.gsm} velvet fabric for sofa upholstery, sofa covers, cushions and headboards. {product.shadesCount} available for furniture makers and upholstery workshops.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-            Furniture makers, upholstery workshops, sofa dealers and furnishing stores across Pakistan buy this sofa cloth in ready rolls. Available shades range from Pearl Cream, Ivory Cream and Warm Camel to Burgundy, Deep Teal, Midnight Navy and Jet Black.
+            Choose your shade, then WhatsApp for latest rate and stock. Showrooms in Lahore & Karachi. Supply all over Pakistan.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Fabric Specifications</h3>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Sofa Fabric Details</h3>
               <ul className="text-xs sm:text-sm text-[#2B2C2A]/75 space-y-2">
                 <li>Catalog: {product.catNo}</li>
                 <li>Fabric: {product.name} Velvet</li>
                 <li>Weight: {product.gsm}</li>
                 <li>Shades: {product.shadesCount.replace(" Colors Available", " shades")}</li>
-                <li>Application: Sofa upholstery, cushions and curtains</li>
-                <li>Supply: Wholesale rolls across Pakistan</li>
+                <li>Use: Sofa upholstery, sofa covers, cushions</li>
               </ul>
             </div>
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Wholesale Sofa Fabric Price in Pakistan</h3>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
-                Wholesale sofa fabric rates depend on shade, GSM and order quantity. Share the shade number and required meters on WhatsApp at 0313 5288233 to get the current price and stock update.
-              </p>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Get Rate on WhatsApp</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Delivery is available all over Pakistan.
+                Share article number and meters on WhatsApp 0313 5288233 for wholesale sofa fabric rate and stock.
               </p>
             </div>
           </div>

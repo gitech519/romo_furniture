@@ -439,33 +439,29 @@ function SofaDetailContent() {
             WHOLESALE CURTAIN FABRIC GUIDE
           </span>
           <h2 className="font-serif text-2xl sm:text-3xl text-[#2B2C2A] tracking-tight leading-tight mb-4">
-            {product.name} Curtain Fabric and Drapery Fabric Details
+            {product.name} Curtain Fabric for Drapery
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            {product.name} is a premium curtain fabric from ROMO Furnishers, supplied wholesale in {product.catNo} with {product.gsm} weight and {product.shadesCount.toLowerCase()}. Its soft velvet texture gives drapery a rich fall and is suitable for living room curtains, bedroom curtains, cushions and matching sofa upholstery.
+            {product.name} ({product.catNo}) is a {product.gsm} velvet fabric for curtains, drapery and window styling. {product.shadesCount} available for curtain makers, furnishing stores and interior projects.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-            Curtain makers, furnishing stores and interior businesses across Pakistan buy this drapery fabric in ready rolls. Available shades range from Pearl Cream, Ivory Cream and Warm Camel to Burgundy, Deep Teal, Midnight Navy and Jet Black.
+            Choose your shade, then WhatsApp for latest rate and stock. Showrooms in Lahore & Karachi. Supply all over Pakistan.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Fabric Specifications</h3>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Curtain Fabric Details</h3>
               <ul className="text-xs sm:text-sm text-[#2B2C2A]/75 space-y-2">
                 <li>Catalog: {product.catNo}</li>
                 <li>Fabric: {product.name} Velvet</li>
                 <li>Weight: {product.gsm}</li>
                 <li>Shades: {product.shadesCount.replace(" Colors Available", " shades")}</li>
-                <li>Application: Curtains, drapery and sofa upholstery</li>
-                <li>Supply: Wholesale rolls across Pakistan</li>
+                <li>Use: Curtains, drapery, window styling</li>
               </ul>
             </div>
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Wholesale Curtain Fabric Price in Pakistan</h3>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
-                Wholesale curtain fabric rates depend on shade, GSM and order quantity. Share the shade number and required meters on WhatsApp at 0313 5288233 to get the current price and stock update.
-              </p>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Get Rate on WhatsApp</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Delivery is available all over Pakistan.
+                Share article number and meters on WhatsApp 0313 5288233 for wholesale curtain fabric rate and stock.
               </p>
             </div>
           </div>

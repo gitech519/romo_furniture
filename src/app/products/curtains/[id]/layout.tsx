@@ -1,17 +1,8 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
-import { MOSHA_VELVET_PRODUCT, SITE_URL } from "@/lib/seo";
+import { MOSHA_VELVET_PRODUCT, SITE_URL, breadcrumbList } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
-
-/**
- * Curtain product slugs whose primary page lives under another category.
- * They stay accessible (linked from /products/curtains) but point their
- * canonical + og:url at the primary page so Google sees only one URL.
- */
-const PRIMARY_PRODUCT_PATHS: Record<string, string> = {
-  "mosha-velvet": "/products/sofa/mosha-velvet",
-};
 
 type Props = {
   params: Promise<{ id: string }>;
@@ -28,30 +19,54 @@ export async function generateMetadata({
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
 
-  const canonicalPath = PRIMARY_PRODUCT_PATHS[id] ?? `/products/curtains/${id}`;
-  const canonical = `${siteUrl}${canonicalPath}`;
+  const canonical = `${siteUrl}/products/curtains/${id}`;
 
-  const title = `${productName} Curtain Fabric Wholesale in Pakistan by ROMO`;
+  const title =
+    id === "mosha-velvet"
+      ? "Mosha Velvet Curtain Fabric CAT 105 | ROMO Furnishers"
+      : `${productName} Curtain Fabric | ROMO Furnishers`;
 
-  const description = `Buy ${productName} curtain fabric and drapery fabric wholesale from ROMO Furnishers. Check shades, GSM and stock for furnishing businesses in Pakistan.`;
+  const description =
+    id === "mosha-velvet"
+      ? "Mosha Velvet curtain fabric CAT 105, 220 GSM, 36 shades. Wholesale drapery fabric in Pakistan. Lahore & Karachi showrooms, supply all over Pakistan."
+      : `Buy ${productName} curtain and drapery fabric from ROMO Furnishers. All furnishing fabrics available. Lahore and Karachi showrooms, supply all over Pakistan.`;
 
   return {
     title,
     description,
-
     alternates: {
       canonical,
     },
-
     openGraph: {
       type: "website",
       url: canonical,
       siteName: "ROMO Furnishers",
       title,
       description,
+      locale: "en_PK",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
     },
   };
 }
+
+const MOSHA_PRODUCT_PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    MOSHA_VELVET_PRODUCT,
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Curtain Fabric", path: "/products/curtains" },
+        { name: "Mosha Velvet", path: "/products/curtains/mosha-velvet" },
+      ]),
+      "@id": `${siteUrl}/products/curtains/mosha-velvet#breadcrumb`,
+    },
+  ],
+};
 
 export default async function CurtainProductLayout({
   children,
@@ -64,14 +79,7 @@ export default async function CurtainProductLayout({
 
   return (
     <>
-      {id === "mosha-velvet" && (
-        <JsonLd
-          data={{
-            "@context": "https://schema.org",
-            "@graph": [MOSHA_VELVET_PRODUCT],
-          }}
-        />
-      )}
+      {id === "mosha-velvet" && <JsonLd data={MOSHA_PRODUCT_PAGE_JSON_LD} />}
       {children}
     </>
   );
