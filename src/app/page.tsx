@@ -128,9 +128,7 @@ export default function Home() {
             <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
               Our fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede Velvet. We have all furnishing fabrics available, including Mosha Velvet and many more options for sofa upholstery, sofa covers, curtains, drapery, cushions and headboards. ROMO Furnishers provides wholesale furnishing fabrics for every business need across Pakistan.
             </p>
-            <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-              Common searches we serve: wholesale sofa fabric in Pakistan, curtain fabric wholesale, upholstery fabric for sofa, velvet fabric for sofa, sheer curtain fabric, sofa cover fabric, cushion fabric and furnishing fabric supplier for B2B buyers.
-            </p>
+            
             <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">
               Wholesale Fabric Price in Pakistan
             </h3>
