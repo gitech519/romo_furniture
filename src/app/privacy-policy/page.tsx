@@ -77,18 +77,14 @@ export default function PrivacyPolicyPage() {
                   Information collected automatically
                 </h2>
                 <p className="mb-3">
-                  Like most websites, our hosting provider may process standard
-                  technical information such as your IP address, browser type,
-                  device type, pages visited, referring page and timestamps.
-                  This information helps us deliver the website, keep it secure,
-                  prevent abuse and understand basic performance.
+                  Our hosting may collect basic technical data such as IP
+                  address, browser, device and pages visited to run and secure
+                  the website.
                 </p>
                 <p>
-                  This website does not use its own advertising cookies,
-                  advertising pixels or third-party analytics trackers. We do
-                  not collect payment card details on this website, and we do
-                  not ask you to send bank or card details through the contact
-                  form.
+                  We do not collect card or payment details on this website.
+                  Please do not share bank or card details in the contact form
+                  or WhatsApp.
                 </p>
               </section>
 
