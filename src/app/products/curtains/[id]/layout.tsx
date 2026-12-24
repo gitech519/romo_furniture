@@ -23,12 +23,12 @@ export async function generateMetadata({
 
   const title =
     id === "mosha-velvet"
-      ? "Mosha Velvet Curtain Fabric CAT 105 | ROMO Furnishers"
-      : `${productName} Curtain Fabric | ROMO Furnishers`;
+      ? "Mosha Velvet Curtain Fabric Wholesale in Pakistan by ROMO Furnishers"
+      : `${productName} Curtain Fabric by ROMO Furnishers`;
 
   const description =
     id === "mosha-velvet"
-      ? "Mosha Velvet curtain fabric CAT 105, 220 GSM, 36 shades. Wholesale drapery fabric in Pakistan. Lahore & Karachi showrooms, supply all over Pakistan."
+      ? "Mosha Velvet CAT 105 curtain fabric, 220 GSM, 36 shades for curtains and drapery. Wholesale rates. Lahore & Karachi showrooms, all over Pakistan."
       : `Buy ${productName} curtain and drapery fabric from ROMO Furnishers. All furnishing fabrics available. Lahore and Karachi showrooms, supply all over Pakistan.`;
 
   return {

@@ -27,12 +27,12 @@ export async function generateMetadata({
 
   const title =
     id === "mosha-velvet"
-      ? "Mosha Velvet Sofa Fabric CAT 105 | ROMO Furnishers"
-      : `${productName} Sofa Upholstery Fabric | ROMO Furnishers`;
+      ? "Mosha Velvet Sofa Fabric Wholesale in Pakistan by ROMO Furnishers"
+      : `${productName} Sofa Upholstery Fabric by ROMO Furnishers`;
 
   const description =
     id === "mosha-velvet"
-      ? "Mosha Velvet sofa upholstery fabric CAT 105, 220 GSM, 36 shades. Wholesale sofa fabric in Pakistan. Lahore & Karachi showrooms, supply all over Pakistan."
+      ? "Mosha Velvet CAT 105 sofa fabric, 220 GSM, 36 shades. Wholesale velvet for sofas, cushions and upholstery. Lahore & Karachi showrooms, all over Pakistan."
       : `Buy ${productName} sofa upholstery fabric from ROMO Furnishers. All furnishing fabrics available. Lahore and Karachi showrooms, supply all over Pakistan.`;
 
   return {

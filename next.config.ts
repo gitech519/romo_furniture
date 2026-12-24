@@ -24,6 +24,21 @@ const nextConfig: NextConfig = {
     },
   },
 
+  async redirects() {
+    return [
+      {
+        source: "/products/sofa-fabric",
+        destination: "/products/sofa",
+        permanent: true,
+      },
+      {
+        source: "/products/sofa-fabric/:path*",
+        destination: "/products/sofa",
+        permanent: true,
+      },
+    ];
+  },
+
   async headers() {
     const securityHeaders = [
       { key: "X-Frame-Options", value: "SAMEORIGIN" },
