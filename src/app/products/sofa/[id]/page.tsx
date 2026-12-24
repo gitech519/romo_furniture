@@ -246,7 +246,7 @@ function SofaDetailContent() {
             </Link>
             <div className="flex items-baseline justify-between gap-3">
               <h1 className="font-serif text-lg sm:text-xl tracking-tight">
-                {product.name} Sofa Upholstery Fabric in Pakistan
+                {product.name} Sofa Fabric in Pakistan
               </h1>
               <span className="text-[10px] uppercase tracking-wider text-[#484F39] font-bold shrink-0">
                 {product.catNo}
@@ -442,7 +442,7 @@ function SofaDetailContent() {
             {product.name} Sofa Fabric for Upholstery
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            {product.name} ({product.catNo}) is a {product.gsm} velvet fabric for sofa upholstery, sofa covers, cushions and headboards. {product.shadesCount} available for furniture makers and upholstery workshops.
+            {product.name} ({product.catNo}) is a {product.gsm} velvet sofa fabric for upholstery, sofa covers, cushions and headboards. {product.shadesCount.replace(" Colors Available", " shades")} available for furniture makers and upholstery workshops.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
             Choose your shade, then WhatsApp for latest rate and stock. Showrooms in Lahore & Karachi. Supply all over Pakistan.

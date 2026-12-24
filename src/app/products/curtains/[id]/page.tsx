@@ -246,7 +246,7 @@ function SofaDetailContent() {
             </Link>
             <div className="flex items-baseline justify-between gap-3">
               <h1 className="font-serif text-lg sm:text-xl tracking-tight">
-                {product.name} Curtain and Drapery Fabric in Pakistan
+                {product.name} Curtain Fabric in Pakistan
               </h1>
               <span className="text-[10px] uppercase tracking-wider text-[#484F39] font-bold shrink-0">
                 {product.catNo}
@@ -442,7 +442,7 @@ function SofaDetailContent() {
             {product.name} Curtain Fabric for Drapery
           </h2>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
-            {product.name} ({product.catNo}) is a {product.gsm} velvet fabric for curtains, drapery and window styling. {product.shadesCount.replace(" Colors Available", " shades")} available for curtain makers, furnishing stores and interior projects.
+            {product.name} ({product.catNo}) is a {product.gsm} velvet curtain fabric for curtains, drapery and window styling. {product.shadesCount.replace(" Colors Available", " shades")} available for curtain makers, furnishing stores and interior projects.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
             Choose your shade, then WhatsApp for latest rate and stock. Showrooms in Lahore & Karachi. Supply all over Pakistan.
