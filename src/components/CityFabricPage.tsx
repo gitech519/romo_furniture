@@ -18,8 +18,6 @@ export type CityPageContent = {
   h1: string;
   intro: string;
   heroImage: string;
-  categoryTitle: string;
-  categoryIntro: string;
   fabricTitle: string;
   fabricIntro: string;
   catalogTitle: string;
@@ -59,29 +57,6 @@ const THEMES = {
   },
 } as const;
 
-const CATEGORIES = [
-  {
-    name: "Sofa Fabric",
-    href: "/products/sofa",
-    cta: "View Sofa Fabric",
-  },
-  {
-    name: "Curtain Fabric",
-    href: "/products/curtains",
-    cta: "View Curtain Fabric",
-  },
-  {
-    name: "Cushion Fabric",
-    href: null,
-    cta: "Ask on WhatsApp",
-  },
-  {
-    name: "Sofa Cover Fabric",
-    href: null,
-    cta: "Ask on WhatsApp",
-  },
-] as const;
-
 const FABRICS = [
   { name: "Velvet", image: "/fabrics/velvet.webp" },
   { name: "Sheer", image: "/fabrics/sheer.webp" },
@@ -100,37 +75,37 @@ const CATALOGS = [
   {
     no: "101",
     name: "Mosha Velvet",
-    image: "/catalog101/101book.webp",
+    images: { lahore: "/catalog101/101book.webp", karachi: "/about/101.webp" },
     href: null,
   },
   {
     no: "105",
     name: "Mosha Velvet",
-    image: "/catalog105/105book.webp",
+    images: { lahore: "/catalog105/105book.webp", karachi: "/about/105.webp" },
     href: "/digital-catalog/105",
   },
   {
     no: "201",
     name: "Double Mosha",
-    image: "/catalog201/201book.webp",
+    images: { lahore: "/catalog201/201book.webp", karachi: "/about/201.webp" },
     href: null,
   },
   {
     no: "202",
     name: "Self Print",
-    image: "/catalog202/202book.webp",
+    images: { lahore: "/catalog202/202book.webp", karachi: "/about/202.webp" },
     href: null,
   },
   {
     no: "301",
     name: "Sheer Drapery",
-    image: "/catalog301/301book.webp",
+    images: { lahore: "/catalog301/301book.webp", karachi: "/about/301.webp" },
     href: null,
   },
   {
     no: "401",
     name: "Special Collection",
-    image: "/catalog401/401book.webp",
+    images: { lahore: "/catalog401/401book.webp", karachi: "/about/401.webp" },
     href: null,
   },
 ] as const;
@@ -220,55 +195,6 @@ export default function CityFabricPage({
         </div>
       </section>
 
-      {/* SHOP BY CATEGORY */}
-      <section className="bg-white px-4 sm:px-6 lg:px-10 py-8 sm:py-12">
-        <div className="max-w-6xl mx-auto">
-          <div className="mb-5">
-            <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#C75A28] font-bold block mb-2">
-              Shop by Category
-            </span>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#2B2C2A] tracking-tight leading-tight">
-              {content.categoryTitle}
-            </h2>
-            <p className="text-xs sm:text-sm text-[#2B2C2A]/65 leading-relaxed mt-2 max-w-2xl">
-              {content.categoryIntro}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
-            {CATEGORIES.map((category) => (
-              <article
-                key={category.name}
-                className={`rounded-2xl p-4 sm:p-5 flex flex-col ${theme.categoryBg}`}
-              >
-                <h3 className="font-serif text-lg sm:text-2xl text-[#2B2C2A] leading-tight mb-3 sm:mb-4">
-                  {category.name}
-                </h3>
-                {category.href ? (
-                  <Link
-                    href={category.href}
-                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors"
-                  >
-                    {category.cta}
-                  </Link>
-                ) : (
-                  <a
-                    href={whatsappHref(
-                      `Hi ROMO, I am a trade buyer in ${city} and want ${category.name.toLowerCase()} rates and shade availability.`,
-                    )}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors"
-                  >
-                    {category.cta}
-                  </a>
-                )}
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* FABRICS */}
       <section className="px-4 sm:px-6 lg:px-10 py-8 sm:py-12">
         <div className="max-w-6xl mx-auto">
@@ -290,7 +216,13 @@ export default function CityFabricPage({
                 key={fabric.name}
                 className="snap-start shrink-0 w-[46%] sm:w-auto bg-white rounded-2xl overflow-hidden flex flex-col"
               >
-                <div className="relative aspect-[4/3] w-full bg-[#EFECE6] overflow-hidden">
+                <div
+                  className={`relative w-full bg-[#EFECE6] overflow-hidden ${
+                    content.theme === "karachi"
+                      ? "aspect-square"
+                      : "aspect-[4/3]"
+                  }`}
+                >
                   <Image
                     src={fabric.image}
                     alt={`${fabric.name} fabric in ${city} by ROMO Furnishers`}
@@ -341,10 +273,16 @@ export default function CityFabricPage({
                 key={catalog.no}
                 className={`snap-start shrink-0 w-[46%] sm:w-auto rounded-2xl overflow-hidden flex flex-col ${theme.categoryBg}`}
               >
-                <div className="relative aspect-square w-full bg-[#EFECE6] overflow-hidden">
+                <div
+                  className={`relative w-full bg-[#EFECE6] overflow-hidden ${
+                    content.theme === "karachi"
+                      ? "aspect-[3/4]"
+                      : "aspect-square"
+                  }`}
+                >
                   <Image
-                    src={catalog.image}
-                    alt={`ROMO Furnishers CAT No. ${catalog.no} ${catalog.name} fabric catalog cover`}
+                    src={catalog.images[content.theme]}
+                    alt={`ROMO Furnishers CAT No. ${catalog.no} ${catalog.name} fabric catalog`}
                     fill
                     sizes="(max-width: 639px) 46vw, (max-width: 1023px) 33vw, 360px"
                     className="object-cover"

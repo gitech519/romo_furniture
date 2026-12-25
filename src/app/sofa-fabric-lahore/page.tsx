@@ -35,11 +35,8 @@ const content: CityPageContent = {
   eyebrow: "Wholesale Fabric in Lahore",
   h1: "Wholesale Sofa and Curtain Fabric in Lahore for Furniture Businesses",
   intro:
-    "ROMO Furnishers supplies wholesale curtain fabric, cushion fabric and sofa fabric in Lahore. Explore 8 fabrics and 6 catalogs for sofa makers, curtain makers, upholstery workshops and fabric retailers, then message us on WhatsApp for rates.",
+    "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric and cushion fabric in Lahore. Browse 8 fabrics and 6 catalogs for furniture makers, curtain makers, upholstery workshops and fabric retailers, then message us on WhatsApp for rates.",
   heroImage: "/about/About%20us.webp",
-  categoryTitle: "Curtain, Cushion and Sofa Fabrics for Lahore Buyers",
-  categoryIntro:
-    "Fabric for sofas, curtains, cushions and sofa covers from one Lahore wholesale supplier.",
   fabricTitle: "8 Wholesale Fabrics in Lahore",
   fabricIntro:
     "Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede.",
