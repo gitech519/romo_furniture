@@ -156,18 +156,18 @@ export default function CityFabricPage({
                 {content.intro}
               </p>
 
-              <div className="flex flex-wrap items-center gap-2.5 mt-5">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-2.5 mt-5">
                 <a
                   href={heroWhatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center justify-center text-white text-[11px] sm:text-xs uppercase tracking-widest font-bold px-6 py-3.5 rounded-full transition-colors ${theme.primaryBtn}`}
+                  className={`inline-flex items-center justify-center text-white text-[11px] sm:text-xs uppercase tracking-widest font-bold px-6 py-3.5 rounded-full transition-colors w-full sm:w-auto ${theme.primaryBtn}`}
                 >
                   WhatsApp for Wholesale Rates
                 </a>
                 <Link
                   href="/digital-catalog"
-                  className="inline-flex items-center justify-center bg-white hover:bg-[#EFECE6] text-[#2B2C2A] text-[11px] sm:text-xs uppercase tracking-widest font-bold px-6 py-3.5 rounded-full transition-colors"
+                  className="inline-flex items-center justify-center bg-white hover:bg-[#EFECE6] text-[#2B2C2A] text-[11px] sm:text-xs uppercase tracking-widest font-bold px-6 py-3.5 rounded-full transition-colors w-full sm:w-auto"
                 >
                   View Catalogs
                 </Link>
@@ -210,11 +210,11 @@ export default function CityFabricPage({
             </p>
           </div>
 
-          <div className="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-4 sm:gap-5 sm:overflow-visible">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5">
             {FABRICS.map((fabric) => (
               <article
                 key={fabric.name}
-                className="snap-start shrink-0 w-[46%] sm:w-auto bg-white rounded-2xl overflow-hidden flex flex-col"
+                className="min-w-0 bg-white rounded-2xl overflow-hidden flex flex-col"
               >
                 <div
                   className={`relative w-full bg-[#EFECE6] overflow-hidden ${
@@ -227,12 +227,12 @@ export default function CityFabricPage({
                     src={fabric.image}
                     alt={`${fabric.name} fabric in ${city} by ROMO Furnishers`}
                     fill
-                    sizes="(max-width: 639px) 46vw, (max-width: 1023px) 50vw, 280px"
+                    sizes="(max-width: 639px) 50vw, (max-width: 1023px) 50vw, 280px"
                     className="object-cover"
                   />
                 </div>
-                <div className="p-3 sm:p-4 flex flex-col flex-1">
-                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight mb-3">
+                <div className="p-2.5 sm:p-4 flex flex-col flex-1">
+                  <h3 className="font-serif text-[15px] sm:text-xl text-[#2B2C2A] leading-tight mb-2.5 sm:mb-3">
                     {fabric.name}
                   </h3>
                   <a
@@ -241,7 +241,7 @@ export default function CityFabricPage({
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
+                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-2 sm:px-3 py-2.5 leading-tight rounded-lg transition-colors text-center"
                   >
                     Ask Rate on WhatsApp
                   </a>
@@ -267,11 +267,11 @@ export default function CityFabricPage({
             </p>
           </div>
 
-          <div className="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-3 sm:gap-5 sm:overflow-visible">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-5">
             {CATALOGS.map((catalog) => (
               <article
                 key={catalog.no}
-                className={`snap-start shrink-0 w-[46%] sm:w-auto rounded-2xl overflow-hidden flex flex-col ${theme.categoryBg}`}
+                className={`min-w-0 rounded-2xl overflow-hidden flex flex-col ${theme.categoryBg}`}
               >
                 <div
                   className={`relative w-full bg-[#EFECE6] overflow-hidden ${
@@ -284,21 +284,21 @@ export default function CityFabricPage({
                     src={catalog.images[content.theme]}
                     alt={`ROMO Furnishers CAT No. ${catalog.no} ${catalog.name} fabric catalog`}
                     fill
-                    sizes="(max-width: 639px) 46vw, (max-width: 1023px) 33vw, 360px"
+                    sizes="(max-width: 639px) 50vw, (max-width: 1023px) 33vw, 360px"
                     className="object-cover"
                   />
                 </div>
-                <div className="p-3 sm:p-4 flex flex-col flex-1">
+                <div className="p-2.5 sm:p-4 flex flex-col flex-1">
                   <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-[#C75A28] font-bold">
                     CAT No. {catalog.no}
                   </span>
-                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight mt-1 mb-3">
+                  <h3 className="font-serif text-[15px] sm:text-xl text-[#2B2C2A] leading-tight mt-1 mb-2.5 sm:mb-3">
                     {catalog.name}
                   </h3>
                   {catalog.href ? (
                     <Link
                       href={catalog.href}
-                      className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
+                      className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-2 sm:px-3 py-2.5 leading-tight rounded-lg transition-colors text-center"
                     >
                       View Catalog {catalog.no}
                     </Link>
@@ -309,7 +309,7 @@ export default function CityFabricPage({
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
+                      className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-2 sm:px-3 py-2.5 leading-tight rounded-lg transition-colors text-center"
                     >
                       Request Catalog {catalog.no}
                     </a>
@@ -353,10 +353,10 @@ export default function CityFabricPage({
                 <p className="text-xs sm:text-sm text-[#2B2C2A]/70 leading-relaxed mt-2 mb-4 flex-1">
                   {showroom.address}
                 </p>
-                <div className="flex flex-wrap gap-2.5">
+                <div className="flex flex-col sm:flex-row sm:flex-wrap gap-2.5">
                   <a
                     href="tel:+923135288233"
-                    className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[10px] sm:text-[11px] uppercase tracking-wider font-bold px-4 py-2.5 rounded-full transition-colors"
+                    className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[10px] sm:text-[11px] uppercase tracking-wider font-bold px-4 py-2.5 rounded-full transition-colors w-full sm:w-auto"
                   >
                     Call 0313 5288233
                   </a>
@@ -366,7 +366,7 @@ export default function CityFabricPage({
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center bg-white hover:bg-[#EFECE6] text-[#2B2C2A] text-[10px] sm:text-[11px] uppercase tracking-wider font-bold px-4 py-2.5 rounded-full transition-colors"
+                    className="inline-flex items-center justify-center bg-white hover:bg-[#EFECE6] text-[#2B2C2A] text-[10px] sm:text-[11px] uppercase tracking-wider font-bold px-4 py-2.5 rounded-full transition-colors w-full sm:w-auto"
                   >
                     WhatsApp Stock Check
                   </a>
