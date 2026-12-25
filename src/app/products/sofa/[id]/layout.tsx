@@ -1,10 +1,6 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
-import {
-  MOSHA_VELVET_PRODUCT,
-  SITE_URL,
-  breadcrumbList,
-} from "@/lib/seo";
+import { SITE_URL, breadcrumbList } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
 
@@ -60,7 +56,6 @@ export async function generateMetadata({
 const MOSHA_PRODUCT_PAGE_JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
-    MOSHA_VELVET_PRODUCT,
     {
       ...breadcrumbList([
         { name: "Home", path: "/" },

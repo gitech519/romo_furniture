@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
-import { ORG_ID, SITE_URL, breadcrumbList } from "@/lib/seo";
+import { SITE_URL, breadcrumbList } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
 
@@ -73,51 +73,6 @@ function catalogProductJsonLd(id: string) {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Product",
-        "@id": `${canonical}#product`,
-        name: `${catalog.name} CAT No. ${id} Digital Fabric Catalog`,
-        url: canonical,
-        image: [
-          `${siteUrl}/catalog${id}/${id}book.webp`,
-          `${siteUrl}/products/Sofa%20product.webp`,
-        ],
-        description: `${catalog.name} CAT No. ${id} is a ${catalog.gsm} velvet fabric in ${catalog.shades} for ${catalog.application}, supplied wholesale by ROMO Furnishers across Pakistan.`,
-        category: "Wholesale upholstery and drapery fabric",
-        material: "Velvet",
-        brand: {
-          "@type": "Brand",
-          name: "ROMO Furnishers",
-        },
-        manufacturer: {
-          "@type": "Organization",
-          "@id": ORG_ID,
-          name: "ROMO Furnishers",
-          url: `${siteUrl}/`,
-        },
-        additionalProperty: [
-          {
-            "@type": "PropertyValue",
-            name: "Catalog number",
-            value: `CAT No. ${id}`,
-          },
-          {
-            "@type": "PropertyValue",
-            name: "Weight",
-            value: catalog.gsm,
-          },
-          {
-            "@type": "PropertyValue",
-            name: "Shades",
-            value: catalog.shades,
-          },
-          {
-            "@type": "PropertyValue",
-            name: "Application",
-            value: "Sofa upholstery and drapery",
-          },
-        ],
-      },
       {
         ...breadcrumbList([
           { name: "Home", path: "/" },

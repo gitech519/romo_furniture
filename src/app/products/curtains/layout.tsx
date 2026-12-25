@@ -1,10 +1,6 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
-import {
-  MOSHA_VELVET_PRODUCT,
-  SITE_URL,
-  breadcrumbList,
-} from "@/lib/seo";
+import { SITE_URL, breadcrumbList } from "@/lib/seo";
 
 const siteUrl = SITE_URL;
 
@@ -76,17 +72,6 @@ const PAGE_JSON_LD = {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: `${siteUrl}/`,
-      },
-      mainEntity: {
-        "@type": "ItemList",
-        numberOfItems: 1,
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            item: MOSHA_VELVET_PRODUCT,
-          },
-        ],
       },
       breadcrumb: {
         "@id": `${siteUrl}/products/curtains#breadcrumb`,
