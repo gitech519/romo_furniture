@@ -144,7 +144,7 @@ export default function Footer() {
                 href="/lahore-warehouse"
                 className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
               >
-              Sofa Fabric in Lahore Warehouse
+               Sofa Fabric in Lahore Warehouse
               </Link>
             </li>
 
