@@ -37,12 +37,6 @@ const content: CityPageContent = {
   intro:
     "ROMO Furnishers supplies wholesale curtain fabric, cushion fabric and sofa fabric in Karachi from our Block 7 hub. Explore 8 fabrics and 6 catalogs for sofa manufacturers, curtain makers, upholstery workshops and fabric retailers, then message us on WhatsApp for rates.",
   heroImage: "/Gallery/Romo%20Curtains.webp",
-  highlights: [
-    "Curtain Fabric",
-    "Cushion Fabric",
-    "Sofa Fabric",
-    "8 Fabrics, 6 Catalogs",
-  ],
   categoryTitle: "Curtain, Cushion and Sofa Fabrics for Karachi Buyers",
   categoryIntro:
     "Fabric for sofas, curtains, cushions and sofa covers from one Karachi wholesale hub.",
@@ -51,10 +45,10 @@ const content: CityPageContent = {
     "Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede.",
   catalogTitle: "6 Fabric Catalogs for Karachi Buyers",
   catalogIntro:
-    "Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401.",
+    "View CAT No. 105 or message us on WhatsApp for the other catalog details and wholesale rates.",
   showroomTitle: "Our Karachi and Lahore Showrooms",
   showroomIntro:
-    "Visit our Karachi hub in Block 7 or message us before visiting to confirm stock and wholesale rates.",
+    "Visit our Karachi hub in Block 7 or message us before visiting to confirm stock, rates and dispatch.",
   showrooms: [
     {
       city: "Karachi",
@@ -77,7 +71,7 @@ const content: CityPageContent = {
     {
       question: "Where can I buy wholesale sofa and curtain fabric in Karachi?",
       answer:
-        "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric to trade buyers in Karachi from its Karachi hub at Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan. Message us on WhatsApp at 0313 5288233 with your required fabric, shades and quantity.",
+        "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric to trade buyers in Karachi from its Karachi hub at Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan. Message us on WhatsApp at 0313 5288233 with your required fabric, shades and quantity. Orders are prepared for dispatch from our Karachi hub.",
     },
     {
       question: "Which fabrics and catalogs are available for Karachi buyers?",
@@ -97,7 +91,7 @@ const content: CityPageContent = {
   ],
   ctaTitle: "Request Wholesale Fabric Rates for Karachi",
   ctaText:
-    "Send your fabric choice, shade list and quantity on WhatsApp. Our team will share current wholesale rates and shade availability for Karachi.",
+    "Send your fabric choice, shade list and quantity on WhatsApp. Our team will share current wholesale rates and confirm dispatch from our Karachi hub.",
   whatsappMessage:
     "Hi ROMO, I am a trade buyer in Karachi and would like wholesale rates for sofa, curtain and cushion fabric.",
 };
