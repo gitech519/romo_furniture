@@ -86,7 +86,7 @@ const content: CityPageContent = {
     {
       question: "Can I order fabric for cushions and sofa covers in Lahore?",
       answer:
-        "Yes. You can order fabric for cushion covers, sofa covers, sofa upholstery and matching curtains from the same shade range. Share your fabric and shade requirements on WhatsApp to confirm availability and rates.",
+        "Yes. ROMO Furnishers supplies wholesale cushion fabric and sofa cover fabric to trade buyers in Lahore. Send your fabric requirement on WhatsApp at 0313 5288233 and our team will confirm the available fabrics, shades and rates.",
     },
   ],
   ctaTitle: "Request Wholesale Fabric Rates for Lahore",

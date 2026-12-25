@@ -62,117 +62,74 @@ const THEMES = {
 const CATEGORIES = [
   {
     name: "Sofa Fabric",
-    text: "Velvet, chenille and suede for sofa upholstery.",
-    image: "/fabrics/velvet.webp",
     href: "/products/sofa",
-    cta: "Shop Sofa Fabric",
+    cta: "View Sofa Fabric",
   },
   {
     name: "Curtain Fabric",
-    text: "Sheer, organza and velvet for curtains and drapery.",
-    image: "/fabrics/sheer.webp",
     href: "/products/curtains",
-    cta: "Shop Curtain Fabric",
+    cta: "View Curtain Fabric",
   },
   {
     name: "Cushion Fabric",
-    text: "Fabric for cushions and matching headboards.",
-    image: "/fabrics/Self%20textured%20Velvet.webp",
     href: null,
     cta: "Ask on WhatsApp",
   },
   {
     name: "Sofa Cover Fabric",
-    text: "Fabric for sofa covers and cushion covers.",
-    image: "/fabrics/Chenille.webp",
     href: null,
     cta: "Ask on WhatsApp",
   },
 ] as const;
 
 const FABRICS = [
-  {
-    name: "Velvet",
-    tag: "Sofa, cushion and drapery fabric",
-    image: "/fabrics/velvet.webp",
-  },
-  {
-    name: "Sheer",
-    tag: "Curtain and drapery fabric",
-    image: "/fabrics/sheer.webp",
-  },
-  {
-    name: "Chenille",
-    tag: "Sofa and upholstery fabric",
-    image: "/fabrics/Chenille.webp",
-  },
-  {
-    name: "Georgette",
-    tag: "Wholesale furnishing fabric",
-    image: "/fabrics/Georgette.webp",
-  },
-  {
-    name: "Jute",
-    tag: "Wholesale furnishing fabric",
-    image: "/fabrics/Jute.webp",
-  },
-  {
-    name: "Organza",
-    tag: "Curtain and drapery fabric",
-    image: "/fabrics/Organza.webp",
-  },
+  { name: "Velvet", image: "/fabrics/velvet.webp" },
+  { name: "Sheer", image: "/fabrics/sheer.webp" },
+  { name: "Chenille", image: "/fabrics/Chenille.webp" },
+  { name: "Georgette", image: "/fabrics/Georgette.webp" },
+  { name: "Jute", image: "/fabrics/Jute.webp" },
+  { name: "Organza", image: "/fabrics/Organza.webp" },
   {
     name: "Self Textured Velvet",
-    tag: "Sofa, cushion and drapery fabric",
     image: "/fabrics/Self%20textured%20Velvet.webp",
   },
-  {
-    name: "Suede",
-    tag: "Sofa upholstery and cushion fabric",
-    image: "/fabrics/Suede.webp",
-  },
+  { name: "Suede", image: "/fabrics/Suede.webp" },
 ] as const;
 
 const CATALOGS = [
   {
     no: "101",
     name: "Mosha Velvet",
-    tag: "Heavy Knitted Upholstery",
     image: "/catalog101/101book.webp",
     href: null,
   },
   {
     no: "105",
     name: "Mosha Velvet",
-    tag: "Heavy Knitted Upholstery, 220 GSM, 36 shades",
     image: "/catalog105/105book.webp",
     href: "/digital-catalog/105",
   },
   {
     no: "201",
     name: "Double Mosha",
-    tag: "280 GSM Pure Velvet",
     image: "/catalog201/201book.webp",
     href: null,
   },
   {
     no: "202",
     name: "Self Print",
-    tag: "Printed Floral Knitted",
     image: "/catalog202/202book.webp",
     href: null,
   },
   {
     no: "301",
     name: "Sheer Drapery",
-    tag: "Room Lightening Voiles",
     image: "/catalog301/301book.webp",
     href: null,
   },
   {
     no: "401",
     name: "Special Collection",
-    tag: "Textured Bouclé and Jacquards",
     image: "/catalog401/401book.webp",
     href: null,
   },
@@ -282,44 +239,30 @@ export default function CityFabricPage({
             {CATEGORIES.map((category) => (
               <article
                 key={category.name}
-                className={`group rounded-2xl overflow-hidden flex flex-col ${theme.categoryBg}`}
+                className={`rounded-2xl p-4 sm:p-5 flex flex-col ${theme.categoryBg}`}
               >
-                <div className="relative aspect-[4/3] w-full bg-[#EFECE6] overflow-hidden">
-                  <Image
-                    src={category.image}
-                    alt={`${category.name} for ${city} by ROMO Furnishers`}
-                    fill
-                    sizes="(max-width: 1023px) 50vw, 280px"
-                    className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
-                  />
-                </div>
-                <div className="p-3.5 sm:p-4 flex flex-col flex-1">
-                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight">
-                    {category.name}
-                  </h3>
-                  <p className="text-[11px] sm:text-xs text-[#2B2C2A]/65 leading-relaxed mt-1.5 mb-3.5 flex-1">
-                    {category.text}
-                  </p>
-                  {category.href ? (
-                    <Link
-                      href={category.href}
-                      className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors"
-                    >
-                      {category.cta}
-                    </Link>
-                  ) : (
-                    <a
-                      href={whatsappHref(
-                        `Hi ROMO, I am a trade buyer in ${city} and want ${category.name.toLowerCase()} rates and shade availability.`,
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors"
-                    >
-                      {category.cta}
-                    </a>
-                  )}
-                </div>
+                <h3 className="font-serif text-lg sm:text-2xl text-[#2B2C2A] leading-tight mb-3 sm:mb-4">
+                  {category.name}
+                </h3>
+                {category.href ? (
+                  <Link
+                    href={category.href}
+                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors"
+                  >
+                    {category.cta}
+                  </Link>
+                ) : (
+                  <a
+                    href={whatsappHref(
+                      `Hi ROMO, I am a trade buyer in ${city} and want ${category.name.toLowerCase()} rates and shade availability.`,
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors"
+                  >
+                    {category.cta}
+                  </a>
+                )}
               </article>
             ))}
           </div>
@@ -350,26 +293,23 @@ export default function CityFabricPage({
                 <div className="relative aspect-[4/3] w-full bg-[#EFECE6] overflow-hidden">
                   <Image
                     src={fabric.image}
-                    alt={`${fabric.name} wholesale furnishing fabric in ${city}`}
+                    alt={`${fabric.name} fabric in ${city} by ROMO Furnishers`}
                     fill
                     sizes="(max-width: 639px) 46vw, (max-width: 1023px) 50vw, 280px"
                     className="object-cover"
                   />
                 </div>
                 <div className="p-3 sm:p-4 flex flex-col flex-1">
-                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight">
+                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight mb-3">
                     {fabric.name}
                   </h3>
-                  <p className="text-[11px] sm:text-xs text-[#2B2C2A]/65 leading-relaxed mt-1 mb-3 flex-1">
-                    {fabric.tag}
-                  </p>
                   <a
                     href={whatsappHref(
                       `Hi ROMO, I am a trade buyer in ${city} and want wholesale rates and shade availability for ${fabric.name} fabric.`,
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
+                    className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
                   >
                     Ask Rate on WhatsApp
                   </a>
@@ -414,16 +354,13 @@ export default function CityFabricPage({
                   <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-[#C75A28] font-bold">
                     CAT No. {catalog.no}
                   </span>
-                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight mt-1">
+                  <h3 className="font-serif text-base sm:text-xl text-[#2B2C2A] leading-tight mt-1 mb-3">
                     {catalog.name}
                   </h3>
-                  <p className="text-[11px] sm:text-xs text-[#2B2C2A]/65 leading-relaxed mt-1.5 mb-3 flex-1">
-                    {catalog.tag}
-                  </p>
                   {catalog.href ? (
                     <Link
                       href={catalog.href}
-                      className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
+                      className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
                     >
                       View Catalog {catalog.no}
                     </Link>
@@ -434,7 +371,7 @@ export default function CityFabricPage({
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
+                      className="mt-auto inline-flex items-center justify-center bg-[#484F39] hover:bg-[#C75A28] text-white text-[9px] sm:text-[10px] uppercase tracking-wider font-bold px-3 py-2.5 rounded-lg transition-colors text-center"
                     >
                       Request Catalog {catalog.no}
                     </a>
