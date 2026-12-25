@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -127,6 +128,18 @@ export default function Home() {
             </p>
             <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
               Our fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede Velvet. We have all furnishing fabrics available, including Mosha Velvet and many more options for sofa upholstery, sofa covers, curtains, drapery, cushions and headboards. ROMO Furnishers provides wholesale furnishing fabrics for every business need across Pakistan.
+            </p>
+
+            <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
+              <strong className="text-[#2B2C2A]">Fabric supply by city:</strong>{" "}
+              <Link className="underline underline-offset-2 hover:text-[#C75A28]" href="/sofa-fabric-lahore">
+                wholesale sofa fabric in Lahore
+              </Link>
+              ,{" "}
+              <Link className="underline underline-offset-2 hover:text-[#C75A28]" href="/sofa-fabric-karachi">
+                wholesale sofa fabric in Karachi
+              </Link>
+              .
             </p>
             
             <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-2">

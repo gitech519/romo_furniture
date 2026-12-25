@@ -13,6 +13,8 @@ const STATIC_ROUTES = [
   "/products/sofa",
   "/products/curtains",
   "/privacy-policy",
+  "/sofa-fabric-lahore",
+  "/sofa-fabric-karachi",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -141,6 +141,24 @@ export default function Footer() {
 
             <li>
               <Link
+                href="/sofa-fabric-lahore"
+                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
+              >
+                Sofa Fabric in Lahore
+              </Link>
+            </li>
+
+            <li>
+              <Link
+                href="/sofa-fabric-karachi"
+                className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
+              >
+                Sofa Fabric in Karachi
+              </Link>
+            </li>
+
+            <li>
+              <Link
                 href="/privacy-policy"
                 className="inline-block hover:text-[#C75A28] hover:translate-x-1 transition-all"
               >

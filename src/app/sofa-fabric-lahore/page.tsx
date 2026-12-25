@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CityFabricPage, {
+  type CityPageContent,
+} from "@/components/CityFabricPage";
+import { buildCityJsonLd } from "@/lib/citySeo";
 
 const siteUrl = "https://www.romofurnishers.com";
 
@@ -25,11 +29,11 @@ export const metadata: Metadata = {
   },
 };
 
-const content = {
+const content: CityPageContent = {
   eyebrow: "Wholesale Sofa Fabric in Lahore",
   h1: "Wholesale Sofa Fabric in Lahore for Sofa Makers and Retailers",
   intro:
-    "ROMO Furnishers supplies wholesale sofa fabric in Lahore to furniture makers, sofa dealers, upholstery workshops and fabric retailers. Trade buyers can browse catalogue shades online and request current wholesale rates on WhatsApp.",
+    "ROMO Furnishers supplies wholesale sofa fabric in Lahore to furniture makers, sofa dealers, upholstery workshops and fabric retailers. Compare sofa cloth options, browse catalogue shades online, and message us on WhatsApp for current wholesale rates and stock availability.",
   facts: [
     "Mosha Velvet CAT No. 105",
     "220 GSM velvet fabric",
@@ -38,8 +42,8 @@ const content = {
   ],
   aboutTitle: "Sofa Upholstery Fabric for Lahore Furniture Businesses",
   aboutParagraphs: [
-    "Lahore has a large furniture making and home furnishing trade, and sofa makers in the city source upholstery fabric in steady volumes for residential and commercial seating. ROMO Furnishers works only with trade buyers, supplying fabric to furniture manufacturers, upholstery workshops, sofa showrooms and fabric retailers across Lahore and surrounding Punjab cities.",
-    "We are a fabric-only supplier, so our entire focus stays on fabric quality, shade consistency and reliable wholesale supply. Our current published range is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery, sofa covers, cushions, headboards and matching curtains.",
+    "Lahore has a large furniture making and home furnishing trade, and sofa makers across the city look for dependable sofa fabric and upholstery fabric in steady wholesale volumes. ROMO Furnishers works only with trade buyers, supplying fabric to furniture manufacturers, upholstery workshops, sofa showrooms and fabric retailers across Lahore and surrounding Punjab cities.",
+    "We are a fabric-only supplier, so our entire focus stays on fabric quality, shade consistency and reliable wholesale supply. Our published shade catalogue is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery, sofa covers, cushions, headboards and matching curtains. Our wider furnishing fabric range also covers chenille, suede, sheer, jute, organza, georgette and self textured velvet, with current availability confirmed on WhatsApp.",
   ],
   aboutCards: [
     {
@@ -52,7 +56,7 @@ const content = {
     },
     {
       title: "Lahore Showroom and Supply Desk",
-      text: "Orders for Lahore are handled through our Lahore showroom at 143 Main Ferozpur Road and our Karachi hub. Message on WhatsApp to confirm stock, collection or dispatch for your business address.",
+      text: "Orders for Lahore are coordinated through our Lahore showroom at 143 Main Ferozpur Road and our Karachi hub. Message on WhatsApp to confirm stock, collection or dispatch for your business address.",
     },
   ],
   rangeTitle: "Sofa Fabric Shades Available for Lahore Buyers",
@@ -72,7 +76,7 @@ const content = {
     },
     {
       title: "Dispatch or Collection",
-      text: "Once confirmed, your order is prepared from our Lahore showroom and dispatched to your workshop, store or preferred delivery point in Lahore.",
+      text: "Once confirmed, your order is prepared for collection or dispatch from our Lahore showroom to your workshop, store or preferred delivery point in Lahore.",
     },
   ],
   locationTitle: "ROMO Furnishers Lahore Showroom Address",
@@ -86,9 +90,19 @@ const content = {
         "ROMO Furnishers supplies wholesale sofa fabric to trade buyers in Lahore from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, and from its Karachi hub. Message us on WhatsApp at 0313 5288233 with your required shades and quantity to confirm stock and current rates.",
     },
     {
-      question: "Do you sell sofa fabric by the metre or by the roll?",
+      question: "Do you supply sofa cloth for furniture makers and retailers in Lahore?",
       answer:
-        "ROMO Furnishers supplies sofa upholstery fabric to trade buyers in wholesale rolls and metre based trade orders, depending on shade availability. Share your required quantity on WhatsApp and the team will confirm the available packing.",
+        "Yes. ROMO Furnishers supplies wholesale sofa cloth in Lahore to furniture makers, sofa dealers, upholstery workshops and fabric retailers. Share the shade names or codes and your approximate meterage on WhatsApp at 0313 5288233 so the team can confirm stock and current wholesale rates.",
+    },
+    {
+      question: "What is the price of sofa cloth in Lahore?",
+      answer:
+        "Wholesale sofa fabric and sofa cloth prices in Lahore depend on the fabric, shade and order quantity. Send your shade list and approximate meterage on WhatsApp at 0313 5288233 and our team will share the current wholesale price for Lahore orders.",
+    },
+    {
+      question: "Can I order velvet sofa fabric in Lahore?",
+      answer:
+        "Yes. Mosha Velvet CAT No. 105 is our published 220 GSM velvet fabric in 36 shades, supplied for sofa upholstery, cushions, headboards and curtains in Lahore. For current velvet sofa fabric rates and shade availability, message us on WhatsApp at 0313 5288233.",
     },
     {
       question: "Can I order matching sofa and curtain fabric in Lahore?",
@@ -96,9 +110,19 @@ const content = {
         "Yes. Mosha Velvet CAT No. 105 is a 220 GSM velvet suitable for sofa upholstery, cushions, headboards and curtains. You can order matching shades for sofas and drapery from the same 36 shade catalogue.",
     },
     {
-      question: "How do I get the current sofa fabric price in Lahore?",
+      question: "Do you sell sofa fabric by the metre or by the roll?",
       answer:
-        "Wholesale sofa fabric rates depend on the fabric, shade and order quantity. Send your shade list and approximate meterage on WhatsApp at 0313 5288233 and our team will share the current wholesale price for Lahore orders.",
+        "ROMO Furnishers supplies sofa upholstery fabric to trade buyers in wholesale rolls and metre based trade orders, depending on shade availability. Share your required quantity on WhatsApp and the team will confirm the available packing.",
+    },
+    {
+      question: "Do you supply curtain fabric in Lahore?",
+      answer:
+        "Yes. ROMO Furnishers supplies wholesale curtain and drapery fabric in Lahore for curtain makers, furnishing stores and interior projects. Our published velvet shade catalogue is Mosha Velvet CAT No. 105, and other furnishing fabrics can be confirmed on WhatsApp.",
+    },
+    {
+      question: "How do I choose a wholesale sofa cloth supplier in Lahore?",
+      answer:
+        "Compare sofa fabric shops and wholesale suppliers on fabric range, shade consistency, packing and clear pricing rather than location alone. ROMO Furnishers serves trade buyers from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, and shares current wholesale rates on WhatsApp.",
     },
   ],
   relatedLinks: [
@@ -107,10 +131,6 @@ const content = {
     { label: "CAT 105 Shade Catalogue", href: "/digital-catalog/105" },
     { label: "Curtain Fabric", href: "/products/curtains" },
     { label: "Sofa Fabric in Karachi", href: "/sofa-fabric-karachi" },
-    {
-      label: "Furnishing Fabric Islamabad and Rawalpindi",
-      href: "/furnishing-fabric-islamabad-rawalpindi",
-    },
     { label: "Showroom", href: "/showroom" },
     { label: "Contact", href: "/contact" },
   ],
@@ -121,59 +141,7 @@ const content = {
     "Hi ROMO, I am a trade buyer in Lahore and would like wholesale sofa fabric rates and shade availability.",
 };
 
-function buildCityJsonLd(options: {
-  path: string;
-  name: string;
-  description: string;
-  serviceType: string;
-  areaServed: string[];
-  breadcrumbName: string;
-  faqs: Array<{ question: string; answer: string }>;
-}) {
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Service",
-        name: options.name,
-        description: options.description,
-        serviceType: options.serviceType,
-        areaServed: options.areaServed.map((name) => ({ "@type": "City", name })),
-        url: `${siteUrl}${options.path}`,
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: siteUrl,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: options.breadcrumbName,
-            item: `${siteUrl}${options.path}`,
-          },
-        ],
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity: options.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
-      },
-    ],
-  };
-}
-
-const JSON_LD = ({
+const JSON_LD = buildCityJsonLd({
   path: "/sofa-fabric-lahore",
   name: pageTitle,
   description: pageDescription,
@@ -187,97 +155,11 @@ const JSON_LD = ({
 });
 
 export default function SofaFabricLahorePage() {
-  const whatsappUrl = `https://wa.me/923135288233?text=${encodeURIComponent(content.whatsappMessage)}`;
-
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
-      />
+      <JsonLd data={JSON_LD} />
       <Navbar />
-      <main>
-        <section className="mx-auto max-w-6xl px-4 py-12">
-          <p className="text-sm font-semibold uppercase tracking-wide">{content.eyebrow}</p>
-          <h1 className="mt-3 text-4xl font-bold">{content.h1}</h1>
-          <p className="mt-5 max-w-3xl text-lg">{content.intro}</p>
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-            {content.facts.map((fact) => (
-              <li key={fact}>{fact}</li>
-            ))}
-          </ul>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <h2 className="text-3xl font-bold">{content.aboutTitle}</h2>
-          {content.aboutParagraphs.map((paragraph) => (
-            <p className="mt-4" key={paragraph}>{paragraph}</p>
-          ))}
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
-            {content.aboutCards.map((card) => (
-              <article className="border p-5" key={card.title}>
-                <h3 className="font-bold">{card.title}</h3>
-                <p className="mt-2">{card.text}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <h2 className="text-3xl font-bold">{content.rangeTitle}</h2>
-          {content.rangeParagraphs.map((paragraph) => (
-            <p className="mt-4" key={paragraph}>{paragraph}</p>
-          ))}
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <h2 className="text-3xl font-bold">{content.orderTitle}</h2>
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
-            {content.orderSteps.map((step, index) => (
-              <article className="border p-5" key={step.title}>
-                <p className="font-bold">{index + 1}. {step.title}</p>
-                <p className="mt-2">{step.text}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <h2 className="text-3xl font-bold">{content.locationTitle}</h2>
-          <p className="mt-4">{content.locationText}</p>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <h2 className="text-3xl font-bold">{content.faqTitle}</h2>
-          <div className="mt-6 space-y-5">
-            {content.faqs.map((faq) => (
-              <article key={faq.question}>
-                <h3 className="font-bold">{faq.question}</h3>
-                <p className="mt-2">{faq.answer}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <h2 className="text-2xl font-bold">Related Pages</h2>
-          <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-            {content.relatedLinks.map((link) => (
-              <li key={link.href}>
-                <Link className="underline" href={link.href}>{link.label}</Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-4 py-12 text-center">
-          <h2 className="text-3xl font-bold">{content.ctaTitle}</h2>
-          <p className="mt-4">{content.ctaText}</p>
-          <a className="mt-6 inline-block rounded px-6 py-3 font-bold underline" href={whatsappUrl}>
-            WhatsApp 0313 5288233
-          </a>
-        </section>
-      </main>
+      <CityFabricPage content={content} />
       <Footer />
     </>
   );
