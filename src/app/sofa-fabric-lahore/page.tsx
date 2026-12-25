@@ -12,7 +12,7 @@ const siteUrl = "https://www.romofurnishers.com";
 const pageTitle = "Wholesale Sofa and Curtain Fabric in Lahore by ROMO Furnishers";
 
 const pageDescription =
-  "Wholesale sofa, curtain and cushion fabric in Lahore. 8 fabrics, 6 catalogs and a Lahore showroom. Message ROMO Furnishers on WhatsApp for rates.";
+  "Wholesale sofa, curtain and cushion fabric in Lahore by ROMO Furnishers. 8 fabrics, 6 catalogs and supply all over Pakistan. WhatsApp for rates.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -35,7 +35,7 @@ const content: CityPageContent = {
   eyebrow: "Wholesale Fabric in Lahore",
   h1: "Wholesale Sofa and Curtain Fabric in Lahore for Furniture Businesses",
   intro:
-    "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric and cushion fabric in Lahore. Browse 8 fabrics and 6 catalogs for furniture makers, curtain makers, upholstery workshops and fabric retailers, then message us on WhatsApp for rates.",
+    "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric and cushion fabric from our Lahore showroom to trade buyers all over Pakistan. Browse 8 fabrics and 6 catalogs, then message us on WhatsApp for rates.",
   heroImage: "/about/About%20us.webp",
   fabricTitle: "8 Wholesale Fabrics in Lahore",
   fabricIntro:
@@ -45,7 +45,7 @@ const content: CityPageContent = {
     "View CAT No. 105 or message us on WhatsApp for the other catalog details and wholesale rates.",
   showroomTitle: "Our Lahore and Karachi Showrooms",
   showroomIntro:
-    "Visit our Lahore showroom on Ferozpur Road or message us before visiting to confirm stock, rates and dispatch.",
+    "Our showrooms are in Lahore and Karachi. We supply wholesale fabric all over Pakistan. Message before visiting to confirm stock and rates.",
   showrooms: [
     {
       city: "Lahore",
@@ -58,37 +58,31 @@ const content: CityPageContent = {
         "Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan.",
     },
   ],
-  seoTitle: "Wholesale Curtain, Cushion and Sofa Fabric in Lahore",
+  seoTitle: "Wholesale Sofa, Curtain and Cushion Fabric in Lahore",
   seoParagraphs: [
-    "ROMO Furnishers is a wholesale furnishing fabric supplier in Lahore for furniture makers, sofa dealers, upholstery workshops, curtain makers and fabric retailers. Our 8 fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede, and our 6 catalogs include Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401.",
-    "For wholesale sofa fabric, curtain fabric, cushion fabric or sofa cover fabric in Lahore, message us on WhatsApp at 0313 5288233 with your shade list and quantity. Visit our Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, or ask for current wholesale rates before placing your order.",
+    "ROMO Furnishers is a wholesale furnishing fabric supplier in Lahore for furniture makers, curtain makers, upholstery workshops and fabric retailers. We supply 8 fabrics and 6 catalogs across Pakistan, including Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401. WhatsApp 0313 5288233 with your fabric, shade list and quantity for current wholesale rates.",
   ],
   faqTitle: "Wholesale Fabric Questions for Lahore Buyers",
   faqs: [
     {
-      question: "Where can I buy wholesale sofa and curtain fabric in Lahore?",
+      question: "Where are ROMO Furnishers showrooms?",
       answer:
-        "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric to trade buyers in Lahore from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore. Message us on WhatsApp at 0313 5288233 with your required fabric, shades and quantity. Orders are prepared for dispatch from our Lahore showroom.",
+        "Our showrooms are in Lahore and Karachi. Our Lahore showroom is at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, and we supply wholesale fabric all over Pakistan.",
     },
     {
-      question: "Which fabrics and catalogs are available for Lahore buyers?",
+      question: "Which fabrics and catalogs are available in Lahore?",
       answer:
-        "Our 8 fabrics are Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede. Our 6 catalogs are Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401. Current shade availability is confirmed on WhatsApp.",
+        "We supply Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede, along with catalogs CAT 101, 105, 201, 202, 301 and 401. Message us on WhatsApp to confirm shade availability.",
     },
     {
-      question: "What is the price of sofa fabric in Lahore?",
+      question: "How can I get wholesale fabric rates in Lahore?",
       answer:
-        "Wholesale rates depend on the fabric type, shade and order quantity. Send your fabric choice, shade list and approximate meterage on WhatsApp at 0313 5288233 for current wholesale rates in Lahore.",
-    },
-    {
-      question: "Can I order fabric for cushions and sofa covers in Lahore?",
-      answer:
-        "Yes. ROMO Furnishers supplies wholesale cushion fabric and sofa cover fabric to trade buyers in Lahore. Send your fabric requirement on WhatsApp at 0313 5288233 and our team will confirm the available fabrics, shades and rates.",
+        "Send your fabric choice, shade list and quantity on WhatsApp at 0313 5288233. Our team shares current wholesale rates and supply details for Lahore and other cities across Pakistan.",
     },
   ],
   ctaTitle: "Request Wholesale Fabric Rates for Lahore",
   ctaText:
-    "Send your fabric choice, shade list and quantity on WhatsApp. Our team will share current wholesale rates and confirm dispatch from our Lahore showroom.",
+    "Send your fabric choice, shade list and quantity on WhatsApp for current wholesale rates. We supply all over Pakistan from our Lahore and Karachi showrooms.",
   whatsappMessage:
     "Hi ROMO, I am a trade buyer in Lahore and would like wholesale rates for sofa, curtain and cushion fabric.",
 };

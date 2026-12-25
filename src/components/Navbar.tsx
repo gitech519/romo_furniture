@@ -22,8 +22,6 @@ const SEARCH_OPTIONS = [
   { label: "Sofa Fabric", href: "/products/sofa" },
   { label: "Curtains Fabric", href: "/products/curtains" },
   { label: "Fabric Collection", href: "/#shades" },
-  { label: "Sofa Fabric Lahore", href: "/sofa-fabric-lahore" },
-  { label: "Sofa Fabric Karachi", href: "/sofa-fabric-karachi" },
 ];
 
 export default function Navbar() {
@@ -106,24 +104,6 @@ export default function Navbar() {
                   className="flex items-center justify-between px-5 py-2.5 text-xs tracking-wider text-[#2B2C2A] hover:bg-[#5A6249] hover:text-[#F5F2EB] transition-colors"
                 >
                   <span>Curtains Fabric</span>
-                  <span className="text-[10px] opacity-60">→</span>
-                </Link>
-                <div className="my-1.5 border-t border-[#C7B89A]/60" />
-                <p className="px-5 pb-1 text-[9px] uppercase tracking-[0.2em] text-[#2B2C2A]/50 font-bold">
-                  Fabric by City
-                </p>
-                <Link
-                  href="/sofa-fabric-lahore"
-                  className="flex items-center justify-between px-5 py-2.5 text-xs tracking-wider text-[#2B2C2A] hover:bg-[#5A6249] hover:text-[#F5F2EB] transition-colors"
-                >
-                  <span>Sofa Fabric Lahore</span>
-                  <span className="text-[10px] opacity-60">→</span>
-                </Link>
-                <Link
-                  href="/sofa-fabric-karachi"
-                  className="flex items-center justify-between px-5 py-2.5 text-xs tracking-wider text-[#2B2C2A] hover:bg-[#5A6249] hover:text-[#F5F2EB] transition-colors"
-                >
-                  <span>Sofa Fabric Karachi</span>
                   <span className="text-[10px] opacity-60">→</span>
                 </Link>
               </div>
@@ -289,20 +269,6 @@ export default function Navbar() {
                         className="text-[#2B2C2A]/80 hover:text-[#5A6249] py-1"
                       >
                         → Curtains Fabric
-                      </Link>
-                      <Link
-                        href="/sofa-fabric-lahore"
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[#2B2C2A]/80 hover:text-[#5A6249] py-1"
-                      >
-                        → Sofa Fabric Lahore
-                      </Link>
-                      <Link
-                        href="/sofa-fabric-karachi"
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="text-[#2B2C2A]/80 hover:text-[#5A6249] py-1"
-                      >
-                        → Sofa Fabric Karachi
                       </Link>
                     </div>
                   )}
