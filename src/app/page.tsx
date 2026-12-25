@@ -132,11 +132,11 @@ export default function Home() {
 
             <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
               <strong className="text-[#2B2C2A]">Fabric supply by city:</strong>{" "}
-              <Link className="underline underline-offset-2 hover:text-[#C75A28]" href="/sofa-fabric-lahore">
+              <Link className="underline underline-offset-2 hover:text-[#C75A28]" href="/lahore-warehouse">
                 wholesale sofa fabric in Lahore
               </Link>
               ,{" "}
-              <Link className="underline underline-offset-2 hover:text-[#C75A28]" href="/sofa-fabric-karachi">
+              <Link className="underline underline-offset-2 hover:text-[#C75A28]" href="/karachi-warehouse">
                 wholesale sofa fabric in Karachi
               </Link>
               .

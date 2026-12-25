@@ -9,7 +9,7 @@ import { buildCityJsonLd } from "@/lib/citySeo";
 
 const siteUrl = "https://www.romofurnishers.com";
 
-const pageTitle = "Wholesale Sofa and Curtain Fabric in Karachi by ROMO Furnishers";
+const pageTitle = "Wholesale Sofa and Curtain Fabric in Karachi Showroom by ROMO Furnishers";
 
 const pageDescription =
   "Wholesale sofa, curtain and cushion fabric in Karachi by ROMO Furnishers. 8 fabrics, 6 catalogs and supply all over Pakistan. WhatsApp for rates.";
@@ -18,14 +18,22 @@ export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: {
-    canonical: `${siteUrl}/sofa-fabric-karachi`,
+    canonical: `${siteUrl}/karachi-warehouse`,
   },
   openGraph: {
     title: pageTitle,
     description: pageDescription,
-    url: `${siteUrl}/sofa-fabric-karachi`,
+    url: `${siteUrl}/karachi-warehouse`,
     siteName: "ROMO Furnishers",
     type: "website",
+    images: [
+      {
+        url: "/Gallery/Romo%20Curtains.webp",
+        width: 1200,
+        height: 630,
+        alt: "ROMO Furnishers Karachi showroom fabric collection",
+      },
+    ],
   },
 };
 
@@ -88,7 +96,7 @@ const content: CityPageContent = {
 };
 
 const JSON_LD = buildCityJsonLd({
-  path: "/sofa-fabric-karachi",
+  path: "/karachi-warehouse",
   name: pageTitle,
   description: pageDescription,
   serviceType:
