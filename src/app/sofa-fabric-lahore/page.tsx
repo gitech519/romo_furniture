@@ -9,10 +9,10 @@ import { buildCityJsonLd } from "@/lib/citySeo";
 
 const siteUrl = "https://www.romofurnishers.com";
 
-const pageTitle = "Wholesale Sofa Fabric in Lahore by ROMO Furnishers";
+const pageTitle = "Wholesale Sofa and Curtain Fabric in Lahore by ROMO Furnishers";
 
 const pageDescription =
-  "Wholesale sofa fabric in Lahore for furniture makers and retailers. Velvet, chenille and suede furnishing fabrics with catalogue shades on WhatsApp.";
+  "Wholesale sofa, curtain and cushion fabric in Lahore. Explore velvet, sheer, chenille and 6 catalogs. Message ROMO Furnishers on WhatsApp for rates.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -30,122 +30,82 @@ export const metadata: Metadata = {
 };
 
 const content: CityPageContent = {
-  eyebrow: "Wholesale Sofa Fabric in Lahore",
-  h1: "Wholesale Sofa Fabric in Lahore for Sofa Makers and Retailers",
+  city: "Lahore",
+  eyebrow: "Wholesale Fabric in Lahore",
+  h1: "Wholesale Sofa and Curtain Fabric in Lahore for Furniture Businesses",
   intro:
-    "ROMO Furnishers supplies wholesale sofa fabric in Lahore to furniture makers, sofa dealers, upholstery workshops and fabric retailers. Compare sofa cloth options, browse catalogue shades online, and message us on WhatsApp for current wholesale rates and stock availability.",
-  facts: [
-    "Mosha Velvet CAT No. 105",
-    "220 GSM velvet fabric",
-    "36 catalogue shades",
-    "Wholesale rolls and trade orders",
+    "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric in Lahore to furniture makers, sofa dealers, upholstery workshops, curtain makers and fabric retailers. Browse 8 fabric collections and 6 catalogs, then message us on WhatsApp for wholesale rates and shade availability.",
+  highlights: [
+    "8 Fabric Collections",
+    "6 Fabric Catalogs",
+    "Lahore and Karachi Showrooms",
+    "B2B Wholesale Only",
   ],
-  aboutTitle: "Sofa Upholstery Fabric for Lahore Furniture Businesses",
-  aboutParagraphs: [
-    "Lahore has a large furniture making and home furnishing trade, and sofa makers across the city look for dependable sofa fabric and upholstery fabric in steady wholesale volumes. ROMO Furnishers works only with trade buyers, supplying fabric to furniture manufacturers, upholstery workshops, sofa showrooms and fabric retailers across Lahore and surrounding Punjab cities.",
-    "We are a fabric-only supplier, so our entire focus stays on fabric quality, shade consistency and reliable wholesale supply. Our published shade catalogue is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery, sofa covers, cushions, headboards and matching curtains. Our wider furnishing fabric range also covers chenille, suede, sheer, jute, organza, georgette and self textured velvet, with current availability confirmed on WhatsApp.",
-  ],
-  aboutCards: [
+  categoryTitle: "Fabric Categories for Lahore Trade Buyers",
+  categoryIntro:
+    "Fabric for sofas, curtains, cushions and sofa covers from one wholesale supplier.",
+  fabricTitle: "Wholesale Furnishing Fabrics in Lahore",
+  fabricIntro:
+    "Eight furnishing fabric collections for sofa upholstery, curtains, drapery and cushions.",
+  catalogTitle: "Fabric Catalogs for Lahore Buyers",
+  catalogIntro:
+    "Six ROMO Furnishers fabric catalogs. CAT No. 105 can be viewed online, and details for the other catalogs are shared on WhatsApp.",
+  showroomTitle: "Visit Our Lahore and Karachi Showrooms",
+  showroomIntro:
+    "See fabric shades in person or message us before visiting to confirm stock and current wholesale rates.",
+  showrooms: [
     {
-      title: "Trade Only Fabric Supply",
-      text: "ROMO Furnishers sells fabric to furniture makers, upholstery workshops, sofa dealers and fabric retailers. Share your shade list and approximate meterage to get a wholesale quote.",
+      city: "Lahore",
+      address:
+        "143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, Pakistan.",
     },
     {
-      title: "Sofa and Curtain Matching",
-      text: "Mosha Velvet works for both sofa upholstery and drapery, so Lahore trade buyers can order matching shades for sofas, cushions and curtains from one catalogue.",
-    },
-    {
-      title: "Lahore Showroom and Supply Desk",
-      text: "Orders for Lahore are coordinated through our Lahore showroom at 143 Main Ferozpur Road and our Karachi hub. Message on WhatsApp to confirm stock, collection or dispatch for your business address.",
-    },
-  ],
-  rangeTitle: "Sofa Fabric Shades Available for Lahore Buyers",
-  rangeParagraphs: [
-    "The published Mosha Velvet catalogue, CAT No. 105, is a 220 GSM velvet in 36 shades ranging from light neutrals such as Pearl Cream and Ivory Cream to deep tones such as Burgundy, Deep Teal, Moss Green, Midnight Navy and Jet Black. Every shade is suitable for sofa upholstery and can be paired with cushions or matching curtains.",
-    "If your Lahore workshop or store needs another furnishing fabric such as chenille, suede or sheer, send the details on WhatsApp and our team will confirm current stock and shade availability before you place an order.",
-  ],
-  orderTitle: "How to Order Wholesale Sofa Fabric in Lahore",
-  orderSteps: [
-    {
-      title: "Share Your Shade List",
-      text: "Send the fabric name, shade codes or names and your approximate requirement in metres or rolls on WhatsApp at 0313 5288233.",
-    },
-    {
-      title: "Confirm Rate and Stock",
-      text: "Our team confirms current wholesale pricing, shade availability and the best dispatch or collection option for Lahore.",
-    },
-    {
-      title: "Dispatch or Collection",
-      text: "Once confirmed, your order is prepared for collection or dispatch from our Lahore showroom to your workshop, store or preferred delivery point in Lahore.",
+      city: "Karachi",
+      address:
+        "Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan.",
     },
   ],
-  locationTitle: "ROMO Furnishers Lahore Showroom Address",
-  locationText:
-    "143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, Pakistan. Message us on WhatsApp at 0313 5288233 before visiting so the team can confirm stock availability and coordinate your collection or dispatch.",
-  faqTitle: "Wholesale Sofa Fabric in Lahore Questions",
+  seoTitle: "Sofa, Curtain and Cushion Fabric Wholesale in Lahore",
+  seoParagraphs: [
+    "ROMO Furnishers is a wholesale furnishing fabric supplier for trade buyers in Lahore. Our range covers sofa fabric, curtain and drapery fabric, cushion fabric and fabric for sofa covers in Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede. Our catalogs include Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401.",
+    "If you are looking for wholesale sofa fabric in Lahore, curtain fabric for drapery or fabric for cushions and sofa covers, share your required fabric, shade list and approximate quantity on WhatsApp at 0313 5288233. Our team confirms current wholesale rates and shade availability for Lahore orders.",
+  ],
+  faqTitle: "Wholesale Fabric Questions for Lahore Buyers",
   faqs: [
     {
-      question: "Where can I buy wholesale sofa fabric in Lahore?",
+      question: "Where can I buy wholesale sofa and curtain fabric in Lahore?",
       answer:
-        "ROMO Furnishers supplies wholesale sofa fabric to trade buyers in Lahore from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, and from its Karachi hub. Message us on WhatsApp at 0313 5288233 with your required shades and quantity to confirm stock and current rates.",
+        "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric to trade buyers in Lahore from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore. Message us on WhatsApp at 0313 5288233 with your required fabric, shades and quantity.",
     },
     {
-      question: "Do you supply sofa cloth for furniture makers and retailers in Lahore?",
+      question: "Which fabrics and catalogs are available for Lahore buyers?",
       answer:
-        "Yes. ROMO Furnishers supplies wholesale sofa cloth in Lahore to furniture makers, sofa dealers, upholstery workshops and fabric retailers. Share the shade names or codes and your approximate meterage on WhatsApp at 0313 5288233 so the team can confirm stock and current wholesale rates.",
+        "Our fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede. Catalogs include Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401. Current shade availability is confirmed on WhatsApp.",
     },
     {
-      question: "What is the price of sofa cloth in Lahore?",
+      question: "What is the price of sofa fabric in Lahore?",
       answer:
-        "Wholesale sofa fabric and sofa cloth prices in Lahore depend on the fabric, shade and order quantity. Send your shade list and approximate meterage on WhatsApp at 0313 5288233 and our team will share the current wholesale price for Lahore orders.",
+        "Wholesale rates depend on the fabric type, shade and order quantity. Send your fabric choice, shade list and approximate meterage on WhatsApp at 0313 5288233 for current wholesale rates in Lahore.",
     },
     {
-      question: "Can I order velvet sofa fabric in Lahore?",
+      question: "Can I order matching fabric for sofa, cushions and curtains in Lahore?",
       answer:
-        "Yes. Mosha Velvet CAT No. 105 is our published 220 GSM velvet fabric in 36 shades, supplied for sofa upholstery, cushions, headboards and curtains in Lahore. For current velvet sofa fabric rates and shade availability, message us on WhatsApp at 0313 5288233.",
-    },
-    {
-      question: "Can I order matching sofa and curtain fabric in Lahore?",
-      answer:
-        "Yes. Mosha Velvet CAT No. 105 is a 220 GSM velvet suitable for sofa upholstery, cushions, headboards and curtains. You can order matching shades for sofas and drapery from the same 36 shade catalogue.",
-    },
-    {
-      question: "Do you sell sofa fabric by the metre or by the roll?",
-      answer:
-        "ROMO Furnishers supplies sofa upholstery fabric to trade buyers in wholesale rolls and metre based trade orders, depending on shade availability. Share your required quantity on WhatsApp and the team will confirm the available packing.",
-    },
-    {
-      question: "Do you supply curtain fabric in Lahore?",
-      answer:
-        "Yes. ROMO Furnishers supplies wholesale curtain and drapery fabric in Lahore for curtain makers, furnishing stores and interior projects. Our published velvet shade catalogue is Mosha Velvet CAT No. 105, and other furnishing fabrics can be confirmed on WhatsApp.",
-    },
-    {
-      question: "How do I choose a wholesale sofa cloth supplier in Lahore?",
-      answer:
-        "Compare sofa fabric shops and wholesale suppliers on fabric range, shade consistency, packing and clear pricing rather than location alone. ROMO Furnishers serves trade buyers from its Lahore showroom at 143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, and shares current wholesale rates on WhatsApp.",
+        "Yes. You can order matching fabric for sofa upholstery, cushions, sofa covers and curtains from the same shade range. Share your fabric and shade requirements on WhatsApp to confirm availability and rates.",
     },
   ],
-  relatedLinks: [
-    { label: "Sofa Fabric Collection", href: "/products/sofa" },
-    { label: "Mosha Velvet CAT 105", href: "/products/sofa/mosha-velvet" },
-    { label: "CAT 105 Shade Catalogue", href: "/digital-catalog/105" },
-    { label: "Curtain Fabric", href: "/products/curtains" },
-    { label: "Sofa Fabric in Karachi", href: "/sofa-fabric-karachi" },
-    { label: "Showroom", href: "/showroom" },
-    { label: "Contact", href: "/contact" },
-  ],
-  ctaTitle: "Request Wholesale Sofa Fabric Rates for Lahore",
+  ctaTitle: "Request Wholesale Fabric Rates for Lahore",
   ctaText:
-    "Send your shade list, order quantity and delivery area in Lahore on WhatsApp. Our team will reply with current wholesale rates and stock availability.",
+    "Send your fabric choice, shade list and quantity on WhatsApp. Our team will share current wholesale rates and shade availability for Lahore.",
   whatsappMessage:
-    "Hi ROMO, I am a trade buyer in Lahore and would like wholesale sofa fabric rates and shade availability.",
+    "Hi ROMO, I am a trade buyer in Lahore and would like wholesale rates for sofa, curtain and cushion fabric.",
 };
 
 const JSON_LD = buildCityJsonLd({
   path: "/sofa-fabric-lahore",
   name: pageTitle,
   description: pageDescription,
-  serviceType: "Wholesale sofa fabric supply in Lahore",
+  serviceType:
+    "Wholesale sofa fabric, curtain fabric and cushion fabric supply in Lahore",
   areaServed: ["Lahore"],
   breadcrumbName: "Sofa Fabric in Lahore",
   faqs: content.faqs.map((faq) => ({

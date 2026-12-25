@@ -9,10 +9,10 @@ import { buildCityJsonLd } from "@/lib/citySeo";
 
 const siteUrl = "https://www.romofurnishers.com";
 
-const pageTitle = "Wholesale Sofa Fabric in Karachi by ROMO Furnishers";
+const pageTitle = "Wholesale Sofa and Curtain Fabric in Karachi by ROMO Furnishers";
 
 const pageDescription =
-  "Wholesale sofa fabric in Karachi for sofa makers and fabric retailers. Explore velvet and furnishing fabric shades and request current rates on WhatsApp.";
+  "Wholesale sofa, curtain and cushion fabric in Karachi. Explore velvet, sheer, chenille and 6 catalogs. Message ROMO Furnishers on WhatsApp for rates.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -30,117 +30,82 @@ export const metadata: Metadata = {
 };
 
 const content: CityPageContent = {
-  eyebrow: "Wholesale Sofa Fabric in Karachi",
-  h1: "Wholesale Sofa Fabric in Karachi for Furniture Businesses",
+  city: "Karachi",
+  eyebrow: "Wholesale Fabric in Karachi",
+  h1: "Wholesale Sofa and Curtain Fabric in Karachi for Furniture Businesses",
   intro:
-    "ROMO Furnishers supplies wholesale sofa fabric in Karachi to sofa manufacturers, furniture units, upholstery workshops and fabric retailers. Browse sofa cloth and furnishing fabric shades online and message us on WhatsApp for current wholesale rates and stock availability across Karachi and Sindh.",
-  facts: [
-    "Karachi hub in Block 7",
-    "Mosha Velvet CAT No. 105",
-    "220 GSM fabric in 36 shades",
-    "Wholesale rolls and bulk orders",
+    "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric in Karachi to sofa manufacturers, furniture units, upholstery workshops, curtain makers and fabric retailers. Browse 8 fabric collections and 6 catalogs, then message us on WhatsApp for wholesale rates and shade availability.",
+  highlights: [
+    "8 Fabric Collections",
+    "6 Fabric Catalogs",
+    "Lahore and Karachi Showrooms",
+    "B2B Wholesale Only",
   ],
-  aboutTitle: "Sofa Upholstery Fabric Supplier for Karachi Trade Buyers",
-  aboutParagraphs: [
-    "Karachi furniture makers, sofa dealers and fabric retailers need consistent shades and dependable repeat supply for sofas, cushions, headboards and curtains. ROMO Furnishers supplies wholesale sofa upholstery fabric to trade businesses in Karachi from our Karachi hub, with additional dispatch support from our Lahore showroom.",
-    "We sell fabric only and work with furniture manufacturers, upholstery workshops, sofa showrooms and furnishing stores. Our published shade catalogue is Mosha Velvet CAT No. 105, a 220 GSM velvet in 36 shades for sofa upholstery and drapery. Buyers sourcing furniture fabrics in Karachi can also ask on WhatsApp about other furnishing fabrics including chenille, suede, sheer, jute, organza, georgette and self textured velvet.",
-  ],
-  aboutCards: [
+  categoryTitle: "Fabric Categories for Karachi Trade Buyers",
+  categoryIntro:
+    "Fabric for sofas, curtains, cushions and sofa covers from one wholesale supplier.",
+  fabricTitle: "Wholesale Furnishing Fabrics in Karachi",
+  fabricIntro:
+    "Eight furnishing fabric collections for sofa upholstery, curtains, drapery and cushions.",
+  catalogTitle: "Fabric Catalogs for Karachi Buyers",
+  catalogIntro:
+    "Six ROMO Furnishers fabric catalogs. CAT No. 105 can be viewed online, and details for the other catalogs are shared on WhatsApp.",
+  showroomTitle: "Visit Our Lahore and Karachi Showrooms",
+  showroomIntro:
+    "See fabric shades in person or message us before visiting to confirm stock and current wholesale rates.",
+  showrooms: [
     {
-      title: "Karachi Hub Stock",
-      text: "Wholesale orders for Karachi are coordinated through our Karachi hub in Block 7. Share your shade list on WhatsApp to confirm stock, collection or dispatch options before you plan your order.",
+      city: "Lahore",
+      address:
+        "143 Main Ferozpur Road, Opposite WAPDA Hospital, Lahore, Pakistan.",
     },
     {
-      title: "Shade Consistency",
-      text: "Buyers can order from the 36 shade Mosha Velvet catalogue for sofas, cushions and curtains, making it simpler to match repeat orders for residential and commercial projects.",
-    },
-    {
-      title: "Supply Across Pakistan",
-      text: "Along with Karachi, ROMO Furnishers supplies trade buyers across Pakistan from its Lahore and Karachi hubs. Share your delivery city on WhatsApp for current stock and rate confirmation.",
-    },
-  ],
-  locationTitle: "ROMO Furnishers Karachi Hub Address",
-  locationText:
-    "Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan. Message us on WhatsApp at 0313 5288233 before visiting so the team can confirm stock availability and coordinate your collection or dispatch.",
-  rangeTitle: "Velvet Sofa Fabric Shades for Karachi Buyers",
-  rangeParagraphs: [
-    "Mosha Velvet CAT No. 105 is a 220 GSM velvet fabric offered in 36 shades, from soft neutrals like Pearl Cream and Ivory Cream to rich tones like Burgundy, Deep Teal, Moss Green, Midnight Navy and Jet Black. The same fabric can be used for sofa upholstery, sofa covers, cushions, headboards and matching curtains.",
-    "For Karachi buyers looking for velvet fabric wholesale in Karachi, Mosha Velvet CAT No. 105 is our published shade catalogue. If you need another furnishing fabric for your Karachi store or workshop, send the fabric type and shade on WhatsApp and our team will confirm current availability before you order.",
-  ],
-  orderTitle: "How to Order Wholesale Sofa Fabric in Karachi",
-  orderSteps: [
-    {
-      title: "Send Your Requirement",
-      text: "Message us on WhatsApp at 0313 5288233 with your fabric choice, shade names or codes and approximate meters or rolls required.",
-    },
-    {
-      title: "Confirm Wholesale Rate",
-      text: "Our team shares the current wholesale rate, confirms stock at the Karachi hub and explains collection or delivery options for your business.",
-    },
-    {
-      title: "Collect or Receive Dispatch",
-      text: "Confirmed orders are prepared for collection from the Karachi hub or dispatched to your shop, workshop or warehouse address in Karachi.",
+      city: "Karachi",
+      address:
+        "Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan.",
     },
   ],
-  faqTitle: "Wholesale Sofa Fabric in Karachi Questions",
+  seoTitle: "Sofa, Curtain and Cushion Fabric Wholesale in Karachi",
+  seoParagraphs: [
+    "ROMO Furnishers is a wholesale furnishing fabric supplier for trade buyers in Karachi. Our range covers sofa fabric, curtain and drapery fabric, cushion fabric and fabric for sofa covers in Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede. Our catalogs include Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401.",
+    "If you are looking for wholesale sofa fabric in Karachi, curtain fabric for drapery or fabric for cushions and sofa covers, share your required fabric, shade list and approximate quantity on WhatsApp at 0313 5288233. Our team confirms current wholesale rates and shade availability for Karachi orders.",
+  ],
+  faqTitle: "Wholesale Fabric Questions for Karachi Buyers",
   faqs: [
     {
-      question: "Where is ROMO Furnishers located in Karachi?",
+      question: "Where can I buy wholesale sofa and curtain fabric in Karachi?",
       answer:
-        "ROMO Furnishers operates its Karachi hub at Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan. Message us on WhatsApp at 0313 5288233 to coordinate stock availability and collection.",
+        "ROMO Furnishers supplies wholesale sofa fabric, curtain fabric, cushion fabric and sofa cover fabric to trade buyers in Karachi from its Karachi hub at Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi, Pakistan. Message us on WhatsApp at 0313 5288233 with your required fabric, shades and quantity.",
     },
     {
-      question: "Where can I buy wholesale sofa fabric in Karachi?",
+      question: "Which fabrics and catalogs are available for Karachi buyers?",
       answer:
-        "Trade buyers in Karachi can order wholesale sofa fabric and sofa cloth directly from ROMO Furnishers. We supply furniture makers, upholstery workshops, sofa dealers and fabric retailers. Share your shade list and quantity on WhatsApp for current rates and stock.",
-    },
-    {
-      question: "Do you supply sofa cloth wholesale in Karachi for furniture makers?",
-      answer:
-        "Yes. ROMO Furnishers supplies wholesale sofa cloth in Karachi in rolls and bulk trade orders for furniture businesses. Availability depends on the shade and quantity, so send your requirement on WhatsApp at 0313 5288233 for confirmation.",
+        "Our fabric collections include Velvet, Sheer, Chenille, Georgette, Jute, Organza, Self Textured Velvet and Suede. Catalogs include Mosha Velvet CAT 101 and CAT 105, Double Mosha CAT 201, Self Print CAT 202, Sheer Drapery CAT 301 and Special Collection CAT 401. Current shade availability is confirmed on WhatsApp.",
     },
     {
       question: "What is the price of sofa fabric in Karachi?",
       answer:
-        "Wholesale sofa fabric and sofa cloth rates in Karachi depend on the fabric, shade and order quantity. Send your required shades and approximate meterage on WhatsApp at 0313 5288233 for the current wholesale price.",
+        "Wholesale rates depend on the fabric type, shade and order quantity. Send your fabric choice, shade list and approximate meterage on WhatsApp at 0313 5288233 for current wholesale rates in Karachi.",
     },
     {
-      question: "Do you offer velvet fabric wholesale in Karachi?",
+      question: "Can I order matching fabric for sofa, cushions and curtains in Karachi?",
       answer:
-        "Yes. Our published velvet catalogue is Mosha Velvet CAT No. 105, a 220 GSM velvet fabric in 36 shades for sofa upholstery, cushions, headboards and curtains. Message us on WhatsApp at 0313 5288233 for current velvet fabric wholesale rates in Karachi and shade availability.",
-    },
-    {
-      question: "Can I order furniture fabrics in Karachi from ROMO Furnishers?",
-      answer:
-        "Yes. ROMO Furnishers supplies wholesale furnishing fabric to furniture makers and upholstery businesses in Karachi. Our published shade catalogue is Mosha Velvet CAT No. 105, and our wider furnishing fabric range includes chenille, suede, sheer, jute, organza, georgette and self textured velvet, with availability confirmed on WhatsApp.",
-    },
-    {
-      question: "Can I order matching curtain fabric in Karachi?",
-      answer:
-        "Yes. Mosha Velvet CAT No. 105 is suitable for sofas, cushions, headboards and curtains, so you can order matching shades for complete interior sets from the same catalogue. For other curtain fabric options in Karachi, message us on WhatsApp.",
+        "Yes. You can order matching fabric for sofa upholstery, cushions, sofa covers and curtains from the same shade range. Share your fabric and shade requirements on WhatsApp to confirm availability and rates.",
     },
   ],
-  relatedLinks: [
-    { label: "Sofa Fabric Collection", href: "/products/sofa" },
-    { label: "Mosha Velvet CAT 105", href: "/products/sofa/mosha-velvet" },
-    { label: "CAT 105 Shade Catalogue", href: "/digital-catalog/105" },
-    { label: "Curtain Fabric", href: "/products/curtains" },
-    { label: "Sofa Fabric in Lahore", href: "/sofa-fabric-lahore" },
-    { label: "Showroom", href: "/showroom" },
-    { label: "Contact", href: "/contact" },
-  ],
-  ctaTitle: "Request Wholesale Sofa Fabric Rates for Karachi",
+  ctaTitle: "Request Wholesale Fabric Rates for Karachi",
   ctaText:
-    "Send your shade list, order quantity and delivery area in Karachi on WhatsApp. Our team will share current wholesale rates and confirm stock at the Karachi hub.",
+    "Send your fabric choice, shade list and quantity on WhatsApp. Our team will share current wholesale rates and shade availability for Karachi.",
   whatsappMessage:
-    "Hi ROMO, I am a trade buyer in Karachi and would like wholesale sofa fabric rates and shade availability.",
+    "Hi ROMO, I am a trade buyer in Karachi and would like wholesale rates for sofa, curtain and cushion fabric.",
 };
 
 const JSON_LD = buildCityJsonLd({
   path: "/sofa-fabric-karachi",
   name: pageTitle,
   description: pageDescription,
-  serviceType: "Wholesale sofa fabric supply in Karachi",
+  serviceType:
+    "Wholesale sofa fabric, curtain fabric and cushion fabric supply in Karachi",
   areaServed: ["Karachi"],
   breadcrumbName: "Sofa Fabric in Karachi",
   faqs: content.faqs.map((faq) => ({
