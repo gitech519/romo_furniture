@@ -16,6 +16,7 @@ const CATALOGS_DETAIL_DATA: Record<string, any> = {
     catNo: "CAT No. 105",
     name: "Mosha Velvet",
     gsm: "220 GSM",
+    price: "PKR 500 per yard",
     application: "Sofa Upholstery & Drapery",
     image: "/catalog105/Catalog%20105.webp",
 
@@ -227,7 +228,7 @@ function CatalogDetailContent() {
         </h1>
 
         <p className="text-[11px] sm:text-xs text-[#2B2C2A]/70 mt-2 leading-relaxed">
-          Select a shade from the swatches to inspect the fabric.
+          Select a shade from the swatches to inspect the fabric. {catalog.name} {catalog.catNo} is priced at {catalog.price}.
         </p>
       </div>
 
@@ -470,7 +471,7 @@ function CatalogDetailContent() {
             {catalog.name} is a {catalog.gsm} velvet fabric supplied wholesale by ROMO Furnishers for {catalog.application.toLowerCase()}. This digital fabric catalog shows the full shade range so you can select colors for sofa upholstery, sofa covers, cushions, curtains and drapery before ordering.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-3">
-            Wholesale fabric price in Pakistan depends on shade and order quantity. Share the article number and required meters on WhatsApp at 0313 5288233 for current rates, stock availability and delivery all over Pakistan.
+            {catalog.name} {catalog.catNo} is priced at {catalog.price}. Share the article number and required meters on WhatsApp at 0313 5288233 for stock availability and delivery all over Pakistan.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-4">
             Browse the full catalog above or open the {catalog.name} product page to view available shades.
@@ -483,6 +484,7 @@ function CatalogDetailContent() {
             <li>Catalog: {catalog.catNo}</li>
             <li>Fabric: {catalog.name}</li>
             <li>Weight: {catalog.gsm}</li>
+            <li>Price: {catalog.price}</li>
             <li>Shades: 36 shades, each with an article number and color name</li>
             <li>Application: Sofa upholstery, sofa covers, cushions, headboards, curtains and drapery</li>
             <li>Supply: Wholesale rolls dispatched from Lahore and Karachi across Pakistan</li>
@@ -513,6 +515,14 @@ function CatalogDetailContent() {
             Frequently Asked Questions
           </h3>
           <div className="space-y-4">
+            <div>
+              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
+                What is the price of Mosha Velvet CAT No. 105?
+              </h4>
+              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                Mosha Velvet CAT No. 105 is priced at {catalog.price}. Share the article number and required meters on WhatsApp at 0313 5288233 for stock availability and wholesale supply across Pakistan.
+              </p>
+            </div>
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
                 How many shades are available in Mosha Velvet CAT No. 105?

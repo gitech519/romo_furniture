@@ -23,7 +23,8 @@ export function breadcrumbList(
 
 /**
  * Verified product facts for the only live catalog (Mosha Velvet CAT No. 105).
- * No price, rating or review data is included because none is published.
+ * Price confirmed by client on 27 Dec 2026: PKR 500 per yard.
+ * No rating or review data is included because none is published.
  */
 export const MOSHA_VELVET_PRODUCT = {
   "@type": "Product",
@@ -37,6 +38,19 @@ export const MOSHA_VELVET_PRODUCT = {
   ],
   category: "Sofa upholstery and curtain fabric",
   material: "Velvet",
+  offers: {
+    "@type": "Offer",
+    url: `${SITE_URL}/products/sofa/mosha-velvet`,
+    price: "500",
+    priceCurrency: "PKR",
+    availability: "https://schema.org/InStock",
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      price: "500",
+      priceCurrency: "PKR",
+      unitText: "yard",
+    },
+  },
   brand: {
     "@type": "Brand",
     name: "ROMO Furnishers",
@@ -62,6 +76,11 @@ export const MOSHA_VELVET_PRODUCT = {
       "@type": "PropertyValue",
       name: "Shades",
       value: "36",
+    },
+    {
+      "@type": "PropertyValue",
+      name: "Price",
+      value: "PKR 500 per yard",
     },
   ],
   url: `${SITE_URL}/products/sofa/mosha-velvet`,

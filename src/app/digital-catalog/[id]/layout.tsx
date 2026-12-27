@@ -6,13 +6,22 @@ const siteUrl = SITE_URL;
 
 const CATALOG_DATA: Record<
   string,
-  { name: string; application: string; gsm: string; shades: string }
+  {
+    name: string;
+    application: string;
+    gsm: string;
+    shades: string;
+    price: string;
+    priceValue: string;
+  }
 > = {
   "105": {
     name: "Mosha Velvet",
     application: "sofa upholstery and drapery",
     gsm: "220 GSM",
     shades: "36 shades",
+    price: "PKR 500 per yard",
+    priceValue: "500",
   },
 };
 
@@ -44,7 +53,7 @@ export async function generateMetadata({
 
   const title = `${catalog.name} CAT ${id} Digital Fabric Catalog by ROMO`;
 
-  const description = `Browse the ${catalog.name} CAT ${id} digital fabric catalog. ${catalog.gsm} fabric in ${catalog.shades} for ${catalog.application}, wholesale across Pakistan.`;
+  const description = `Browse the ${catalog.name} CAT ${id} digital fabric catalog. ${catalog.gsm} in ${catalog.shades}, ${catalog.price}, for ${catalog.application}, wholesale across Pakistan.`;
 
   return {
     title,
@@ -85,6 +94,19 @@ function catalogProductJsonLd(id: string) {
         description: `${catalog.name} CAT No. ${id} is a ${catalog.gsm} velvet fabric in ${catalog.shades} for ${catalog.application}, supplied wholesale by ROMO Furnishers across Pakistan.`,
         category: "Wholesale upholstery and drapery fabric",
         material: "Velvet",
+        offers: {
+          "@type": "Offer",
+          url: canonical,
+          price: catalog.priceValue,
+          priceCurrency: "PKR",
+          availability: "https://schema.org/InStock",
+          priceSpecification: {
+            "@type": "UnitPriceSpecification",
+            price: catalog.priceValue,
+            priceCurrency: "PKR",
+            unitText: "yard",
+          },
+        },
         brand: {
           "@type": "Brand",
           name: "ROMO Furnishers",
@@ -116,6 +138,11 @@ function catalogProductJsonLd(id: string) {
             name: "Application",
             value: "Sofa upholstery and drapery",
           },
+          {
+            "@type": "PropertyValue",
+            name: "Price",
+            value: catalog.price,
+          },
         ],
       },
       {
@@ -133,6 +160,14 @@ function catalogProductJsonLd(id: string) {
         "@type": "FAQPage",
         "@id": `${canonical}#faq`,
         mainEntity: [
+          {
+            "@type": "Question",
+            name: `What is the price of ${catalog.name} CAT No. ${id}?`,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: `${catalog.name} CAT No. ${id} is priced at ${catalog.price}. Share the article number and required meters on WhatsApp at 0313 5288233 for stock availability and wholesale supply across Pakistan.`,
+            },
+          },
           {
             "@type": "Question",
             name: "How many shades are available in Mosha Velvet CAT No. 105?",
