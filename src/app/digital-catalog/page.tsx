@@ -82,7 +82,7 @@ function BookCardContent({ book }: { book: CatalogBook }) {
 
         {!isReady && (
           <span className="text-[11px] sm:text-xs text-[#C75A28] font-semibold">
-            Comming Soon
+            Coming Soon
           </span>
         )}
       </div>

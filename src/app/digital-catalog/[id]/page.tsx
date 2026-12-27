@@ -164,7 +164,7 @@ function CatalogDetailContent() {
   // ==========================================
 
   const whatsappMessage = encodeURIComponent(
-    `Hello ROMO Furnishings, I want to inquire about ${catalog.catNo} (${catalog.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) - ${catalog.gsm}.`
+    `Hello ROMO Furnishers, I want to inquire about ${catalog.catNo} (${catalog.name}) - ${currentArticle.articleNo} (${currentArticle.colorName}) - ${catalog.gsm}.`
   );
 
   const whatsappUrl = `https://wa.me/923135288233?text=${whatsappMessage}`;
