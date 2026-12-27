@@ -28,7 +28,7 @@ export async function generateMetadata({
 
   const description =
     id === "mosha-velvet"
-      ? "Velvet curtain fabric wholesale in Pakistan. Mosha Velvet CAT 105, 220 GSM, 36 shades. WhatsApp for price. Lahore & Karachi showrooms, all over Pakistan."
+      ? "Velvet curtain fabric wholesale in Pakistan. Mosha Velvet CAT 105, 220 GSM, 36 shades, PKR 500 per yard. WhatsApp for stock. Lahore and Karachi showrooms."
       : `Buy ${productName} curtain fabric from ROMO Furnishers. All furnishing fabrics available. Lahore and Karachi showrooms, supply all over Pakistan.`;
 
   return {

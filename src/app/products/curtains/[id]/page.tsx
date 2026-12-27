@@ -28,6 +28,7 @@ const CURTAIN_DETAIL_DATA: Record<string, any> = {
     name: "Mosha Velvet",
     category: "Curtain Fabric",
     gsm: "220 GSM",
+    price: "PKR 500 per yard",
     description:
       "Premium quality Mosha Velvet, crafted for luxurious curtain applications. Soft velvety texture with rich color depth.",
     shadesCount: "36 Colors Available",
@@ -302,6 +303,10 @@ function SofaDetailContent() {
                   <span className="text-gray-500">Total Shades:</span>
                   <span className="font-bold text-[#484F39]">{product.shadesCount}</span>
                 </div>
+                <div className="flex justify-between py-1.5 border-b border-[#C7B89A]/20">
+                  <span className="text-gray-500">Price:</span>
+                  <span className="font-bold text-[#C75A28]">{product.price}</span>
+                </div>
               </div>
 
               <p className="text-[10px] text-gray-500 leading-relaxed mb-4">{product.description}</p>
@@ -445,7 +450,7 @@ function SofaDetailContent() {
             {product.name} ({product.catNo}) is a {product.gsm} velvet curtain fabric for curtains, drapery and window styling. {product.shadesCount.replace(" Colors Available", " shades")} available for curtain makers, furnishing stores and interior projects.
           </p>
           <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed mb-6">
-            Choose your shade, then WhatsApp for latest rate and stock. Showrooms in Lahore & Karachi. Supply all over Pakistan.
+            {product.name} ({product.catNo}) is priced at {product.price}. Choose your shade, then WhatsApp for current stock and order details. Showrooms in Lahore & Karachi. Supply all over Pakistan.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
@@ -455,13 +460,14 @@ function SofaDetailContent() {
                 <li>Fabric: {product.name}</li>
                 <li>Weight: {product.gsm}</li>
                 <li>Shades: {product.shadesCount.replace(" Colors Available", " shades")}</li>
+                <li>Price: {product.price}</li>
                 <li>Use: Curtains, drapery, window styling</li>
               </ul>
             </div>
             <div className="bg-white rounded-2xl border border-[#C7B89A]/30 p-5">
-              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Get Rate on WhatsApp</h3>
+              <h3 className="font-serif text-lg text-[#2B2C2A] mb-3">Get Price on WhatsApp</h3>
               <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Share article number and meters on WhatsApp 0313 5288233 for wholesale curtain fabric rate and stock.
+                {product.name} ({product.catNo}) is priced at {product.price}. Share article number and meters on WhatsApp 0313 5288233 for stock and order details.
               </p>
             </div>
           </div>
