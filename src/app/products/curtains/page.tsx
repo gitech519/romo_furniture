@@ -4,6 +4,9 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
+import { CURTAIN_HUB_FAQS } from "@/lib/faqs";
+import { MOSHA_VELVET_PRODUCT, SITE_URL, breadcrumbList } from "@/lib/seo";
 
 // Sirf Mosha Velvet (Future mein jab aur fabrics aayen gi toh yahan add hoti jayen gi aur unki apni ID hogi)
 const SOFA_PRODUCTS = [
@@ -19,6 +22,63 @@ const SOFA_PRODUCTS = [
   },
 ];
 
+const PAGE_TITLE = "Wholesale Curtain Fabric in Pakistan by ROMO Furnishers";
+
+const PAGE_DESCRIPTION =
+  "Wholesale curtain fabric and drapery fabric in Pakistan. Mosha Velvet CAT 105 at PKR 500 per yard. Lahore and Karachi showrooms, supply all over Pakistan.";
+
+const CURTAIN_FAQ_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: CURTAIN_HUB_FAQS.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
+
+const CURTAIN_PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE_URL}/products/curtains#webpage`,
+      url: `${SITE_URL}/products/curtains`,
+      name: PAGE_TITLE,
+      description: PAGE_DESCRIPTION,
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: `${SITE_URL}/`,
+      },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: 1,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            item: MOSHA_VELVET_PRODUCT,
+          },
+        ],
+      },
+      breadcrumb: {
+        "@id": `${SITE_URL}/products/curtains#breadcrumb`,
+      },
+    },
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Curtain Fabric", path: "/products/curtains" },
+      ]),
+      "@id": `${SITE_URL}/products/curtains#breadcrumb`,
+    },
+  ],
+};
+
 export default function CurtainsHubPage() {
   const [activeTab, setActiveTab] = useState("All");
   
@@ -31,6 +91,8 @@ export default function CurtainsHubPage() {
 
   return (
     <main className="min-h-screen bg-[#F5F2EB] text-[#2B2C2A] font-sans selection:bg-[#484F39] selection:text-[#F5F2EB]">
+      <JsonLd data={CURTAIN_PAGE_JSON_LD} />
+      <JsonLd data={CURTAIN_FAQ_JSON_LD} />
       <Navbar />
 
       {/* Header & Clean Filter Section */}
@@ -141,24 +203,16 @@ export default function CurtainsHubPage() {
 
           <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-3">FAQs</h3>
           <div className="space-y-4">
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Best fabric for curtains?</h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Velvet, sheer and chenille are popular choices. Pick based on room, look and budget.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Curtain fabric price in Pakistan?</h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Depends on fabric, GSM, shade and quantity. WhatsApp 0313 5288233 for latest rate.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">Do you deliver all over Pakistan?</h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Yes. Showrooms in Lahore & Karachi, supply all over Pakistan.
-              </p>
-            </div>
+            {CURTAIN_HUB_FAQS.map((faq) => (
+              <div key={faq.question}>
+                <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
+                  {faq.question}
+                </h4>
+                <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

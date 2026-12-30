@@ -3,6 +3,9 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
+import { CATALOG_HUB_FAQS } from "@/lib/faqs";
+import { SITE_URL, breadcrumbList } from "@/lib/seo";
 
 type CatalogBook = {
   id: string;
@@ -35,6 +38,51 @@ const CATALOG_BOOKS: CatalogBook[] = [
   { id: "301", catNo: "CAT No. 301", coverImage: "/catalog301/301book.webp" },
   { id: "401", catNo: "CAT No. 401", coverImage: "/catalog401/401book.webp" },
 ];
+
+const PAGE_TITLE = "Wholesale Fabric Digital Catalogs by ROMO Furnishers";
+
+const PAGE_DESCRIPTION =
+  "Browse ROMO Furnishers wholesale fabric catalogs for sofa, curtain and upholstery fabrics. All fabrics and catalogs available for B2B buyers in Pakistan.";
+
+const CATALOG_PAGE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE_URL}/digital-catalog#webpage`,
+      url: `${SITE_URL}/digital-catalog`,
+      name: PAGE_TITLE,
+      description: PAGE_DESCRIPTION,
+      isPartOf: {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: `${SITE_URL}/`,
+      },
+      breadcrumb: {
+        "@id": `${SITE_URL}/digital-catalog#breadcrumb`,
+      },
+    },
+    {
+      ...breadcrumbList([
+        { name: "Home", path: "/" },
+        { name: "Digital Catalog", path: "/digital-catalog" },
+      ]),
+      "@id": `${SITE_URL}/digital-catalog#breadcrumb`,
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/digital-catalog#faq`,
+      mainEntity: CATALOG_HUB_FAQS.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
+        },
+      })),
+    },
+  ],
+};
 
 function BookCardContent({ book }: { book: CatalogBook }) {
   const isReady = Boolean(book.link);
@@ -115,6 +163,7 @@ export default function DigitalCatalogHub() {
 
   return (
     <main className="min-h-screen bg-[#F5F2EB] text-[#2B2C2A] font-sans selection:bg-[#484F39] selection:text-[#F5F2EB] flex flex-col justify-between">
+      <JsonLd data={CATALOG_PAGE_JSON_LD} />
       <div>
         <Navbar />
 
@@ -237,30 +286,16 @@ export default function DigitalCatalogHub() {
             FAQs
           </h3>
           <div className="space-y-4">
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                What is the wholesale sofa fabric price in Pakistan?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Price depends on fabric type, GSM, shade and quantity. WhatsApp catalog number and required meters for the latest rate.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                Do you have all fabric catalogs available?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Yes. All furnishing fabric catalogs are available, including sofa, curtain and upholstery fabrics.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                Do you deliver all over Pakistan?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Yes. We supply wholesale fabrics all over Pakistan. Showrooms are in Lahore and Karachi.
-              </p>
-            </div>
+            {CATALOG_HUB_FAQS.map((faq) => (
+              <div key={faq.question}>
+                <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
+                  {faq.question}
+                </h4>
+                <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

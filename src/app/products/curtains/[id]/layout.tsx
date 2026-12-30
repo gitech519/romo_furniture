@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
 import { MOSHA_VELVET_PRODUCT, SITE_URL, breadcrumbList } from "@/lib/seo";
+import { MOSHA_CURTAIN_FAQS } from "@/lib/faqs";
 
 const siteUrl = SITE_URL;
 
@@ -64,6 +65,18 @@ const MOSHA_PRODUCT_PAGE_JSON_LD = {
         { name: "Mosha Velvet", path: "/products/curtains/mosha-velvet" },
       ]),
       "@id": `${siteUrl}/products/curtains/mosha-velvet#breadcrumb`,
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${siteUrl}/products/curtains/mosha-velvet#faq`,
+      mainEntity: MOSHA_CURTAIN_FAQS.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
+        },
+      })),
     },
   ],
 };

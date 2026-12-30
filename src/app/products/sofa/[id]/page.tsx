@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { MOSHA_SOFA_FAQS } from "@/lib/faqs";
 
 const SHADES: [string, string][] = [
   ["#D0CDBC", "Pearl Cream"], ["#CBC8B7", "Ivory Cream"], ["#D4B187", "Warm Camel"],
@@ -470,6 +471,22 @@ function SofaDetailContent() {
                 {product.name} ({product.catNo}) is priced at {product.price}. Share article number and meters on WhatsApp 0313 5288233 for stock and order details.
               </p>
             </div>
+          </div>
+
+          <h3 className="font-serif text-lg sm:text-xl text-[#2B2C2A] mb-4 mt-10">
+            Frequently Asked Questions
+          </h3>
+          <div className="space-y-4">
+            {MOSHA_SOFA_FAQS.map((faq) => (
+              <div key={faq.question}>
+                <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
+                  {faq.question}
+                </h4>
+                <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

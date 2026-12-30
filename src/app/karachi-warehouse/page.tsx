@@ -104,6 +104,21 @@ const content: CityPageContent = {
       answer:
         "Mosha Velvet CAT 105 is a popular choice for sofa sets and curtain drapery. It is 220 GSM and comes in 36 shades. For Chenille, Suede, Jute and other sofa fabrics, message us on WhatsApp for rates.",
     },
+    {
+      question: "Where can I buy velvet fabric in Karachi?",
+      answer:
+        "ROMO Furnishers supplies velvet fabric from its Karachi showroom, including Mosha Velvet CAT No. 105 at PKR 500 per yard. It is a 220 GSM velvet in 36 shades for sofa upholstery and curtain drapery. WhatsApp 0313 5288233 before visiting to confirm stock and rates.",
+    },
+    {
+      question: "Do you supply curtain fabric in Karachi?",
+      answer:
+        "Yes. ROMO Furnishers supplies curtain and drapery fabric along with sofa and cushion fabric from its Karachi showroom at Shop No. 01, Plot No. SA-83, Karachi Administration Employees Co-operative Housing Society, Block-7, Karachi. Message on WhatsApp at 0313 5288233 for shade availability and wholesale rates.",
+    },
+    {
+      question: "Do you supply cushion fabric in Karachi?",
+      answer:
+        "Yes. ROMO Furnishers supplies cushion fabric with sofa and curtain fabric for trade buyers in Karachi and across Pakistan. WhatsApp 0313 5288233 with your fabric choice and shade list for stock and wholesale rates.",
+    },
   ],
   ctaTitle: "Request Wholesale Fabric Rates for Karachi",
   ctaText:

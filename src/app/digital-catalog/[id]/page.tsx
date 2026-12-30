@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { CATALOG_105_FAQS } from "@/lib/faqs";
 
 // ==========================================
 // CATALOG DATA
@@ -515,30 +516,16 @@ function CatalogDetailContent() {
             Frequently Asked Questions
           </h3>
           <div className="space-y-4">
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                What is the price of Mosha Velvet CAT No. 105?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Mosha Velvet CAT No. 105 is priced at {catalog.price}. Share the article number and required meters on WhatsApp at 0313 5288233 for stock availability and wholesale supply across Pakistan.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                How many shades are available in Mosha Velvet CAT No. 105?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Mosha Velvet CAT No. 105 is available in 36 shades, from Pearl Cream and Ivory Cream to Burgundy, Deep Teal, Midnight Navy and Jet Black. Each shade has a separate article number in the catalog.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
-                What is the weight of Mosha Velvet CAT No. 105?
-              </h4>
-              <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
-                Mosha Velvet CAT No. 105 is a 220 GSM velvet fabric suitable for sofa upholstery, cushions, headboards, curtains and drapery, supplied wholesale by ROMO Furnishers across Pakistan.
-              </p>
-            </div>
+            {CATALOG_105_FAQS.map((faq) => (
+              <div key={faq.question}>
+                <h4 className="text-xs sm:text-sm font-bold text-[#2B2C2A] mb-1">
+                  {faq.question}
+                </h4>
+                <p className="text-xs sm:text-sm text-[#2B2C2A]/75 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

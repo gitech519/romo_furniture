@@ -5,6 +5,7 @@ import {
   SITE_URL,
   breadcrumbList,
 } from "@/lib/seo";
+import { MOSHA_SOFA_FAQS } from "@/lib/faqs";
 
 const siteUrl = SITE_URL;
 
@@ -68,6 +69,18 @@ const MOSHA_PRODUCT_PAGE_JSON_LD = {
         { name: "Mosha Velvet", path: "/products/sofa/mosha-velvet" },
       ]),
       "@id": `${siteUrl}/products/sofa/mosha-velvet#breadcrumb`,
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${siteUrl}/products/sofa/mosha-velvet#faq`,
+      mainEntity: MOSHA_SOFA_FAQS.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
+        },
+      })),
     },
   ],
 };
