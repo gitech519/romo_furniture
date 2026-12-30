@@ -27,6 +27,26 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/sofa-fabric-lahore",
+        destination: "/lahore-warehouse",
+        permanent: true,
+      },
+      {
+        source: "/sofa-fabric-karachi",
+        destination: "/karachi-warehouse",
+        permanent: true,
+      },
+      {
+        source: "/products/curtain-fabric",
+        destination: "/products/curtains",
+        permanent: true,
+      },
+      {
+        source: "/products/curtain-fabric/:path*",
+        destination: "/products/curtains",
+        permanent: true,
+      },
+      {
         source: "/products/sofa-fabric",
         destination: "/products/sofa",
         permanent: true,
